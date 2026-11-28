@@ -5,7 +5,6 @@
 
 #include <QApplication>
 #include <QDate>
-#include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QProcess>
@@ -34,19 +33,9 @@ public:
 
     Q_INVOKABLE bool setEnabled(bool enable)
     {
-        const QString init = directory + QStringLiteral("/init.d");
-        const QString link = init + QStringLiteral("/onward");
-        const QString service = QStandardPaths::locate(QStandardPaths::GenericDataLocation, QStringLiteral("onward/onward"));
-        const bool create = enable && !QFileInfo::exists(link);
-        if (create && (service.isEmpty() || !QDir().mkpath(init) || !QFile::link(service, link)))
-            return false;
         const auto status = QProcess::execute(QStringLiteral("rc-update"),
             {QStringLiteral("-U"), enable ? QStringLiteral("add") : QStringLiteral("del"),
              QStringLiteral("onward"), QStringLiteral("desktop")});
-        if (status != 0 && create)
-            QFile::remove(link);
-        if (status == 0 && !enable && QFileInfo(link).symLinkTarget() == service && !service.isEmpty())
-            QFile::remove(link);
         return status == 0 && enabled() == enable;
     }
 };
