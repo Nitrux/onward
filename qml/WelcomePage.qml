@@ -54,8 +54,7 @@ Flickable {
             text1: distributionRelease.length > 0
                    ? qsTr("Welcome to Nitrux %1").arg(distributionRelease)
                    : qsTr("Welcome to Nitrux")
-            text2: qsTr("Nitrux pairs a tiling Hyprland desktop with Maui applications and a read-only system image. Arrange windows across workspaces, find applications in AppFinder, and update the operating system separately from your apps and personal files.")
-            // label1.font.bold: true
+            text2: qsTr("Nitrux is a Linux distribution with its own system architecture, software, and desktop experience. Explore the workspace, discover the tools included with Nitrux, and learn how to manage applications and system updates.")
             label1.font.pointSize: Maui.Style.fontSizes.enormous * 2
             label1.horizontalAlignment: Text.AlignHCenter
             label1.wrapMode: Text.Wrap
