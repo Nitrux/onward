@@ -69,17 +69,17 @@ int main(int argc, char *argv[])
     QApplication application(argc, argv);
     application.setApplicationName(QStringLiteral("onward"));
     application.setApplicationDisplayName(QStringLiteral("Onward"));
-    application.setApplicationVersion(QStringLiteral("0.1.0"));
+    application.setApplicationVersion(QStringLiteral("0.0.1"));
     application.setDesktopFileName(QStringLiteral("org.nitrux.onward"));
     application.setOrganizationName(QStringLiteral("Nitrux"));
     application.setOrganizationDomain(QStringLiteral("nxos.org"));
-    application.setWindowIcon(QIcon::fromTheme(QStringLiteral("nx-logo")));
+    application.setWindowIcon(QIcon::fromTheme(QStringLiteral("onward")));
 
     KLocalizedString::setApplicationDomain(QByteArrayLiteral("onward"));
 
     KAboutData about(QStringLiteral("onward"),
                      i18n("Onward"),
-                     QStringLiteral("0.1.0"),
+                     QStringLiteral("0.0.1"),
                      i18n("A guide to using Nitrux."),
                      KAboutLicense::BSD_3_Clause,
                      i18n("© %1 Made by Nitrux | Built with MauiKit", QString::number(QDate::currentDate().year())));
@@ -92,7 +92,7 @@ int main(int argc, char *argv[])
     about.setOrganizationDomain(QByteArrayLiteral("org.nitrux.onward"));
     KAboutData::setApplicationData(about);
 
-    MauiApp::instance()->setIconName(QStringLiteral("nx-logo"));
+    MauiApp::instance()->setIconName(QStringLiteral("onward"));
 
     LoginService loginService;
     QQmlApplicationEngine engine;

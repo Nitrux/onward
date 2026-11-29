@@ -123,6 +123,7 @@ ColumnLayout {
                             text: modelData[0]
                             flat: true
                             font.underline: true
+                            icon.color: Maui.Theme.linkColor
                             HoverHandler { cursorShape: Qt.PointingHandCursor }
                             onClicked: Qt.openUrlExternally(modelData[1])
 
