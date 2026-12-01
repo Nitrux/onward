@@ -34,7 +34,7 @@ ColumnLayout {
         id: wirelessHeader
         Layout.fillWidth: true
         Layout.topMargin: Math.max(0, 36 - wirelessPage.viewportMargin)
-        text1: qsTr("Connect to Wi-Fi")
+        text1: qsTr("Connect to the Internet")
         text2: qsTr("Choose a wireless network to get online. You can also continue and set this up later in Workspace Settings.")
         label1.font.pointSize: Maui.Style.fontSizes.enormous * 2
         label1.horizontalAlignment: Text.AlignHCenter
@@ -75,6 +75,16 @@ ColumnLayout {
                 Layout.fillWidth: true
                 text1: qsTr("Connect to a Network")
                 text2: qsTr("Turn on Wi-Fi and scan for nearby wireless networks.")
+                label2.wrapMode: Text.Wrap
+            }
+
+            Maui.FlexSectionItem {
+                Layout.fillWidth: true
+                visible: wirelessController.connectionStatus.length > 0
+                flat: false
+                iconSource: "emblem-default"
+                label1.text: qsTr("Connected to a network")
+                label2.text: wirelessController.connectionStatus
                 label2.wrapMode: Text.Wrap
             }
 
@@ -187,12 +197,15 @@ ColumnLayout {
                 }
             }
 
-            Label {
+            Maui.FlexSectionItem {
                 Layout.fillWidth: true
                 visible: wirelessController.enabled && wirelessController.hardwareEnabled
                          && !wirelessController.scanning && networkList.count === 0
-                text: qsTr("No networks found. Search again or move closer to your wireless access point.")
-                wrapMode: Text.Wrap
+                flat: false
+                iconSource: "emblem-warning"
+                label1.text: qsTr("No networks found")
+                label2.text: qsTr("No networks found. Search again or move closer to your wireless access point.")
+                label2.wrapMode: Text.Wrap
             }
         }
     }

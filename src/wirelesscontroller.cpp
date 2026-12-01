@@ -6,6 +6,7 @@
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QVariantMap>
+#include <QStringList>
 #include <NetworkManagerQt/AccessPoint>
 #include <NetworkManagerQt/Connection>
 #include <NetworkManagerQt/ConnectionSettings>
@@ -84,7 +85,14 @@ void WirelessController::refresh()
 {
     m_available = false;
     QVariantList networks;
+    QStringList connections;
     for (const auto &base : NetworkManager::networkInterfaces()) {
+        if (base->type() == NetworkManager::Device::Ethernet) {
+            connect(base.data(), &NetworkManager::Device::stateChanged,
+                    this, &WirelessController::scheduleRefresh, Qt::UniqueConnection);
+            if (base->state() == NetworkManager::Device::Activated)
+                connections.append(tr("Connected via Ethernet (%1).").arg(base->interfaceName()));
+        }
         if (base->type() != NetworkManager::Device::Wifi)
             continue;
         const auto device = base.objectCast<NetworkManager::WirelessDevice>();
@@ -100,6 +108,10 @@ void WirelessController::refresh()
         connect(device.data(), &NetworkManager::WirelessDevice::networkDisappeared,
                 this, &WirelessController::scheduleRefresh, Qt::UniqueConnection);
         const auto active = device->activeAccessPoint();
+        if (device->state() == NetworkManager::Device::Activated) {
+            connections.append(active && !active->ssid().isEmpty()
+                ? tr("Connected to %1 via Wi-Fi.").arg(active->ssid()) : tr("Connected via Wi-Fi."));
+        }
         for (const auto &network : device->networks()) {
             if (!network || network->ssid().isEmpty() || !network->referenceAccessPoint())
                 continue;
@@ -133,6 +145,7 @@ void WirelessController::refresh()
         return a.value(QStringLiteral("signalStrength")).toInt() > b.value(QStringLiteral("signalStrength")).toInt();
     });
     m_networks = networks;
+    m_connectionStatus = connections.join(QLatin1Char('\n'));
     Q_EMIT changed();
 }
 

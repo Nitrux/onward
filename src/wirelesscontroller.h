@@ -16,6 +16,7 @@ class WirelessController : public QObject
     Q_PROPERTY(bool scanning READ scanning NOTIFY changed)
     Q_PROPERTY(bool connecting READ connecting NOTIFY changed)
     Q_PROPERTY(QString errorMessage READ errorMessage NOTIFY changed)
+    Q_PROPERTY(QString connectionStatus READ connectionStatus NOTIFY changed)
     Q_PROPERTY(QVariantList networks READ networks NOTIFY changed)
 
 public:
@@ -26,6 +27,7 @@ public:
     bool scanning() const { return m_scanRequests > 0; }
     bool connecting() const { return !m_pendingDevice.isEmpty(); }
     QString errorMessage() const { return m_error; }
+    QString connectionStatus() const { return m_connectionStatus; }
     QVariantList networks() const { return m_networks; }
     void setEnabled(bool enabled);
     Q_INVOKABLE void requestScan();
@@ -42,6 +44,7 @@ private:
     bool m_available = false;
     int m_scanRequests = 0;
     QString m_error;
+    QString m_connectionStatus;
     QString m_pendingDevice;
     QString m_pendingAccessPoint;
     QVariantList m_networks;
