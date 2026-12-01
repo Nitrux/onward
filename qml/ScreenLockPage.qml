@@ -204,6 +204,7 @@ ColumnLayout {
 
                 Button {
                     visible: screenLockPage.pinStep === "confirm"
+                    Layout.alignment: Qt.AlignHCenter
                     text: qsTr("Choose a Different PIN")
                     onClicked: {
                         screenLockPage.clearCredentials()
@@ -212,9 +213,21 @@ ColumnLayout {
                 }
             }
 
+            Maui.FlexSectionItem {
+                Layout.fillWidth: true
+                visible: !screenLockPage.primaryReady && screenLockPage.credentialFeedback
+                         === qsTr("The PINs do not match. Enter your PIN again.")
+                flat: false
+                iconSource: "emblem-error"
+                label1.text: qsTr("PIN confirmation")
+                label2.text: screenLockPage.credentialFeedback
+                label2.wrapMode: Text.Wrap
+            }
+
             Label {
                 Layout.fillWidth: true
                 visible: screenLockPage.credentialFeedback.length > 0 && !screenLockPage.primaryReady
+                         && screenLockPage.credentialFeedback !== qsTr("The PINs do not match. Enter your PIN again.")
                 text: screenLockPage.credentialFeedback
                 wrapMode: Text.Wrap
             }
