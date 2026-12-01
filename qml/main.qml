@@ -43,7 +43,8 @@ Maui.ApplicationWindow {
         qsTr("Make the workspace your own and discover the protections and performance settings already at work."),
         qsTr("Meet the Nitrux community, share what you learn, and help shape the next release.")
     ]
-    readonly property int totalSteps: stepTitles.length
+    property int wirelessSteps: 0
+    readonly property int totalSteps: stepTitles.length + wirelessSteps
     function keycapSource(key, aspect, pressed, maxLegendSize) {
         const width = aspect > 0 ? 30 * aspect : Math.max(32, key.length * 9 + 16)
         const fontSize = aspect > 0 ? Math.min(10, maxLegendSize, (width - 8) / Math.max(1, key.length * 0.8)) : 15
@@ -144,7 +145,10 @@ Maui.ApplicationWindow {
             visible: root.currentSection < 0
             opacity: root.pageTransition
             transform: Translate { y: (1 - root.pageTransition) * Maui.Style.units.gridUnit }
-            onDiscover: root.goNext()
+            onDiscover: {
+                root.wirelessSteps = wirelessController.available ? 1 : 0
+                root.goNext()
+            }
         }
 
         Flickable {
@@ -165,8 +169,17 @@ Maui.ApplicationWindow {
                 width: contentScrollView.width
                 spacing: Maui.Style.space.medium
 
+                WirelessPage {
+                    viewportHeight: contentScrollView.height
+                    viewportMargin: contentScrollView.anchors.margins
+                    visible: root.wirelessSteps > 0 && root.currentSection === 0
+                    Layout.fillWidth: true
+                    Layout.alignment: Qt.AlignHCenter
+                    Layout.topMargin: Math.max(0, (contentScrollView.height - implicitHeight) / 2)
+                }
+
                 WorkspacePage {
-                    visible: root.currentSection === 0
+                    visible: root.currentSection === root.wirelessSteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -176,7 +189,7 @@ Maui.ApplicationWindow {
                 }
 
                 KeybindsPage {
-                    visible: root.currentSection === 1
+                    visible: root.currentSection === 1 + root.wirelessSteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -186,7 +199,7 @@ Maui.ApplicationWindow {
                 }
 
                 SystemPage {
-                    visible: root.currentSection === 2
+                    visible: root.currentSection === 2 + root.wirelessSteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -197,7 +210,7 @@ Maui.ApplicationWindow {
                 }
 
                 AppsPage {
-                    visible: root.currentSection === 3
+                    visible: root.currentSection === 3 + root.wirelessSteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -208,7 +221,7 @@ Maui.ApplicationWindow {
                 }
 
                 SettingsPage {
-                    visible: root.currentSection === 4
+                    visible: root.currentSection === 4 + root.wirelessSteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -219,7 +232,7 @@ Maui.ApplicationWindow {
                 }
 
                 CommunityPage {
-                    visible: root.currentSection === 5
+                    visible: root.currentSection === 5 + root.wirelessSteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height

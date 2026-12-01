@@ -3,6 +3,8 @@
  * Copyright 2026 Nitrux Latinoamericana S.C.
  */
 
+#include "wirelesscontroller.h"
+
 #include <QApplication>
 #include <QDate>
 #include <QFile>
@@ -95,9 +97,11 @@ int main(int argc, char *argv[])
     MauiApp::instance()->setIconName(QStringLiteral("onward"));
 
     LoginService loginService;
+    WirelessController wirelessController;
     QQmlApplicationEngine engine;
     engine.rootContext()->setContextProperty(QStringLiteral("distributionRelease"), distributionRelease());
     engine.rootContext()->setContextProperty(QStringLiteral("loginService"), &loginService);
+    engine.rootContext()->setContextProperty(QStringLiteral("wirelessController"), &wirelessController);
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
     engine.load(QUrl(QStringLiteral("qrc:/org/nitrux/onward/main.qml")));
 
