@@ -113,7 +113,7 @@ void ScreenLockController::refreshFingerprints()
             if (refresh != m_fingerprintRefresh || m_enrolling)
                 return;
             const QDBusPendingReply<QStringList> reply = *list;
-            m_fingers = reply.value();
+            m_fingers = reply.isValid() ? reply.value() : QStringList{};
             m_fingerprintsKnown = reply.isValid() || reply.error().name() == QStringLiteral("net.reactivated.Fprint.Error.NoEnrolledPrints");
             Q_EMIT fingerprintsListed(m_fingers, m_fingerprintsKnown);
         });

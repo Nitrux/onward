@@ -131,7 +131,7 @@ ColumnLayout {
                 visible: screenLockController.pinStatusKnown && screenLockController.pinEnabled
                 flat: false
                 iconSource: "emblem-default"
-                label1.text: qsTr("PIN set up")
+                label1.text: qsTr("PIN setup")
                 label2.text: qsTr("A PIN is already configured for your account. You can continue.")
                 label2.wrapMode: Text.Wrap
             }
@@ -269,7 +269,7 @@ ColumnLayout {
                 visible: screenLockPage.enrolledFingers.length > 0
                 flat: false
                 iconSource: "emblem-default"
-                label1.text: qsTr("Fingerprint set up")
+                label1.text: qsTr("Fingerprint setup")
                 label2.text: qsTr("Enrolled: %1").arg(screenLockPage.enrolledFingers.map(key => {
                     const finger = screenLockPage.fingerChoices.find(item => item.key === key)
                     return finger ? finger.name : key
