@@ -3,6 +3,8 @@ qt_add_executable(onward
     main.cpp
     wirelesscontroller.cpp
     wirelesscontroller.h
+    screenlockcontroller.cpp
+    screenlockcontroller.h
     ../assets/assets.qrc
 )
 
@@ -10,6 +12,7 @@ set(onward_qml_names
     main.qml
     WelcomePage.qml
     WirelessPage.qml
+    ScreenLockPage.qml
     AnnotatedSlideshow.qml
     WorkspacePage.qml
     KeybindsPage.qml
