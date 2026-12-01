@@ -246,7 +246,6 @@ ColumnLayout {
                 text1: qsTr("Add a fingerprint")
                 text2: !screenLockPage.readerAvailable
                        ? ""
-                       : !screenLockPage.primaryReady ? qsTr("Set up your PIN above, then add a fingerprint if you’d like.")
                        : qsTr("Choose a finger and follow the reader’s prompts. Keep your password or PIN for times when you can’t use the reader.")
                 label2.wrapMode: Text.Wrap
             }
@@ -281,7 +280,7 @@ ColumnLayout {
                 Layout.fillWidth: true
                 visible: screenLockPage.readerAvailable && screenLockPage.enrollmentStep === "list"
                          && screenLockPage.remainingFingers.length > 0 && screenLockPage.enrolledFingers.length === 0
-                enabled: screenLockPage.primaryReady && screenLockPage.fingerprintsAvailable && !screenLockController.busy
+                enabled: screenLockPage.fingerprintsAvailable && !screenLockController.busy
                 flat: true
                 label1.text: qsTr("Finger to enroll")
                 label2.text: screenLockPage.fingerprintsAvailable
@@ -298,8 +297,9 @@ ColumnLayout {
             Button {
                 visible: screenLockPage.readerAvailable && screenLockPage.enrollmentStep === "list"
                          && screenLockPage.remainingFingers.length > 0 && screenLockPage.enrolledFingers.length === 0
-                enabled: screenLockPage.primaryReady && screenLockPage.fingerprintsAvailable
+                enabled: screenLockPage.fingerprintsAvailable
                          && !screenLockController.busy && fingerSelector.currentIndex >= 0
+                Layout.alignment: Qt.AlignRight
                 text: qsTr("Enroll Fingerprint")
                 onClicked: {
                     screenLockPage.acceptedScans = 0
