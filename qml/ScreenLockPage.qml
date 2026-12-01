@@ -256,6 +256,14 @@ ColumnLayout {
                              ? qsTr("This device has a fingerprint reader.")
                              : qsTr("You can use your password or PIN to unlock your screen.")
                 label2.wrapMode: Text.Wrap
+                template.content: Button {
+                    visible: screenLockPage.readerAvailable && screenLockPage.remainingFingers.length > 0
+                             && screenLockPage.enrolledFingers.length === 0
+                    enabled: screenLockPage.fingerprintsAvailable && !screenLockController.busy
+                    Layout.alignment: Qt.AlignRight
+                    text: qsTr("Enroll Fingerprint")
+                    onClicked: fingerprintDialog.open()
+                }
             }
 
             Maui.FlexSectionItem {
@@ -269,15 +277,6 @@ ColumnLayout {
                     return finger ? finger.name : key
                 }).join(qsTr(", ")))
                 label2.wrapMode: Text.Wrap
-            }
-
-            Button {
-                visible: screenLockPage.readerAvailable && screenLockPage.remainingFingers.length > 0
-                         && screenLockPage.enrolledFingers.length === 0
-                enabled: screenLockPage.fingerprintsAvailable && !screenLockController.busy
-                Layout.alignment: Qt.AlignRight
-                text: qsTr("Enroll Fingerprint")
-                onClicked: fingerprintDialog.open()
             }
         }
     }
