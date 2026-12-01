@@ -12,11 +12,6 @@ ColumnLayout {
     property bool readerChecked: false
     property bool fingerprintsAvailable: false
     property var enrolledFingers: []
-    property string enrollmentStep: "list"
-    property string enrollmentFeedback: ""
-    property string scanType: ""
-    property int acceptedScans: 0
-    property int totalScans: 0
     property string pinStep: "create"
     property string draftPin: ""
     readonly property var fingerChoices: [
@@ -66,9 +61,9 @@ ColumnLayout {
             fingerprintsAvailable = false
             screenLockController.refresh()
         } else {
+            if (fingerprintDialog)
+                fingerprintDialog.close()
             screenLockController.cancelFingerprintEnrollment()
-            enrollmentStep = "list"
-            enrollmentFeedback = ""
         }
     }
     Component.onDestruction: if (screenLockController) screenLockController.cancelFingerprintEnrollment()
@@ -276,69 +271,197 @@ ColumnLayout {
                 label2.wrapMode: Text.Wrap
             }
 
-            Maui.FlexSectionItem {
-                Layout.fillWidth: true
-                visible: screenLockPage.readerAvailable && screenLockPage.enrollmentStep === "list"
-                         && screenLockPage.remainingFingers.length > 0 && screenLockPage.enrolledFingers.length === 0
-                enabled: screenLockPage.fingerprintsAvailable && !screenLockController.busy
-                flat: true
-                label1.text: qsTr("Finger to enroll")
-                label2.text: screenLockPage.fingerprintsAvailable
-                             ? qsTr("Choose the finger you’ll use to unlock your screen.")
-                             : qsTr("Could not read enrolled fingerprints. Try this step again later.")
-                label2.wrapMode: Text.Wrap
-                template.content: ComboBox {
-                    id: fingerSelector
-                    model: screenLockPage.remainingFingers.map(finger => finger.name)
-                    Accessible.name: qsTr("Finger to enroll")
-                }
-            }
-
             Button {
-                visible: screenLockPage.readerAvailable && screenLockPage.enrollmentStep === "list"
-                         && screenLockPage.remainingFingers.length > 0 && screenLockPage.enrolledFingers.length === 0
-                enabled: screenLockPage.fingerprintsAvailable
-                         && !screenLockController.busy && fingerSelector.currentIndex >= 0
+                visible: screenLockPage.readerAvailable && screenLockPage.remainingFingers.length > 0
+                         && screenLockPage.enrolledFingers.length === 0
+                enabled: screenLockPage.fingerprintsAvailable && !screenLockController.busy
                 Layout.alignment: Qt.AlignRight
                 text: qsTr("Enroll Fingerprint")
-                onClicked: {
-                    screenLockPage.acceptedScans = 0
-                    screenLockPage.totalScans = 0
-                    screenLockPage.scanType = ""
-                    screenLockPage.enrollmentFeedback = ""
-                    screenLockPage.enrollmentStep = "starting"
-                    screenLockController.enrollFingerprint(screenLockPage.remainingFingers[fingerSelector.currentIndex].key)
+                onClicked: fingerprintDialog.open()
+            }
+        }
+    }
+
+    Maui.InfoDialog {
+        id: fingerprintDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding {
+            target: fingerprintDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + fingerprintDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding {
+            target: fingerprintDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
+        title: step !== "list" ? selectedName : qsTr("Fingerprints for %1").arg(screenLockController.username)
+        modal: true
+        standardButtons: Dialog.Cancel | Dialog.Apply
+        property string step: "list"
+        property string selectedName: ""
+        property string scanType: ""
+        property string feedback: ""
+        property int acceptedScans: 0
+        property int totalScans: 0
+
+        function showList() {
+            screenLockController.cancelFingerprintEnrollment()
+            screenLockPage.fingerprintsAvailable = false
+            screenLockController.refreshFingerprints()
+            feedback = ""
+            step = "list"
+        }
+
+        function enroll(finger) {
+            selectedName = finger.name
+            acceptedScans = 0
+            totalScans = 0
+            scanType = ""
+            feedback = ""
+            step = "starting"
+            screenLockController.enrollFingerprint(finger.key)
+        }
+
+        onOpened: showList()
+        onAboutToHide: screenLockController.cancelFingerprintEnrollment()
+        onClosed: step = "list"
+        Component.onCompleted: {
+            standardButton(Dialog.Cancel).visible = Qt.binding(() => step === "list")
+            const action = standardButton(Dialog.Apply)
+            action.text = Qt.binding(() => {
+                switch (step) {
+                case "list": return qsTr("Enroll Fingerprint")
+                case "complete": return qsTr("Done")
+                case "failed": return qsTr("Back")
+                default: return qsTr("Cancel")
+                }
+            })
+            action.Maui.Controls.status = Qt.binding(() => step === "list" || step === "complete"
+                ? Maui.Controls.Positive : Maui.Controls.Normal)
+            action.enabled = Qt.binding(() => step !== "list" || (!screenLockController.busy
+                && screenLockPage.fingerprintsAvailable && fingerSelector.currentIndex >= 0))
+        }
+        onApplied: {
+            if (step === "complete")
+                close()
+            else if (step !== "list")
+                showList()
+            else
+                enroll(screenLockPage.remainingFingers[fingerSelector.currentIndex])
+        }
+
+        Maui.FlexSectionItem {
+            id: fingerField
+            Layout.fillWidth: true
+            wide: false
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
+            label2.wrapMode: Text.WordWrap
+            visible: fingerprintDialog.step === "list"
+            label1.text: qsTr("Finger to enroll")
+            label2.text: !screenLockPage.readerAvailable ? qsTr("No fingerprint reader available.")
+                         : !screenLockPage.fingerprintsAvailable ? qsTr("Fingerprint list unavailable.")
+                         : qsTr("Choose the finger you will scan.")
+            ComboBox {
+                id: fingerSelector
+                Layout.fillWidth: true
+                enabled: !screenLockController.busy && screenLockPage.fingerprintsAvailable
+                model: screenLockPage.remainingFingers.map(finger => finger.name)
+                Accessible.name: fingerField.label1.text
+            }
+        }
+
+        Maui.GridItemTemplate {
+            Layout.fillWidth: true
+            visible: fingerprintDialog.step !== "list"
+            iconComponent: Component {
+                Item {
+                    implicitHeight: Maui.Style.iconSizes.big
+                    implicitWidth: implicitHeight
+                    Canvas {
+                        anchors.centerIn: parent
+                        width: Math.min(parent.width, Maui.Style.iconSizes.big)
+                        height: width
+                        readonly property color ink: Maui.Theme.textColor
+                        onInkChanged: requestPaint()
+                        onPaint: {
+                            const ctx = getContext("2d")
+                            ctx.reset()
+                            // Normalized ridge coordinates scale with the theme icon size.
+                            ctx.scale(width, height)
+                            ctx.strokeStyle = ink
+                            ctx.lineWidth = 0.045
+                            ctx.lineCap = "round"
+                            ctx.beginPath()
+                            ctx.moveTo(0.14, 0.30)
+                            ctx.bezierCurveTo(0.31, 0.04, 0.68, 0.03, 0.86, 0.30)
+                            ctx.moveTo(0.09, 0.53)
+                            ctx.bezierCurveTo(0.10, 0.14, 0.77, 0.04, 0.89, 0.51)
+                            ctx.moveTo(0.12, 0.73)
+                            ctx.bezierCurveTo(0.24, 0.58, 0.13, 0.36, 0.43, 0.30)
+                            ctx.bezierCurveTo(0.69, 0.24, 0.79, 0.44, 0.81, 0.62)
+                            ctx.moveTo(0.22, 0.82)
+                            ctx.bezierCurveTo(0.40, 0.63, 0.23, 0.45, 0.46, 0.41)
+                            ctx.bezierCurveTo(0.71, 0.36, 0.64, 0.70, 0.84, 0.76)
+                            ctx.moveTo(0.32, 0.89)
+                            ctx.bezierCurveTo(0.52, 0.69, 0.36, 0.54, 0.49, 0.52)
+                            ctx.bezierCurveTo(0.59, 0.51, 0.53, 0.75, 0.74, 0.85)
+                            ctx.moveTo(0.49, 0.64)
+                            ctx.bezierCurveTo(0.49, 0.78, 0.54, 0.87, 0.63, 0.93)
+                            ctx.stroke()
+                        }
+                    }
                 }
             }
-
-            Label {
-                Layout.fillWidth: true
-                visible: screenLockPage.enrollmentStep !== "list"
-                text: screenLockPage.enrollmentFeedback.length > 0 ? screenLockPage.enrollmentFeedback
-                      : screenLockPage.enrollmentStep === "starting" ? qsTr("Preparing the fingerprint reader…")
-                      : screenLockPage.enrollmentStep === "complete" ? qsTr("Your fingerprint is ready.")
-                      : screenLockPage.scanType === "swipe" ? qsTr("Swipe your finger across the reader, then repeat.")
-                      : qsTr("Touch the reader, then lift your finger and repeat.")
-                wrapMode: Text.Wrap
+            label1.font: Maui.Style.h1Font
+            label2.wrapMode: Text.WordWrap
+            labelSizeHint: label1.implicitHeight + label2.implicitHeight + Maui.Style.space.medium
+            text1: {
+                if (fingerprintDialog.step === "complete") return qsTr("100%")
+                if (fingerprintDialog.step === "scanning" && fingerprintDialog.totalScans > 0)
+                    return qsTr("%1%").arg(Math.min(99, Math.floor(100 * fingerprintDialog.acceptedScans / fingerprintDialog.totalScans)))
+                return ""
             }
-
-            ProgressBar {
-                Layout.fillWidth: true
-                visible: screenLockPage.enrollmentStep === "starting" || screenLockPage.enrollmentStep === "scanning"
-                indeterminate: screenLockPage.totalScans <= 0
-                to: Math.max(1, screenLockPage.totalScans)
-                value: Math.min(screenLockPage.acceptedScans, Math.max(0, screenLockPage.totalScans - 1))
-            }
-
-            Button {
-                visible: screenLockPage.enrollmentStep !== "list"
-                text: screenLockController.enrolling ? qsTr("Cancel")
-                      : screenLockPage.enrollmentStep === "complete" ? qsTr("Done") : qsTr("Try Again")
-                onClicked: {
-                    screenLockController.cancelFingerprintEnrollment()
-                    screenLockPage.enrollmentStep = "list"
-                    screenLockPage.enrollmentFeedback = ""
+            text2: {
+                if (fingerprintDialog.feedback) return fingerprintDialog.feedback
+                switch (fingerprintDialog.step) {
+                case "starting": return qsTr("Preparing the reader…")
+                case "scanning":
+                    if (fingerprintDialog.scanType === "swipe") return qsTr("Swipe your finger across the reader, then repeat.")
+                    if (fingerprintDialog.scanType === "press") return qsTr("Touch the reader, then lift your finger and repeat.")
+                    return qsTr("Scan your finger again until enrollment is complete.")
+                case "complete": return qsTr("Fingerprint added.")
+                default: return ""
                 }
+            }
+        }
+        ProgressBar {
+            Layout.fillWidth: true
+            visible: fingerprintDialog.step === "scanning" && fingerprintDialog.totalScans > 0
+            indeterminate: false
+            to: Math.max(1, fingerprintDialog.totalScans)
+            value: fingerprintDialog.acceptedScans
+        }
+        Connections {
+            target: screenLockController
+            function onEnrollmentReady(scanType, stages) {
+                fingerprintDialog.scanType = scanType
+                fingerprintDialog.totalScans = stages
+                fingerprintDialog.step = "scanning"
+            }
+            function onEnrollmentScanAccepted() {
+                fingerprintDialog.acceptedScans++
+                fingerprintDialog.feedback = ""
+            }
+            function onEnrollmentFeedback(message) { fingerprintDialog.feedback = message }
+            function onEnrollmentFinished(success, message) {
+                fingerprintDialog.feedback = message
+                fingerprintDialog.step = success ? "complete" : "failed"
             }
         }
     }
@@ -363,20 +486,6 @@ ColumnLayout {
         function onFingerprintsListed(fingers, available) {
             screenLockPage.enrolledFingers = fingers
             screenLockPage.fingerprintsAvailable = available
-        }
-        function onEnrollmentReady(scanType, stages) {
-            screenLockPage.scanType = scanType
-            screenLockPage.totalScans = stages
-            screenLockPage.enrollmentStep = "scanning"
-        }
-        function onEnrollmentScanAccepted() {
-            screenLockPage.acceptedScans++
-            screenLockPage.enrollmentFeedback = ""
-        }
-        function onEnrollmentFeedback(message) { screenLockPage.enrollmentFeedback = message }
-        function onEnrollmentFinished(success, message) {
-            screenLockPage.enrollmentFeedback = message
-            screenLockPage.enrollmentStep = success ? "complete" : "failed"
         }
     }
 }

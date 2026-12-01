@@ -30,6 +30,7 @@ public:
     bool busy() const { return m_credentialBusy || m_enrolling; }
 
     Q_INVOKABLE void refresh();
+    Q_INVOKABLE void refreshFingerprints();
     Q_INVOKABLE void setPin(const QString &newPin);
     Q_INVOKABLE void enrollFingerprint(const QString &finger);
     Q_INVOKABLE void cancelFingerprintEnrollment();
@@ -50,7 +51,6 @@ private Q_SLOTS:
 
 private:
     void runPin(const QString &operation, const QString &newPin = {});
-    void refreshFingerprints();
     void setCredentialBusy(bool busy);
     void setEnrolling(bool enrolling);
     QString m_readerPath;
