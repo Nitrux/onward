@@ -48,6 +48,11 @@ public:
 
 static bool isLiveSession()
 {
+    QFile commandLine(QStringLiteral("/proc/cmdline"));
+    if (commandLine.open(QIODevice::ReadOnly)
+        && commandLine.readAll().simplified().split(' ').contains(QByteArrayLiteral("boot=casper")))
+        return true;
+
     const QStringList directories {
         QStringLiteral("/cdrom/casper"),
         QStringLiteral("/run/live/medium/casper"),
