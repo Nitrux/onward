@@ -14,6 +14,7 @@
 #include <QProcess>
 #include <QDebug>
 #include <QSettings>
+#include <QUrl>
 #include <QStandardPaths>
 #include <KColorScheme>
 #include <KConfig>
@@ -67,6 +68,21 @@ AppearanceController::AppearanceController(QObject *parent)
 {
     connect(m_theme, &MauiMan::ThemeManager::adaptiveColorSchemeEnabledChanged,
             this, &AppearanceController::refresh);
+    connect(m_theme, &MauiMan::ThemeManager::adaptiveColorSchemeSourceChanged,
+            this, &AppearanceController::refresh);
+    connect(&m_wallpaperProcess, &QProcess::stateChanged, this, [this] { Q_EMIT changed(); });
+    connect(&m_wallpaperProcess, &QProcess::errorOccurred, this, [this](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            m_error = tr("Could not start Workspace Settings to apply wallpaper colors.");
+            refresh();
+        }
+    });
+    connect(&m_wallpaperProcess, qOverload<int, QProcess::ExitStatus>(&QProcess::finished),
+            this, [this](int code, QProcess::ExitStatus status) {
+        if (code != 0 || status != QProcess::NormalExit)
+            m_error = tr("Could not update your wallpaper settings. Try again or use Workspace Settings.");
+        refresh();
+    });
     m_reloadTimer.setSingleShot(true);
     m_reloadTimer.setInterval(150);
     const auto schedule = [this] { m_reloadTimer.start(); };
@@ -92,16 +108,79 @@ bool AppearanceController::wallpaperColorsEnabled() const
 
 bool AppearanceController::lightSelected() const
 {
-    return m_scheme.compare(schemeName(false), Qt::CaseInsensitive) == 0;
+    return !wallpaperColorsEnabled() && m_scheme.compare(schemeName(false), Qt::CaseInsensitive) == 0;
 }
 
 bool AppearanceController::darkSelected() const
 {
-    return m_scheme.compare(schemeName(true), Qt::CaseInsensitive) == 0;
+    return !wallpaperColorsEnabled() && m_scheme.compare(schemeName(true), Qt::CaseInsensitive) == 0;
 }
 
 bool AppearanceController::lightAvailable() const { return !colorSchemeFilePath(schemeName(false)).isEmpty(); }
 bool AppearanceController::darkAvailable() const { return !colorSchemeFilePath(schemeName(true)).isEmpty(); }
+
+void AppearanceController::setWallpaperColorsEnabled(bool enabled)
+{
+    if (applying() || wallpaperColorsEnabled() == enabled)
+        return;
+    m_error.clear();
+    const QString executable = QStandardPaths::findExecutable(QStringLiteral("maui-settings"));
+    if (executable.isEmpty()) {
+        m_error = tr("Could not start Workspace Settings to apply wallpaper colors.");
+        Q_EMIT changed();
+        return;
+    }
+    m_wallpaperProcess.start(executable, {QStringLiteral("--set-wallpaper-colors"),
+                                        enabled ? QStringLiteral("on") : QStringLiteral("off")});
+}
+
+QVariantList AppearanceController::wallpaperChoices() const
+{
+    const QStringList names {
+        QStringLiteral("Arcs"), QStringLiteral("ChangeTheRules"), QStringLiteral("ChangeTheRules-Light"),
+        QStringLiteral("Randa_2"), QStringLiteral("Green")
+    };
+    const QStringList images {
+        QStringLiteral("3024x2016.jpg"), QStringLiteral("2560x1440.png"), QStringLiteral("2560x1440.png"),
+        QStringLiteral("2624x1968.png"), QStringLiteral("4608x3072.jpg")
+    };
+    QVariantList choices;
+    for (qsizetype i = 0; i < names.size(); ++i) {
+        const QString base = QStringLiteral("wallpapers/") + names[i] + QStringLiteral("/contents/");
+        const QString path = QStandardPaths::locate(QStandardPaths::GenericDataLocation, base + QStringLiteral("images/") + images[i]);
+        const QString preview = QStandardPaths::locate(QStandardPaths::GenericDataLocation,
+            base + (names[i] == QStringLiteral("Green") ? QStringLiteral("screenshot.jpg") : QStringLiteral("screenshot.png")));
+        choices.append(QVariantMap {
+            {QStringLiteral("name"), names[i]},
+            {QStringLiteral("path"), path.isEmpty() ? QString() : QFileInfo(path).canonicalFilePath()},
+            {QStringLiteral("preview"), preview.isEmpty() ? QUrl() : QUrl::fromLocalFile(preview)}
+        });
+    }
+    return choices;
+}
+
+QString AppearanceController::currentWallpaper() const
+{
+    return QFileInfo(m_theme->adaptiveColorSchemeSource()).canonicalFilePath();
+}
+
+void AppearanceController::selectWallpaper(const QString &path)
+{
+    if (applying())
+        return;
+    m_error.clear();
+    const QString selectedPath = !path.isEmpty() && path == currentWallpaper()
+        ? QStandardPaths::locate(QStandardPaths::GenericDataLocation,
+                                QStringLiteral("wallpapers/Blossom/contents/images/2560x1440.png"))
+        : path;
+    const QString executable = QStandardPaths::findExecutable(QStringLiteral("maui-settings"));
+    if (selectedPath.isEmpty() || executable.isEmpty()) {
+        m_error = tr("This wallpaper is not available. You can choose another one in Workspace Settings.");
+        Q_EMIT changed();
+        return;
+    }
+    m_wallpaperProcess.start(executable, {QStringLiteral("--set-wallpaper"), selectedPath});
+}
 
 bool AppearanceController::marinaAutoHide() const
 {
@@ -164,7 +243,7 @@ void AppearanceController::refresh()
 void AppearanceController::apply(bool dark)
 {
     m_error.clear();
-    if (wallpaperColorsEnabled()) {
+    if (wallpaperColorsEnabled() || changingWallpaperColors()) {
         Q_EMIT changed();
         return;
     }

@@ -130,12 +130,10 @@ Flickable {
                 onClicked: welcomeScroll.discover()
             }
 
-            ToolSeparator {
+            Label {
                 visible: liveSession
-                Layout.preferredHeight: discoverButton.implicitHeight / 2
                 Layout.alignment: Qt.AlignVCenter
-                bottomPadding: Maui.Style.space.small
-                topPadding: Maui.Style.space.small
+                text: qsTr("or")
             }
 
             Button {

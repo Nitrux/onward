@@ -72,7 +72,7 @@ ColumnLayout {
                 flat: false
                 checked: modelData.dark ? appearanceController.darkSelected : appearanceController.lightSelected
                 checkedIconSource: "emblem-default"
-                enabled: !appearanceController.wallpaperColorsEnabled
+                enabled: !appearanceController.wallpaperColorsEnabled && !appearanceController.changingWallpaperColors
                          && (modelData.dark ? appearanceController.darkAvailable : appearanceController.lightAvailable)
                 layer.enabled: !enabled
                 layer.effect: MultiEffect {
@@ -90,6 +90,86 @@ ColumnLayout {
                 Accessible.checkable: true
                 Accessible.checked: checked
                 onClicked: appearanceController.apply(modelData.dark)
+            }
+        }
+    }
+
+    Rectangle {
+        Layout.fillWidth: true
+        opacity: Math.max(0, appearanceHeader.reveal - 2)
+        implicitHeight: wallpaperColorsLayout.implicitHeight + Maui.Style.contentMargins * 2
+        radius: Maui.Style.radiusV
+        color: Maui.Theme.alternateBackgroundColor
+        border.color: Maui.Theme.backgroundColor
+
+        ColumnLayout {
+            id: wallpaperColorsLayout
+            anchors.fill: parent
+            anchors.margins: Maui.Style.contentMargins
+            spacing: Maui.Style.space.small
+
+            Maui.SectionHeader {
+                Layout.fillWidth: true
+                text1: qsTr("Wallpaper colors")
+                text2: qsTr("Match your workspace colors to your wallpaper.")
+                label2.wrapMode: Text.Wrap
+            }
+
+            Maui.FlexSectionItem {
+                id: wallpaperColorsRow
+                Layout.fillWidth: true
+                flat: true
+                label1.text: qsTr("Use wallpaper colors")
+                label2.text: qsTr("Derive the full MauiKit palette from the selected wallpaper.")
+                label2.wrapMode: Text.Wrap
+                template.content: Switch {
+                    Accessible.name: wallpaperColorsRow.label1.text
+                    enabled: !appearanceController.applying
+                    checked: appearanceController.wallpaperColorsEnabled
+                    onToggled: appearanceController.wallpaperColorsEnabled = checked
+                }
+            }
+
+            Maui.FlexSectionItem {
+                Layout.fillWidth: true
+                visible: appearanceController.wallpaperColorsEnabled
+                flat: false
+                iconSource: "emblem-info"
+                label1.text: qsTr("More color options")
+                label2.text: qsTr("Use Workspace Settings to synchronize window border colors and Vicinae with your theme.")
+                label2.wrapMode: Text.Wrap
+            }
+
+            RowLayout {
+                Layout.fillWidth: true
+                spacing: Maui.Style.space.small
+
+                Repeater {
+                    model: appearanceController.wallpaperChoices
+                    delegate: Maui.GridBrowserDelegate {
+                        required property var modelData
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                        Layout.minimumWidth: 0
+                        Layout.preferredWidth: Maui.Style.units.gridUnit * 8
+                        implicitHeight: Math.max(0, width - leftPadding - rightPadding) * 2 / 3
+                                        + topPadding + bottomPadding + template.labelSizeHint + spacing
+                        flat: false
+                        enabled: !appearanceController.applying && modelData.path.length > 0
+                        checked: modelData.path.length > 0 && appearanceController.currentWallpaper === modelData.path
+                        checkedIconSource: "emblem-default"
+                        imageSource: modelData.preview
+                        imageWidth: Math.ceil(Math.max(0, width - leftPadding - rightPadding) * Screen.devicePixelRatio)
+                        imageHeight: Math.ceil(imageWidth * 2 / 3)
+                        fillMode: Image.PreserveAspectCrop
+                        label1.text: modelData.name
+                        Accessible.role: Accessible.RadioButton
+                        Accessible.name: modelData.name
+                        Accessible.checkable: true
+                        Accessible.checked: checked
+                        onClicked: appearanceController.selectWallpaper(modelData.path)
+                    }
+                }
             }
         }
     }
