@@ -131,15 +131,18 @@ ColumnLayout {
                 label2.wrapMode: Text.Wrap
             }
 
-            Label {
+            Maui.FlexSectionItem {
                 Layout.fillWidth: true
                 visible: !screenLockPage.primaryReady
                          && (!screenLockController.pinAvailable || !screenLockController.pinStatusKnown)
-                text: !screenLockController.pinAvailable
+                flat: false
+                iconSource: "emblem-warning"
+                label1.text: qsTr("PIN setup")
+                label2.text: !screenLockController.pinAvailable
                       ? qsTr("PIN setup is unavailable. You can continue using your account password.")
                       : screenLockController.credentialBusy ? qsTr("Checking PIN setup…")
                       : qsTr("Could not read your PIN settings. You can set up a PIN later in Workspace Settings.")
-                wrapMode: Text.Wrap
+                label2.wrapMode: Text.Wrap
             }
 
             ColumnLayout {
@@ -224,12 +227,15 @@ ColumnLayout {
                 label2.wrapMode: Text.Wrap
             }
 
-            Label {
+            Maui.FlexSectionItem {
                 Layout.fillWidth: true
                 visible: screenLockPage.credentialFeedback.length > 0 && !screenLockPage.primaryReady
                          && screenLockPage.credentialFeedback !== qsTr("The PINs do not match. Enter your PIN again.")
-                text: screenLockPage.credentialFeedback
-                wrapMode: Text.Wrap
+                flat: false
+                iconSource: "emblem-error"
+                label1.text: qsTr("PIN setup")
+                label2.text: screenLockPage.credentialFeedback
+                label2.wrapMode: Text.Wrap
             }
         }
     }

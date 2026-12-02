@@ -9,6 +9,7 @@
 
 #include <QApplication>
 #include <QDate>
+#include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QProcess>
@@ -43,6 +44,22 @@ public:
         return status == 0 && enabled() == enable;
     }
 };
+
+static bool isLiveSession()
+{
+    const QStringList directories {
+        QStringLiteral("/cdrom/casper"),
+        QStringLiteral("/run/live/medium/casper"),
+        QStringLiteral("/run/initramfs/live/casper")
+    };
+    for (const QString &directory : directories) {
+        const QDir dir(directory);
+        if (!dir.entryList({QStringLiteral("*.squashfs"), QStringLiteral("*.dwarfs")},
+                           QDir::Files | QDir::Readable).isEmpty())
+            return true;
+    }
+    return false;
+}
 
 static QString distributionRelease()
 {
@@ -103,6 +120,7 @@ int main(int argc, char *argv[])
     ScreenLockController screenLockController;
     AppearanceController appearanceController;
     QQmlApplicationEngine engine;
+    engine.rootContext()->setContextProperty(QStringLiteral("liveSession"), isLiveSession());
     engine.rootContext()->setContextProperty(QStringLiteral("distributionRelease"), distributionRelease());
     engine.rootContext()->setContextProperty(QStringLiteral("loginService"), &loginService);
     engine.rootContext()->setContextProperty(QStringLiteral("wirelessController"), &wirelessController);
