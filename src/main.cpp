@@ -56,7 +56,7 @@ static bool isLiveSession()
     for (const QString &directory : directories) {
         const QDir dir(directory);
         if (!dir.entryList({QStringLiteral("*.squashfs"), QStringLiteral("*.dwarfs")},
-                           QDir::Files | QDir::Readable).isEmpty())
+                           QDir::Files).isEmpty())
             return true;
     }
     return false;
