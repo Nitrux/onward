@@ -5,6 +5,8 @@ qt_add_executable(onward
     wirelesscontroller.h
     screenlockcontroller.cpp
     screenlockcontroller.h
+    appearancecontroller.cpp
+    appearancecontroller.h
     ../assets/assets.qrc
 )
 
@@ -13,6 +15,7 @@ set(onward_qml_names
     WelcomePage.qml
     WirelessPage.qml
     ScreenLockPage.qml
+    AppearancePage.qml
     AnnotatedSlideshow.qml
     WorkspacePage.qml
     KeybindsPage.qml
@@ -41,7 +44,10 @@ qt_add_qml_module(onward
 target_link_libraries(onward
     PRIVATE
         MauiKit4
+        MauiMan4::MauiMan4
         KF6::CoreAddons
+        KF6::ConfigCore
+        KF6::ColorScheme
         KF6::I18n
         KF6::I18nQml
         KF6::NetworkManagerQt

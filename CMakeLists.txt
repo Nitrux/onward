@@ -30,10 +30,11 @@ include(ECMFindQmlModule)
 include(FeatureSummary)
 
 find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS Core DBus Gui Qml Quick Widgets)
-find_package(KF6 ${REQUIRED_KF_VERSION} REQUIRED COMPONENTS CoreAddons I18n NetworkManagerQt)
+find_package(KF6 ${REQUIRED_KF_VERSION} REQUIRED COMPONENTS ColorScheme Config CoreAddons I18n NetworkManagerQt)
 set(QT_NO_PRIVATE_MODULE_WARNING ON CACHE BOOL
     "MauiKit uses Qt's private WaylandClient API" FORCE)
 find_package(MauiKit4 ${REQUIRED_MAUIKIT_VERSION} REQUIRED)
+find_package(MauiMan4 REQUIRED)
 ecm_find_qmlmodule(org.mauikit.controls 1.0)
 
 if(NOT CMAKE_CROSSCOMPILING)

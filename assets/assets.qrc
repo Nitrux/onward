@@ -1,6 +1,8 @@
 <RCC>
     <qresource prefix="/org/nitrux/onward">
         <file>aesthetic-fhs.svg</file>
+        <file>appearance/light.svg</file>
+        <file>appearance/dark.svg</file>
         <file>apps/apphub.png</file>
         <file>apps/builder.png</file>
         <file>apps/distrobox.png</file>

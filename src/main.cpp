@@ -5,6 +5,7 @@
 
 #include "wirelesscontroller.h"
 #include "screenlockcontroller.h"
+#include "appearancecontroller.h"
 
 #include <QApplication>
 #include <QDate>
@@ -100,11 +101,13 @@ int main(int argc, char *argv[])
     LoginService loginService;
     WirelessController wirelessController;
     ScreenLockController screenLockController;
+    AppearanceController appearanceController;
     QQmlApplicationEngine engine;
     engine.rootContext()->setContextProperty(QStringLiteral("distributionRelease"), distributionRelease());
     engine.rootContext()->setContextProperty(QStringLiteral("loginService"), &loginService);
     engine.rootContext()->setContextProperty(QStringLiteral("wirelessController"), &wirelessController);
     engine.rootContext()->setContextProperty(QStringLiteral("screenLockController"), &screenLockController);
+    engine.rootContext()->setContextProperty(QStringLiteral("appearanceController"), &appearanceController);
     engine.rootContext()->setContextObject(new KLocalizedQmlContext(&engine));
     engine.load(QUrl(QStringLiteral("qrc:/org/nitrux/onward/main.qml")));
 
