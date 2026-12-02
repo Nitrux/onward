@@ -117,16 +117,33 @@ Flickable {
             text: qsTr("© 2017-%1 Some Rights Reserved, made with <font color='red'><b>♥</b></font> by Nitrux Latinoamericana S.C.").arg(new Date().getFullYear())
         }
 
-        Button {
-            id: discoverButton
+        RowLayout {
             Layout.alignment: Qt.AlignHCenter
-            display: AbstractButton.TextOnly
-            text: qsTr("Discover Nitrux")
+            spacing: Maui.Style.space.medium
             opacity: Math.max(0, Math.min(1, welcomeLayout.reveal - 5))
             enabled: opacity >= 1
-            onClicked: welcomeScroll.discover()
 
+            Button {
+                id: discoverButton
+                display: AbstractButton.TextOnly
+                text: qsTr("Discover Nitrux")
+                onClicked: welcomeScroll.discover()
+            }
 
+            ToolSeparator {
+                visible: liveSession
+                Layout.preferredHeight: discoverButton.implicitHeight / 2
+                Layout.alignment: Qt.AlignVCenter
+                bottomPadding: Maui.Style.space.small
+                topPadding: Maui.Style.space.small
+            }
+
+            Button {
+                visible: liveSession
+                display: AbstractButton.TextOnly
+                text: qsTr("Install Nitrux")
+                onClicked: installerLauncher.launch()
+            }
         }
 
 

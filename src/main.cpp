@@ -9,6 +9,7 @@
 
 #include <QApplication>
 #include <QDate>
+#include <QDebug>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
@@ -60,6 +61,20 @@ static bool isLiveSession()
     }
     return false;
 }
+
+class InstallerLauncher : public QObject
+{
+    Q_OBJECT
+public:
+    Q_INVOKABLE void launch()
+    {
+        if (!isLiveSession())
+            return;
+        const QString executable = QStandardPaths::findExecutable(QStringLiteral("squiddy"));
+        if (executable.isEmpty() || !QProcess::startDetached(executable, QStringList{}))
+            qWarning() << "Could not launch the Nitrux installer";
+    }
+};
 
 static QString distributionRelease()
 {
@@ -116,6 +131,7 @@ int main(int argc, char *argv[])
     MauiApp::instance()->setIconName(QStringLiteral("onward"));
 
     LoginService loginService;
+    InstallerLauncher installerLauncher;
     WirelessController wirelessController;
     ScreenLockController screenLockController;
     AppearanceController appearanceController;
@@ -123,6 +139,7 @@ int main(int argc, char *argv[])
     engine.rootContext()->setContextProperty(QStringLiteral("liveSession"), isLiveSession());
     engine.rootContext()->setContextProperty(QStringLiteral("distributionRelease"), distributionRelease());
     engine.rootContext()->setContextProperty(QStringLiteral("loginService"), &loginService);
+    engine.rootContext()->setContextProperty(QStringLiteral("installerLauncher"), &installerLauncher);
     engine.rootContext()->setContextProperty(QStringLiteral("wirelessController"), &wirelessController);
     engine.rootContext()->setContextProperty(QStringLiteral("screenLockController"), &screenLockController);
     engine.rootContext()->setContextProperty(QStringLiteral("appearanceController"), &appearanceController);
