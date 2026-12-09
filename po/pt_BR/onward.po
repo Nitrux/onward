@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the onward package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: onward\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/onward/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c2d01f9cf5d669d92b2086479de26c718152a46c8f9c33dc8cd20129dd8e629",
+# "contextual:84bcab88f3ad9ad02e930e01d3949cb9e2bcc04dfe4cdd61ae6ea5559d7376d9"]]
+#: src/main.cpp:124
+msgid "A guide to using Nitrux."
+msgstr "Um guia para usar o Nitrux."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e5a6bcd5e6c99b23f5669b0880d965d1b6e6fce2b5c5765313444b074b351dbc",
+# "contextual:f941fb84c12d89ea94a2fb607580dc5ce0cf8caf7c86f66d0f5bcfdf34aca058"]]
+#: src/main.cpp:127
+msgid "Developer"
+msgstr "Desenvolvedor"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["469191d5658e46b0905b042e3d47a02aefbdcbf56f19ea758bffc6c3ac42e897",
+# "contextual:ccd7678112971c50d3e580da84cd3b7ccc2b8daa1516dbbf3310d684dbbb191a"]]
+#: src/main.cpp:122
+msgid "Onward"
+msgstr "Onward"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fee5cc790642a856f71be57edbe04241de90770dc6486fb56aa56836c8ffb9c6",
+# "contextual:7a85fc8f388454c5cfee53a65d9c3d8855a5b08c593e0621b2ec43f631dc2c07"]]
+#: src/main.cpp:126
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Criado pelo Nitrux | Construído com MauiKit"

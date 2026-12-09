@@ -91,3 +91,6 @@ set(CPACK_DEBIAN_PACKAGE_DEPENDS
     "mauikit (>= 4.0.5), openrc, libqt6svg6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window")
 set(CPACK_DEBIAN_PACKAGE_RECOMMENDS "nitrux-wallpapers")
 include(CPack)
+
+# Generated translation catalogs.
+include("${CMAKE_CURRENT_SOURCE_DIR}/translations/Translations.cmake" OPTIONAL)
