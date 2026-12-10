@@ -235,7 +235,12 @@ ColumnLayout {
                         id: buttons
                         anchors.bottom: parent.bottom
                         width: parent.width
-                        height: keyboard.unit
+                        height: {
+                            let contentHeight = keyboard.unit
+                            for (let i = 0; i < children.length; ++i)
+                                contentHeight = Math.max(contentHeight, children[i].implicitHeight)
+                            return contentHeight
+                        }
                         Repeater {
                             model: [qsTr("LMB"), qsTr("RMB")]
                             Rectangle {
@@ -243,12 +248,17 @@ ColumnLayout {
                                 required property string modelData
                                 readonly property bool down: index === 0 ? touchpad.leftDrag : touchpad.rightDrag
                                 width: buttons.width / 2
+                                implicitHeight: mouseButtonLegend.implicitHeight
                                 height: buttons.height
                                 radius: height * 0.12
                                 color: down ? Maui.Theme.highlightColor : Maui.Theme.alternateBackgroundColor
                                 border.color: touchpad.border.color
                                 Label {
+                                    id: mouseButtonLegend
                                     anchors.centerIn: parent
+                                    width: parent.width
+                                    horizontalAlignment: Text.AlignHCenter
+                                    wrapMode: Text.Wrap
                                     text: modelData
                                     color: parent.down ? Maui.Theme.highlightedTextColor : Maui.Theme.textColor
                                 }

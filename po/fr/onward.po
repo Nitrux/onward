@@ -20,16 +20,16 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a92efe363d3e244350c54b83bbf25b03406d6d88841bb077977863c78bcc2cdb",
-# "contextual:b3eedd9811ac2e32b3ec3285ed048a75e59ba873af19fd9a552516a04beb549e"]]
+# [["321490c7e4d4aeb00e6ed871933d859a1cbc436c2e167d8cd9f4c2e6f6692fb9",
+# "contextual:d2eb0dd7f93fae88a471a5eff8893cce3e4fc5e9e2faf24d68597075e8754a53"]]
 #: src/main.cpp:124
 msgid "A guide to using Nitrux."
-msgstr "Un guide pour utiliser Nitrux."
+msgstr "Un guide à l'utilisation de Nitrux."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c37cafd1a5bd62cb3d6b56d276e11f734d70b430b6c14280864f8ffee818ce83",
-# "contextual:0637a1f715424044438e68b38d0554fb577138a803a7c5ae73dee72d941683a7"]]
+# "contextual:5bbba73c357ccca1a013be6d9620c89696173c83f46dbb7586edf3f89562077b"]]
 #: src/main.cpp:127
 msgid "Developer"
 msgstr "Développeur"
@@ -37,7 +37,7 @@ msgstr "Développeur"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["469191d5658e46b0905b042e3d47a02aefbdcbf56f19ea758bffc6c3ac42e897",
-# "contextual:53e15842f49555474d026809098b792a9df530b62d2a3e08ec3160d3de82e49c"]]
+# "contextual:52bd4e0644f9a43bca2030f8fd0c35bbf63172f11755f851b58d3195e4dff23c"]]
 #: src/main.cpp:122
 msgid "Onward"
 msgstr "Onward"
@@ -45,7 +45,7 @@ msgstr "Onward"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["58888b99b892cc1ef327952f9c2e2abd23ecc69af7d0173ae6599a34d6b11c91",
-# "contextual:6fe7fe6f9da27f958845595f7e8b3974651d1f2da3518ce9bbc8c00eab8c2ff6"]]
+# "contextual:08e525bab4e54be5d5abb6eb3d1a1f59eafbe8efa69e9dcedf8f3dab7eda502c"]]
 #: src/main.cpp:126
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Créé par Nitrux | Construit avec MauiKit"

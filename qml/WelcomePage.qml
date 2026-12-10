@@ -54,7 +54,7 @@ Flickable {
             text1: distributionRelease.length > 0
                    ? qsTr("Welcome to Nitrux %1").arg(distributionRelease)
                    : qsTr("Welcome to Nitrux")
-            text2: qsTr("Nitrux is a Linux distribution with its own system architecture, software, and desktop experience. Explore the workspace, discover the tools included with Nitrux, and learn how to manage applications and system updates.")
+            text2: qsTr("Nitrux is a Linux distribution with its own system architecture, software, and desktop experience.")
             label1.font.pointSize: Maui.Style.fontSizes.enormous * 2
             label1.horizontalAlignment: Text.AlignHCenter
             label1.wrapMode: Text.Wrap
@@ -79,7 +79,7 @@ Flickable {
                 Maui.SectionHeader {
                     Layout.fillWidth: true
                     text1: qsTr("Take the Tour")
-                    text2: qsTr("Start the tour to try the dock, learn Hyprland keybinds, and explore how Nitrux manages apps and system updates.")
+                    text2: qsTr("Explore the Nitrux desktop, initial setup, software tools, security features, and system architecture.")
                     label2.wrapMode: Text.Wrap
                 }
                 Maui.FlexSectionItem {

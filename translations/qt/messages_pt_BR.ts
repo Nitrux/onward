@@ -5,38 +5,38 @@
         <message>
             <source>Could not start Workspace Settings to apply wallpaper colors.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0296d6345cf76aa46492aeea124fc2125df97c18649951969212813035cbae2e", "contextual:bf1ad56dab70585af8483fd8276affce99c3c5136b85e02c4ea04af5e03330bd"]]</translatorcomment>
-            <translation>Não foi possível iniciar as Configurações do Ambiente de Trabalho para aplicar as cores da parede de fundo.</translation>
+TolkTolk records: [["993198a7dbc2db85f29730c495e75c2be27a02bb0332edfb3af8f0eb875d3106", "contextual:97459c4dadcba3bdc82c902c4ed23baadf14e774748c904ca141b268cac79029"]]</translatorcomment>
+            <translation>Não foi possível iniciar as Configurações do Ambiente de Trabalho para aplicar as cores da papel de parede.</translation>
         </message>
         <message>
             <source>Could not update your wallpaper settings. Try again or use Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["104f7dfa7a486e1ae9e9be393cfbaadeacb3b0bcd4baffbb91a262b0b8d1fb62", "contextual:9d334293057ffedc869bb3da8f82fd5199a2a9defafe6845bcbabbe0e6abcf34"]]</translatorcomment>
-            <translation>Não foi possível atualizar suas configurações da parede de fundo. Tente novamente ou use as Configurações do Ambiente de Trabalho.</translation>
+TolkTolk records: [["d5916fb7a1c7ee65231b7ff4cc2a7ff1bc30b96eef2a5668f8dbefa6cdacb0f7", "contextual:148d9dbfb7ca259493d7f3f9d7d5a8488d97691c48bec0797e48db9e456964af"]]</translatorcomment>
+            <translation>Não foi possível atualizar suas configurações de papel de parede. Tente novamente ou use as Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>This wallpaper is not available. You can choose another one in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a4d0657e3342612781cd21c91da8c7f3b53ccd9a5841f16a2540a0fc2ae8c62a", "contextual:911c6a437dd5fb7e946bdd53e418de8260fb214163fe9573b90502acd1af37e2"]]</translatorcomment>
-            <translation>Esta parede de fundo não está disponível. Você pode escolher outra nas Configurações do Ambiente de Trabalho.</translation>
+TolkTolk records: [["4f183105262cdb0a4cb32d799190b24a85d8b17a95df2fca379d4e3931141084", "contextual:dffeb21a4382a678704b74896d0b83063c28d61360dfeae3b4223f5e30db03eb"]]</translatorcomment>
+            <translation>Este papel de parede não está disponível. Você pode escolher outro nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Your dock settings could not be saved. Try again or set them up later in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f21b76d0eebbc01d69eb84abaf142b8e83a70baca1a30d306c53c88d01bb846e", "contextual:1ee0405c309d3e6395530ce149514b89b78067e6533463f4dfcb0f7ee2287346"]]</translatorcomment>
-            <translation>Suas configurações da área de trabalho não puderam ser salvas. Tente novamente ou defina-as mais tarde nas Configurações do Ambiente de Trabalho.</translation>
+TolkTolk records: [["06d117ef95d3643fa6358345a04e97cd8343792ba28856b637601716947bb1fb", "contextual:8d0c79c3df89071d863ba170e591eb758c318b9170466529376cba014b6b7c4b"]]</translatorcomment>
+            <translation>Suas configurações da Dock não puderam ser salvas. Tente novamente ou configure-as mais tarde nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>This appearance is not available. You can choose another one or set it up later in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d46cc339f0369013011509cc77a0ee98bc54ecd266aa0e35a17fca47cd3900cb", "contextual:34d10e3dab9a2593765bcc9ef24626673db45b3371c6ccdabf8511e6808e720e"]]</translatorcomment>
-            <translation>Esta aparência não está disponível. Você pode escolher outra ou defini-la mais tarde nas Configurações do Ambiente de Trabalho.</translation>
+TolkTolk records: [["c8421c1251fc6a732a0acf01bebcf43e90cbf2a4fd109d1ced2457f7e020f868", "contextual:ae1fbe28cf62e11c7a827bd4a3f79552072d7b53ff7ae605e30fdca8dec423db"]]</translatorcomment>
+            <translation>Esta aparência não está disponível. Você pode escolher outra ou configurá-la mais tarde nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Could not save your appearance. Try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bbbff4d5779fff091d1a023403c46ec442d82ca3ea012d1dc659320054e6fdf9", "contextual:6b81a32752fb018021d09944a791ba54e126f829593fe5d476a4733e681a3673"]]</translatorcomment>
-            <translation>Não foi possível salvar sua aparência. Tente novamente.</translation>
+TolkTolk records: [["5c25bcdf59a3aaf75306f8d0230e68630a41fb3a9871b6ab498978eac9da3568", "contextual:da644c1d59483fabf3fa266f33697da2e6d7d887d84c6fe2fae2228cb23c5b5d"]]</translatorcomment>
+            <translation>Não foi possível salvar suas configurações de aparência. Tente novamente.</translation>
         </message>
     </context>
     <context>
@@ -44,146 +44,146 @@ TolkTolk records: [["bbbff4d5779fff091d1a023403c46ec442d82ca3ea012d1dc659320054e
         <message>
             <source>Select an Appearance</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5f2061c3d7c99bcc009dd4ab09770552e41a12a0d561dd44cb0666c04be978b6", "contextual:8fd2b445ddf97a02aa8507131e9cbaa26c0b67a3c9e42a7a81292e19c070deb9"]]</translatorcomment>
+TolkTolk records: [["5f2061c3d7c99bcc009dd4ab09770552e41a12a0d561dd44cb0666c04be978b6", "contextual:1404e910326715a97e1e2d88d4484a387d5d324eb5fe37fd01ddc2e1c1bb357e"]]</translatorcomment>
             <translation>Escolha uma aparência</translation>
         </message>
         <message>
             <source>Choose a light or dark look for your workspace. You can change this any time from Valenz or Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["563948120daccc2fdf9ad146a0f8b4009c74ccf58ec99d2f03bf6a5f44cc2e3a", "contextual:2a466da447015361185ac08224714d400a4ca5e3dfca20d9aa54a6ddeab3ef8d"]]</translatorcomment>
-            <translation>Escolha um visual claro ou escuro para sua área de trabalho. Você pode alterá-lo a qualquer momento nas Configurações do Valenz ou da Área de Trabalho.</translation>
+TolkTolk records: [["134cd64f8c2c5c544ce04328d2bbea8ce186fa010efdbb0804e0d1f8e711954c", "contextual:b3d8f826c82e60a9bb7fe03c361ee9cffe489e2da368cfc2d196c6c6960dd425"]]</translatorcomment>
+            <translation>Escolha um visual claro ou escuro para seu espaço de trabalho. Você pode alterá-lo a qualquer momento através do Valenz ou das Configurações do Espaço de Trabalho.</translation>
         </message>
         <message>
             <source>Custom color scheme active</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9015f27643a5067d038bf20c34134c90987c235e997a15fd0b01c91879d0e3ec", "contextual:4bf3630187b3dbbedfe90866ab02db6696efeeddfe028081843423090dd06d04"]]</translatorcomment>
+TolkTolk records: [["9015f27643a5067d038bf20c34134c90987c235e997a15fd0b01c91879d0e3ec", "contextual:523ee8a2ae8646b506551fb8c726a8798b1ccf4a2f583d7de93a7d49dd45dddf"]]</translatorcomment>
             <translation>Esquema de cores personalizado ativado</translation>
         </message>
         <message>
             <source>Use Workspace Settings to change themes.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["eafb2390ccd0eea76641ee57cdda65aa3979edd7bb44b0cb7522abc5736cee22", "contextual:99745a53c0df98fe8daa64377e525b69a84b58cddb4ab68cf53ace14986bf79a"]]</translatorcomment>
-            <translation>Use as Configurações da Área de Trabalho para alterar os temas.</translation>
+TolkTolk records: [["ba99f50e6475fa443e7c3b21fd14f9d8980805a2531f0aa6a41697b40e063847", "contextual:7fb9c9fd4ad94032ca2934bfd26d40f9da29d619873bba11b5109868c9383b5a"]]</translatorcomment>
+            <translation>Use as Configurações do Ambiente de Trabalho para alterar os temas.</translation>
         </message>
         <message>
             <source>Light</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2f3e8dcc246498504bc7fef416082aebd9869d8c360432e5a443b28dc304067f", "contextual:adc5210ee03038ec31dc19896afb015392295cb9c14eab7ae6e4446dc7381a23"]]</translatorcomment>
-            <translation>Claro</translation>
+TolkTolk records: [["dbcd5e7bb7a0f538810de44c3efbd813037ee3fa358747bb71fa58e157af45f7", "contextual:ad9a42d5a1793fda1507c815fd6fb5b16335d0851f138765a34c8374e563127d"]]</translatorcomment>
+            <translation>Light</translation>
         </message>
         <message>
             <source>Dark</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fde8bb83362a212b735f30d7d0525b3bce1235453efb6bc58960ab82ec287f41", "contextual:8c80713446bdc9d6a1c0aad1a17f5e013a9622e5616f7e4f4d1716a21e1d33b9"]]</translatorcomment>
+TolkTolk records: [["fde8bb83362a212b735f30d7d0525b3bce1235453efb6bc58960ab82ec287f41", "contextual:a62305f6efa6798f125b0bbe3c6c0a0f29d9ed4d988c461a6ac080a855b97996"]]</translatorcomment>
             <translation>Escuro</translation>
         </message>
         <message>
             <source>Not available</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6b8fa402a830428e8a3f7a687209823fb353a8ef8499a4a312c9bc6e4a05c437", "contextual:ac718ed0ea4289325ffd3af7f0b9d1c17662b66a1a18efb2f4580182b8f6bd05"]]</translatorcomment>
+TolkTolk records: [["6b8fa402a830428e8a3f7a687209823fb353a8ef8499a4a312c9bc6e4a05c437", "contextual:563cbdc26f2c4babc013678bd907414da487b76ac123c77076ba483e87bdf651"]]</translatorcomment>
             <translation>Não disponível</translation>
         </message>
         <message>
             <source>Selected</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f9e51f43473c9525b1ec8b2a67512f938864d860ff2c56b07b5b9d83606558bf", "contextual:ac718ed0ea4289325ffd3af7f0b9d1c17662b66a1a18efb2f4580182b8f6bd05"]]</translatorcomment>
+TolkTolk records: [["f9e51f43473c9525b1ec8b2a67512f938864d860ff2c56b07b5b9d83606558bf", "contextual:563cbdc26f2c4babc013678bd907414da487b76ac123c77076ba483e87bdf651"]]</translatorcomment>
             <translation>Selecionado</translation>
         </message>
         <message>
             <source>Choose this appearance</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["860f5fc1a85cfa3fca02fd81e7c9f44947f6e663b126010b1ec1a72701b64126", "contextual:ac718ed0ea4289325ffd3af7f0b9d1c17662b66a1a18efb2f4580182b8f6bd05"]]</translatorcomment>
+TolkTolk records: [["860f5fc1a85cfa3fca02fd81e7c9f44947f6e663b126010b1ec1a72701b64126", "contextual:563cbdc26f2c4babc013678bd907414da487b76ac123c77076ba483e87bdf651"]]</translatorcomment>
             <translation>Escolha esta aparência</translation>
         </message>
         <message>
             <source>Wallpaper colors</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["42ad69f6e00e48b50c0f48e993da5e1732e37297b53a3cb16468376f8f052593", "contextual:52f18897bb60e9742c83dc7267a5b7c7d2d7e856ba0f4fcd04eb3cc7371bba67"]]</translatorcomment>
+TolkTolk records: [["42ad69f6e00e48b50c0f48e993da5e1732e37297b53a3cb16468376f8f052593", "contextual:8e168b929de075fbf747d7931d83eea711f30cea89ef76e19145536b7ccbb6db"]]</translatorcomment>
             <translation>Cores da parede de fundo</translation>
         </message>
         <message>
             <source>Match your workspace colors to your wallpaper.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8eccad1750976256f3af996720b229615e6628313f8960459fc1fe9389f169c9", "contextual:d4e7f09a4cbbae68dc029b35f76f638397b3384bd1434daa96a6b108b8d7cd50"]]</translatorcomment>
-            <translation>Corresponda as cores do seu espaço de trabalho com a sua parede de fundo.</translation>
+TolkTolk records: [["eab0fa8dcbd15d645a641768b00d566f51f2bcec6756682b598001102ce0975d", "contextual:7f5ca8cd5a8b7e10cfb7005f463b27916c180e90795899caa49923db80be533f"]]</translatorcomment>
+            <translation>Corresponda as cores do seu espaço de trabalho com as da sua parede de fundo.</translation>
         </message>
         <message>
             <source>Use wallpaper colors</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["19f1e104e861beee88008f1436f06d3c1bb7887b0ad1883911e00038394a4942", "contextual:ee13b36ccafe6dc77a4498cffa2045c5641f702d6cdcd559cfd4a28a9e786f85"]]</translatorcomment>
-            <translation>Use as cores da parede de fundo</translation>
+TolkTolk records: [["88eae7a3efdf15078211baee92bae0c1429ffe690f9bbfa703d896774fdcc65e", "contextual:ea6ce83e6adfa1e6b9eaeb0f7494b91b66157526f2fd3f914db5cddfc5de1620"]]</translatorcomment>
+            <translation>Use cores da parede de fundo</translation>
         </message>
         <message>
             <source>Derive the full MauiKit palette from the selected wallpaper.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["dcaf93479f6aa591a7b3d862da536b0348f229640c024bb6998f271219ea2268", "contextual:ab6bc915e513d661aa9c7ca564d212ad7b0849abc555a031d36990f1353ffb52"]]</translatorcomment>
-            <translation>Derive toda a paleta MauiKit a partir da parede de fundo selecionada.</translation>
+TolkTolk records: [["5858cf5a60bde9ea61577402649bd2e207aa3e5c4a878579a6214cca93b19def", "contextual:e67b3b0993138e2009df544019a23e36c43c437ab0aa49d9fa71e655f52c70d3"]]</translatorcomment>
+            <translation>Derive a paleta completa do MauiKit a partir da parede de fundo selecionada.</translation>
         </message>
         <message>
             <source>More color options</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c296b1d063e77cb0daa2119807a13dd9cbf17f578fe3ea37d11db2abeef90744", "contextual:ddb431e250fc59d71d274959e9726b81194327bab19c43f0fe2958d0965f3699"]]</translatorcomment>
+TolkTolk records: [["c296b1d063e77cb0daa2119807a13dd9cbf17f578fe3ea37d11db2abeef90744", "contextual:4391dc7355b504a3e88d514184568cc312bf206de8a624d7a869f677e04397e1"]]</translatorcomment>
             <translation>Mais opções de cor</translation>
         </message>
         <message>
             <source>Use Workspace Settings to synchronize window border colors and Vicinae with your theme.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6294a746357cb9b0148bbb0bd167b6de63c19dffc2591403179f0e9a8423c36c", "contextual:5b5dc748b348c89a3a0f72c094da97103e9f7edb237887a996b5c3a47181e0e8"]]</translatorcomment>
-            <translation>Use as Configurações do Espaço de Trabalho para sincronizar as cores das bordas das janelas e outros elementos com o seu tema.</translation>
+TolkTolk records: [["bd0ed2df7c3812e7fa32832f0b0b46f6c651b35987f60598c8405c6292cac25c", "contextual:66b72ecbbf4c206df596df562208f2e3079ddec08137286caa301d009c7efd49"]]</translatorcomment>
+            <translation>Use as Configurações do Ambiente de Trabalho para sincronizar as cores das bordas das janelas e os elementos Vicinae com o seu tema.</translation>
         </message>
         <message>
             <source>Dock</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["65fb73e41a544d084f8557ca5225f4939a13a5f7a2937b51d0c294d5fe8f222e", "contextual:c9d80c053f50ce495e1ae14b2a71165ccb1a8560e3d84e5a7f523863616a797c"]]</translatorcomment>
-            <translation>Barra de Dock</translation>
+            <translation>Dock</translation>
         </message>
         <message>
             <source>Choose your dock icon size and whether it stays visible.</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["d96428a31d2024b5a3c7e1020f45b580d31a1003780825cb749faf692d8a828c", "contextual:8adf8512521ca5e6dc774ea1e1db7622a98cd09bc64375de96fb81f516670a84"]]</translatorcomment>
-            <translation>Escolha o tamanho da ícone do dock e se ela deve permanecer visível.</translation>
+            <translation>Escolha o tamanho dos ícones do Dock e se ele deve permanecer visível.</translation>
         </message>
         <message>
             <source>Auto-hide</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["3bc1ce2e507e128f01b752a888dc53645857608175a1b0bfb8c0df1b43d921fe", "contextual:91131e9c428ea0f50717680c22139e72c1c91f0d1db62f74e3cefcc229ded7ff"]]</translatorcomment>
-            <translation>Oculte a área Marina até que o ponteiro alcance a borda da tela.</translation>
+            <translation>Ocultar automaticamente</translation>
         </message>
         <message>
             <source>Hide Marina until the pointer reaches its screen edge.</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["a14b685a608aa48fede2046dc4be23b043110b5a78ac8f3ba9b37151cc04c89e", "contextual:381f0ebbdce44e75ea13be1cb94e6044ba29ce364949071268c0598d19628558"]]</translatorcomment>
-            <translation>Tamanho da ícone</translation>
+            <translation>Oculte Marina até que o ponteiro alcance a borda da tela.</translation>
         </message>
         <message>
             <source>Icon size</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["bc1abea6b811d9dbd513d2038cec195337aa1d25d8d76bb23c8b620de34656d0", "contextual:20e5d8330e4c648aadfe29284506637090586751b0ae27df874a6e7f05e2d85a"]]</translatorcomment>
-            <translation>Tamanho da ícone do lançador em pixels.</translation>
+            <translation>Tamanho dos ícones</translation>
         </message>
         <message>
             <source>Launcher icon size in pixels.</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["f7c2b9a0f17b69ddb208bcf868f59011ee0537228d2f134fb95e98e1c983bd76", "contextual:454eaaf94f73057b36b554e9243cc4907feb788a82a426cb341b9043814ffb15"]]</translatorcomment>
-            <translation>Para alterar a aparência do QMLGreet, abra as Configurações do Ambiente de Trabalho. É necessária autenticação de administrador.</translation>
+            <translation>Tamanho dos ícones do lançador em pixels.</translation>
         </message>
         <message>
             <source>Customize your login screen</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0ea570cba6efc93cabb4abdea27371d55759d2434042b44013e5df34789902b6", "contextual:238f576fc3da3701700f8c63cff4c0d3ccb1be19700d321f84e3f47bf892f814"]]</translatorcomment>
+TolkTolk records: [["0ea570cba6efc93cabb4abdea27371d55759d2434042b44013e5df34789902b6", "contextual:33c6809c70c2b92cace7db2f00f367d48018cf61b74b66b93d11ee165fce90f2"]]</translatorcomment>
             <translation>Personalize sua tela de login</translation>
         </message>
         <message>
             <source>To change QMLGreet’s appearance, open Workspace Settings. Administrator authentication is required.</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["ba52a80339a9ebbc1f9b2d3180f57b5bd2b34653ebfae30adc47508530a2a5a8", "contextual:6ee553de3a8a2859babcf621173ff98a59e42579a6f2b5247f2eba03fc76739a"]]</translatorcomment>
-            <translation>Não foi possível aplicar a nova aparência.</translation>
+            <translation>Para alterar a aparência do QMLGreet, abra as Configurações do Espaço de Trabalho. É necessária autenticação de administrador.</translation>
         </message>
         <message>
             <source>Could not apply appearance</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["d96428a31d2024b5a3c7e1020f45b580d31a1003780825cb749faf692d8a828c", "contextual:8a901da0404d50eb82e782f933c29a5ff07ad4e7ffd7eacf863df354a851c6c7"]]</translatorcomment>
-            <translation>Escolha o tamanho da ícone do dock e se ela deve permanecer visível.</translation>
+            <translation>Não foi possível aplicar a aparência.</translation>
         </message>
     </context>
     <context>
@@ -191,121 +191,121 @@ TolkTolk records: [["d96428a31d2024b5a3c7e1020f45b580d31a1003780825cb749faf692d8
         <message>
             <source>Browse Recipes</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6639c15113beaa28745ac3922a508181cfb76b613354ebb58d2aa3129f94de4f", "contextual:f50af91c732c0fe5d0c1221c7afafaa6c36f9cebd9df16dba50453f8f72e443f"]]</translatorcomment>
-            <translation>Navegar por Receitas</translation>
+TolkTolk records: [["71241aa0d001eb546f5ddaac9e4f9c1a11e73baff883f75676dfa84b50bf2ffc", "contextual:c6966dbb9f8a566ab128c95ebef1382be39699a1bab78fd1da488cc39700f9f1"]]</translatorcomment>
+            <translation>Navegar Receitas</translation>
         </message>
         <message>
             <source>Choose a category to find AppBoxes for a particular task.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8b71983b1fda9ef10481d9e2a57dd6e0f070380c29b15b25c35a8ec67b56604e", "contextual:f50af91c732c0fe5d0c1221c7afafaa6c36f9cebd9df16dba50453f8f72e443f"]]</translatorcomment>
-            <translation>Escolha uma categoria para encontrar AppBoxes para uma tarefa específica.</translation>
+TolkTolk records: [["62c169d1d7f0d65b39eea399950c327b7c4c525c2c95214f7d29057149374aaa", "contextual:c6966dbb9f8a566ab128c95ebef1382be39699a1bab78fd1da488cc39700f9f1"]]</translatorcomment>
+            <translation>Escolha uma categoria para encontrar as AppBoxes necessárias para uma tarefa específica.</translation>
         </message>
         <message>
             <source>Personal Bundle Builder</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ceb3e9ebd77f586275b67a7f2ffe2e81ad280902f086fecfd21b1ae0e5259c27", "contextual:1a358ad11761e24060bbacdbef11e45648c1d3767ac93105a095ea23b6e098d6"]]</translatorcomment>
-            <translation>Criador de Pacotes Pessoais</translation>
+TolkTolk records: [["e3f212dbd9bd090eabd96bd3ed55a69a119b04dbc2309243faab4e1b0bb85d13", "contextual:cbdda41374811fe86ea2098892210a24e10373f5da9443f6985370aef6664c1d"]]</translatorcomment>
+            <translation>Personal Bundle Builder</translation>
         </message>
         <message>
             <source>Give your recipe a project ID so you can save it and return to it later.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["820f9b0ccb353549b169cb020127e74e12389490c2f558dd645fa9d01eb75b80", "contextual:1a358ad11761e24060bbacdbef11e45648c1d3767ac93105a095ea23b6e098d6"]]</translatorcomment>
-            <translation>Dê um nome ao seu pacote para poder salvá-lo e voltar a ele mais tarde.</translation>
+TolkTolk records: [["e89f57645bc9dc9ec823db6258564938c4e071b4db002ce451ac07e369865e35", "contextual:cbdda41374811fe86ea2098892210a24e10373f5da9443f6985370aef6664c1d"]]</translatorcomment>
+            <translation>Dê à sua receita um ID de projeto para que você possa salvá-la e voltar a ela mais tarde.</translation>
         </message>
         <message>
             <source>Search Flathub</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bf3e03af820c2e51457350487dbcd55ed0abe4cd1a81df1121bfae4eb2476868", "contextual:1d80bb331443e70b75e0534e5df53668b60d41e72da53b83cb4dc7c129b50238"]]</translatorcomment>
+TolkTolk records: [["bf3e03af820c2e51457350487dbcd55ed0abe4cd1a81df1121bfae4eb2476868", "contextual:21dd730a3a7d64877c0ce566d9bd2a6e64753cee9aba47bb0f1d6c9c80bebae6"]]</translatorcomment>
             <translation>Pesquisar no Flathub</translation>
         </message>
         <message>
             <source>Type the name of an app here to find its Flatpak.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a2a4bca36242044a94b6ff2584a6de66146cafde9335e98554790a381bf73d15", "contextual:1d80bb331443e70b75e0534e5df53668b60d41e72da53b83cb4dc7c129b50238"]]</translatorcomment>
+TolkTolk records: [["a2a4bca36242044a94b6ff2584a6de66146cafde9335e98554790a381bf73d15", "contextual:21dd730a3a7d64877c0ce566d9bd2a6e64753cee9aba47bb0f1d6c9c80bebae6"]]</translatorcomment>
             <translation>Digite o nome de um aplicativo aqui para encontrar seu Flatpak.</translation>
         </message>
         <message>
             <source>Create a Container</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a0db9a9bac40cc31c16ff86aab5ec03214203fd539c163347b987087cc3977f2", "contextual:951f8371b737c46bafe4972f97b0f48a07a81a6be2fa5b98f2c56367da3e5a6f"]]</translatorcomment>
+TolkTolk records: [["a0db9a9bac40cc31c16ff86aab5ec03214203fd539c163347b987087cc3977f2", "contextual:eca2fe98916c4b9edf05adc7d63543c43fa2ed3426a62543fdbfdc48fdf65eeb"]]</translatorcomment>
             <translation>Criar um Contêiner</translation>
         </message>
         <message>
             <source>Use the plus button to set up a development environment.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["96d1cef54ea6d53f0b7fb220c1d705a5956794feb133a58ba4f890f834fd023e", "contextual:951f8371b737c46bafe4972f97b0f48a07a81a6be2fa5b98f2c56367da3e5a6f"]]</translatorcomment>
+TolkTolk records: [["96d1cef54ea6d53f0b7fb220c1d705a5956794feb133a58ba4f890f834fd023e", "contextual:eca2fe98916c4b9edf05adc7d63543c43fa2ed3426a62543fdbfdc48fdf65eeb"]]</translatorcomment>
             <translation>Use o botão ‘+’ para configurar um ambiente de desenvolvimento.</translation>
         </message>
         <message>
             <source>AppFinder</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["55b02a190645843c6815b884926156e8452e9e3abfad83352375f07db1a4397b", "contextual:64db6dbf0c5286ffae618adbcad14f108a886912466dd1ad434ed9c81de4f4f5"]]</translatorcomment>
+TolkTolk records: [["55b02a190645843c6815b884926156e8452e9e3abfad83352375f07db1a4397b", "contextual:5431e4e19b0b989e076a49a8012f18bf20fdf3a105b4919ee32dcbe753fa6b9a"]]</translatorcomment>
             <translation>AppFinder</translation>
         </message>
         <message>
             <source>Choose how to add software.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f150743d2ea68bd29de0e488528469bfe4d7a93269ace5dcad8f87462c84a0a9", "contextual:eafc91269c36a05626773acf0d0fd41bc0dcd8a509447f6442e84cb0268c5636"]]</translatorcomment>
+TolkTolk records: [["f150743d2ea68bd29de0e488528469bfe4d7a93269ace5dcad8f87462c84a0a9", "contextual:c5e2d0e26099c8d81529c531574667f5681afae5f792d7341942b0f9daa822ab"]]</translatorcomment>
             <translation>Escolha como adicionar software.</translation>
         </message>
         <message>
             <source>Open AppFinder and pick a source in the sidebar. You can also open the Personal Bundle Builder from NX AppHub to save a recipe and build your own AppImage.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ad8f0d547b742fcbe4d4c333d92ec7698f6ff7c9f1b19bf0b943bcc39012c493", "contextual:a1fc9b6bd22b85b786547970073898f63260d83914116f8ae6b670ce1f34b3ce"]]</translatorcomment>
-            <translation>Abra o AppFinder e selecione uma fonte na barra lateral. Você também pode abrir o Personal Bundle Builder no NX AppHub para salvar uma receita e criar seu próprio AppImage.</translation>
+TolkTolk records: [["d463b6a4a2b2fc7e6edc08e8d774114161fb6c71045702a44ea407de82b4f4b6", "contextual:89d0554423ca42b98c125bc2b7263d4036ff35cb77d805950d279b5d30dee9f4"]]</translatorcomment>
+            <translation>Abra o AppFinder e escolha uma fonte na barra lateral. Você também pode abrir o Personal Bundle Builder no NX AppHub para salvar um recipe e criar seu próprio AppImage.</translation>
         </message>
         <message>
             <source>NX AppHub</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a93e7a0ff5f03b289c253b9a24bba33952fc8576d07165821a7584ecee29af40", "contextual:d806e6cee73f4e1f5af2892e1a9c04c39d6a00322e02f55e86a84315bce2668b"]]</translatorcomment>
+TolkTolk records: [["a93e7a0ff5f03b289c253b9a24bba33952fc8576d07165821a7584ecee29af40", "contextual:a55075895aee1664cd990877a2ac51d1418b962446053ab22d16c5eb8c389129"]]</translatorcomment>
             <translation>NX AppHub</translation>
         </message>
         <message>
             <source>Build an AppBox from a recipe.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3707c091a778aa9b7683885e28f72bbde3ec55ebf4c7419aba0ca29e3f4f37f3", "contextual:c7cb7b6f0b0d229a5526b7347610c7e557870a559cd3f42313fac391377393cc"]]</translatorcomment>
+TolkTolk records: [["3707c091a778aa9b7683885e28f72bbde3ec55ebf4c7419aba0ca29e3f4f37f3", "contextual:7dfc5e89b6449aa14f55f8a5de61bd1e78bb22e66090e6e204ff7e0de8f0a822"]]</translatorcomment>
             <translation>Crie um AppBox a partir de uma receita.</translation>
         </message>
         <message>
             <source>Browse a category, open a recipe, and build an AppBox with the tools it needs. Your personal AppBoxes live in your home directory and persist across restarts.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fa14d453ba5e2eb8450bf2b6094c52e17c4b238053f6215012e160bd4849f269", "contextual:348536b303e798b34207745bef773f6456f13e26ea33a829f16ae9de1c88ce54"]]</translatorcomment>
-            <translation>Navegue por uma categoria, abra uma receita e crie um AppBox com as ferramentas necessárias. Seus AppBoxes pessoais ficam no seu diretório principal e são mantidos após reinicializações.</translation>
+TolkTolk records: [["20769e7fbdd58aea0f7452c0649163dd2898456e62340d2cf2362632e0f3fe89", "contextual:04a552b09986b4e32d851478ff2f1432eb4fb9937ddacbabec1bbf3d948ddb15"]]</translatorcomment>
+            <translation>Navegue por uma categoria, abra um recipe e crie um AppBox com as ferramentas necessárias. Seus AppBoxes pessoais ficam no seu diretório home e são mantidos após reinicializações.</translation>
         </message>
         <message>
             <source>Flatpak</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["df02b407664ee320b14b974336a85be674d195246329b53e78e3a6aca51034c9", "contextual:613c244532411b73f15888218efaa5b1fa27ae9e4b7815bec43cd52cc83e5310"]]</translatorcomment>
-            <translation>Flatpak</translation>
+TolkTolk records: [["17786811c48cf61f0e97f0885970cf478cfdb1c0e14f79358075075b948fae13", "contextual:0e558f6e4be0cb35c65c53ea5b2eff23285c126414e4b7b4773b29a5a0f41f2e"]]</translatorcomment>
+            <translation>Flathpak</translation>
         </message>
         <message>
             <source>Find a desktop app on Flathub.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bd8ed09920ba7939b84cc0294ce354a35aa4402ba81604a2ac3a89c95d023c5c", "contextual:2db14c485b1d5d71f44f02cee3272d644dc637a6726b33c2a8f5f9fe37f6fd89"]]</translatorcomment>
+TolkTolk records: [["bd8ed09920ba7939b84cc0294ce354a35aa4402ba81604a2ac3a89c95d023c5c", "contextual:9cf133fc4e8190a055a2233d084e0dfd516b78ed0faa09e33878dd6073b0d6dd"]]</translatorcomment>
             <translation>Encontre um aplicativo de desktop no Flathub.</translation>
         </message>
         <message>
             <source>Select Flathub and search for an app or explore what’s trending. Open its details to install it for your account. AppFinder also lets you update or remove it later.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7a89ebb624458b2cc02aa0c1820c9efac451063a38417b17124653531af4a55f", "contextual:ae70978ac14ba156b63a153ee09abbd967b6dcd20f1e67f116d67d0d318d2a2d"]]</translatorcomment>
-            <translation>Selecione o Flathub e procure por um aplicativo ou explore o que está em tendência. Abra as informações do aplicativo para instalá-lo em sua conta. O AppFinder também permite atualizá-lo ou removê-lo posteriormente.</translation>
+TolkTolk records: [["c7890e5b9d7d3fca555983496e042408250ddffa7536279c4b8bf97c0ce4facb", "contextual:09219a8952ab81e9e1f23d991c91e2356e673680be65f2f2c728c653628d4856"]]</translatorcomment>
+            <translation>Selecione o Flathub e procure por um aplicativo ou explore os mais populares. Abra as informações do aplicativo para instalá-lo em sua conta. O AppFinder também permite atualizá-lo ou removê-lo posteriormente.</translation>
         </message>
         <message>
             <source>Distrobox</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1e58968e76e324a739c81680fe61759c3d15bb0d725fad5bd2fba7f3224efbf9", "contextual:0fafb27d1a64f4ea3960c406c9ac76d5cd0f2687c2429f833e3905caf599cad4"]]</translatorcomment>
-            <translation>Crie uma caixa contêiner sem acesso root e use o gerenciador de pacotes da distribuição correspondente para compiladores, bibliotecas ou ferramentas de linha de comando. Esses pacotes permanecem dentro do contêiner, enquanto seus arquivos de projeto continuam acessíveis a partir do seu computador.</translation>
+TolkTolk records: [["0dc97896136ccac32435fa796791f4d0cffca43c4443cd48559ca85e934188f0", "contextual:8ad3cee9742a08c41fc09d1e80615d930ca3fe31d8da27f369faff3f371fbc82"]]</translatorcomment>
+            <translation>Distrobox</translation>
         </message>
         <message>
             <source>Give a project its own Linux environment.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b6a7f6a1c3fca32e5bf86d5b02d4296cf9d7d72433e25cd913fd2f00ad0b7ab1", "contextual:7aea0650a8c500de77bc17351d4d020e5d0a71ccaeb9d029a03187baa86d773f"]]</translatorcomment>
+TolkTolk records: [["b6a7f6a1c3fca32e5bf86d5b02d4296cf9d7d72433e25cd913fd2f00ad0b7ab1", "contextual:d0440961bc5e0bfc99cbf53d08f7e21415bb8d31aa401c0db9154a56b90d59ce"]]</translatorcomment>
             <translation>Crie um ambiente Linux próprio para um projeto.</translation>
         </message>
         <message>
             <source>Create a rootless container and use its distribution’s package manager for compilers, libraries, or command-line tools. Those packages stay inside the container while your project files remain accessible from home.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["945c2360ec877e0c7c7bd4b82f772863fac1c5240b82747835dc90e81498d4ec", "contextual:999e8ea6a757b3ee553df6978130c42662ac3042d337a44666f8af4515916910"]]</translatorcomment>
+TolkTolk records: [["945c2360ec877e0c7c7bd4b82f772863fac1c5240b82747835dc90e81498d4ec", "contextual:ce3d541e1a76d0b419e22050cf8520e25925e88eb62e55def9a1d4edaf9adb9b"]]</translatorcomment>
             <translation>Crie um contêiner sem raiz e use o gerenciador de pacotes da sua distribuição para compiladores, bibliotecas ou ferramentas de linha de comando. Esses pacotes permanecem dentro do contêiner, enquanto os seus arquivos de projeto continuam acessíveis a partir do seu computador.</translation>
         </message>
     </context>
@@ -314,85 +314,85 @@ TolkTolk records: [["945c2360ec877e0c7c7bd4b82f772863fac1c5240b82747835dc90e8149
         <message>
             <source>Nitrux Latinoamericana</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7e0a16f16e554b60ad77803a3b6c460789acadd74947393ad4afdb40e4d5f47f", "contextual:0792fa8b8b6b0a7c7d2f155f78ae40b6f06329c2baac4146de17d2473f003579"]]</translatorcomment>
+TolkTolk records: [["7e0a16f16e554b60ad77803a3b6c460789acadd74947393ad4afdb40e4d5f47f", "contextual:dfafd9e536090ea4d3edb05b71658bb22d211759c19197c204b3adb1537f62e0"]]</translatorcomment>
             <translation>Nitrux Latinoamericana</translation>
         </message>
         <message>
             <source>Contribute</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["97b0c61b99f65f9eda32799cfefb51dcf1a56c172576a34ae2d00896ab8e13dd", "contextual:130b051a87f3ca3f9128ebb2a2d3b4a9c6553fb52696d5dc3248de5e5044d1b1"]]</translatorcomment>
-            <translation>Contribute</translation>
+TolkTolk records: [["0a58702348df8331d68e9842a322deebde9e5b9b12a45a8386252d91f794ada4", "contextual:6dee34a88b7151f4b237a81e7e71862aa3783b2a4fddd442a6a1f54ccd528458"]]</translatorcomment>
+            <translation>Contribua</translation>
         </message>
         <message>
             <source>Translate a message, design artwork, test a release, or package an AppBox. Use the issue templates to report a bug or request a feature.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f38e1c93908358d823742f2e0c2eec0e186dcfc979f6a10536db48d86a20e252", "contextual:4673364614103d7691ba73d78c9e9b0fcc32c14fcbf173a87d299d457a05cc34"]]</translatorcomment>
-            <translation>Traduza mensagens, crie arte gráfica, teste versões ou embale um AppBox. Use os modelos de issue para relatar bugs ou solicitar recursos.</translation>
+TolkTolk records: [["bea743d93d2ee5091fafb4c90956d0dba215a10b1a30d35dde5bc35add591924", "contextual:8f87727b0d4e9d4fe8d5ac80ab5f076bc0f7153bf0b6e2fb347916cde772e52e"]]</translatorcomment>
+            <translation>Traduza mensagens, crie arte gráfica, teste versões ou embale um AppBox. Utilize os modelos de problema para relatar erros ou solicitar recursos.</translation>
         </message>
         <message>
             <source>Contribution Guide</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["30ba365b37f655ba3400a6129a49acf62c96a716cfca4e91d491db10f7956e0d", "contextual:35d333204f6f0070301d18f5507f48784fcde1fccef350fabb8779a92c68e476"]]</translatorcomment>
+TolkTolk records: [["30ba365b37f655ba3400a6129a49acf62c96a716cfca4e91d491db10f7956e0d", "contextual:64c45774581f7f3fd0dfab223f1c8b3b1dee983ba710df464b3dace819222cb8"]]</translatorcomment>
             <translation>Guia de Contribuição</translation>
         </message>
         <message>
             <source>Bug Tracker</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7b67c200ea55df90194e775937d9824a0ad9730b71ff7307d50eed77cd8609ad", "contextual:f769f1af4d8252da406d0f0f7ce692168ec39f33572a8c31166bccb9000b5e6a"]]</translatorcomment>
-            <translation>Rastreador de Bugs</translation>
+TolkTolk records: [["57b198bab5d677f527a91e4ff0dfcd07d382f9e1429b5b39bcf4f7699137ff7a", "contextual:cff95c14dec5cc5a5041e342022a2383da462d2dc3b1174b48fbf50423bef5b4"]]</translatorcomment>
+            <translation>Rastreador de Erros</translation>
         </message>
         <message>
             <source>AppBox Packaging</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["df7940e05ba513ac63d81ff59140aa1d2c5d63bd5bf28b34537ef529bebaf579", "contextual:6bd27941a4585083b0d4f83e75af96ba0a356b5ac3d9558dcaf484880f7fb49e"]]</translatorcomment>
-            <translation>Embalagem de AppBox</translation>
+TolkTolk records: [["773ac775a1e91d5b727b7d1e022a8a781815550983b87a1a8e0494d2e2410d32", "contextual:e53a87ae3ee000834f0576367483c15c43ef2ddad94a60733dd61457bceb8a02"]]</translatorcomment>
+            <translation>Empacotamento de AppBox</translation>
         </message>
         <message>
             <source>Community</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f54058e0d610c42275a0a757260794bad4639cac4859b6a07c0d52029dae4d6f", "contextual:f2226fe63094667b02cc795da68e6c6dc5c754f67c12d89a9d9dee5fdf7c3317"]]</translatorcomment>
+TolkTolk records: [["f54058e0d610c42275a0a757260794bad4639cac4859b6a07c0d52029dae4d6f", "contextual:6ecafca5682dce79c55021cce2891c4cbc6e602bcdda527e1d6e6d0f3fc21e76"]]</translatorcomment>
             <translation>Comunidade</translation>
         </message>
         <message>
             <source>Ask a question, join a conversation, or follow project news.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f0fa85601398919c6465f7656632cd45602d095f5d713cbef75e9478bbcc2dc5", "contextual:a56cfab0ba061418562d51a6e609da0c52f8989b50313f9d1c25cf516d47c628"]]</translatorcomment>
-            <translation>Faça uma pergunta, participe de conversas ou acompanhe as notícias do projeto.</translation>
+TolkTolk records: [["51dcb817eba235c3be90373177ca746382e95f26658b80e8a2f76aac82bcea21", "contextual:07378a29c76c28912ca09e516ef056f00541c94a986d35a948a43092e1d20d83"]]</translatorcomment>
+            <translation>Faça uma pergunta, participe de uma conversa ou acompanhe as notícias do projeto.</translation>
         </message>
         <message>
             <source>Discussions</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8d1f1d8a3d3aab022b85a5eaac691270712f5acaff0abc2d179eb45f236cbae3", "contextual:433ef73ac48d861d91e0d013a9c64978fe4e4ae26158b5420996fe87212602f7"]]</translatorcomment>
+TolkTolk records: [["8d1f1d8a3d3aab022b85a5eaac691270712f5acaff0abc2d179eb45f236cbae3", "contextual:870dfa06f817a94f16408747814951ab70c6e8584a1175dcdbfc24846b15bf93"]]</translatorcomment>
             <translation>Discussões</translation>
         </message>
         <message>
             <source>Resources</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9b2274d648272eee5f56622c17e52346b1ef727fc5bbc13aa520dca005197f47", "contextual:9fb9792ad561fe53689aa9ebbb5c59bf54e9c062e9423c6738929a24031e75f6"]]</translatorcomment>
+TolkTolk records: [["9b2274d648272eee5f56622c17e52346b1ef727fc5bbc13aa520dca005197f47", "contextual:97062570196b7008c1f86dc94a1cbda0a0b16d0637e5501b301d7013f2691567"]]</translatorcomment>
             <translation>Recursos</translation>
         </message>
         <message>
             <source>Browse the documentation, follow a tutorial, or read the Nitrux blog.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f4f8c47d277c2d594cd925a340bd4ad0b3d56e71ce208f084c65db04fbc234d7", "contextual:971a85c77d903560b77b1177cc4a9f773db2bdaa5c8d0770e9815b460b64258a"]]</translatorcomment>
+TolkTolk records: [["f4f8c47d277c2d594cd925a340bd4ad0b3d56e71ce208f084c65db04fbc234d7", "contextual:a024ae8c8c9dfad5f9a271703b4dc9aaab8c60277588b7cc1951ae52472ff239"]]</translatorcomment>
             <translation>Navegue pela documentação, siga um tutorial ou leia o blog do Nitrux.</translation>
         </message>
         <message>
             <source>Documentation</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cbee450fa904cc70c7d1435fa9335eee184afc56e6a07af2aca1e5ac76537713", "contextual:05e11fab3b1e9f3fac4ef125d51d9d8d5ddcd37d2317435d9b04728ddb27f2f1"]]</translatorcomment>
+TolkTolk records: [["cbee450fa904cc70c7d1435fa9335eee184afc56e6a07af2aca1e5ac76537713", "contextual:1816ee1b021a8d3e3e471e1fbf5a8160b4781e34bbe8e5c1f2034f4c6ec2053c"]]</translatorcomment>
             <translation>Documentação</translation>
         </message>
         <message>
             <source>Tutorials</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["73e6d0659ba4213e6e6f5125566a7fa11fe3e6a4df6f55a2bbb3d86d4938dfc6", "contextual:a689995ac755a5f278afa18452563bf98f8317603815822574f3328aaac08ed7"]]</translatorcomment>
+TolkTolk records: [["73e6d0659ba4213e6e6f5125566a7fa11fe3e6a4df6f55a2bbb3d86d4938dfc6", "contextual:14506ff452b55b0604a4ab2cc0b10ecb6311bcf67a0e5ff761b4cf6c77e7223d"]]</translatorcomment>
             <translation>Tutoriais</translation>
         </message>
         <message>
             <source>Blog</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8c6bc099534a0251b576f6b88bd2db124ae9497c64bd9242e92a6aec23e6a73a", "contextual:53b325197368dd2023006584c459749963319b416739e2f72184b21361d6a7b2"]]</translatorcomment>
+TolkTolk records: [["8c6bc099534a0251b576f6b88bd2db124ae9497c64bd9242e92a6aec23e6a73a", "contextual:5e72c9522194da6246b2dd6afecc02f06c1203d39a76d02c89913e306b730b0b"]]</translatorcomment>
             <translation>Blog</translation>
         </message>
     </context>
@@ -401,224 +401,224 @@ TolkTolk records: [["8c6bc099534a0251b576f6b88bd2db124ae9497c64bd9242e92a6aec23e
         <message>
             <source>Launch Apps</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8aa32e922d1e2cfcd3102f30f61763416649c34c697e897d292250b59daf9cd9", "contextual:be93f3d26f727b16d7143d2cefe5208af3cc5b9d21e28b0fab4dd68aa8577966"]]</translatorcomment>
-            <translation>Iniciar Aplicações</translation>
+TolkTolk records: [["625fd7a75ca3b19b9cb7284956eae6bfbc18c930d9a38b62590c853f9c18f67e", "contextual:aac6fa8705444cebf1d839ba6e60ff8044821c1192e64fac796254911c44b976"]]</translatorcomment>
+            <translation>Abrir Aplicações</translation>
         </message>
         <message>
             <source>Open common applications from anywhere in the workspace.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["624ebe25ce059284e451ca675359c219772a7f2c03b88a421bab7cf27fbd18f3", "contextual:1b344fed464cb52c1c1cf84db7bf2fe8111642c5d61dbbaf1e95e3d67fcdc4af"]]</translatorcomment>
-            <translation>Abrir aplicações comuns de qualquer lugar na área de trabalho.</translation>
+TolkTolk records: [["0e1b64e73abaf4cb6f58fedcb909027158a391f0ac0b1d458d3ea37d141c3e09", "contextual:a9cf4a2f9ccd17dacd10b4fabf367e6fdb092b3c4a12a48b6b45d0dab8648c09"]]</translatorcomment>
+            <translation>Abra aplicativos comuns de qualquer lugar no espaço de trabalho.</translation>
         </message>
         <message>
             <source>Open Station, the terminal</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4a1427127e9ff868ff010b1fbd8225aeef7c5c0f0ec310c0859d963d514e14a6", "contextual:5195d45a3b9a77c896d10fdf9ad6fba327653af14ff54e5643f47d42392892f8"]]</translatorcomment>
-            <translation>Abrir Station, o terminal</translation>
+TolkTolk records: [["1e080b4cb9d1ca980d2a3f0c7ed7e9a9aa91b7d4e2ea5cb622bbfe0e1cdcd4c1", "contextual:ab7f5e821354838d1f64648abcf88ff5a5d7e96c48509eb3eed0d4c84d07ee89"]]</translatorcomment>
+            <translation>Abrir a Estação, o terminal</translation>
         </message>
         <message>
             <source>Open Index, the file manager</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4fd07712e2e9ac121ba47184de2727420e4b43c9536c30b71c6f5961f3e38fb7", "contextual:9d2d224be8936a3ecc20db726119c346c269572228d2ba579b663bd005c997c8"]]</translatorcomment>
-            <translation>Abrir Index, o gerenciador de arquivos</translation>
+TolkTolk records: [["46a3474d7e7a5136370b19e213bc8e0ce458d9ee861dbee96ba5ae752d0ff418", "contextual:a4caa92288d69af68679e188e0aebd37d1f928ffc28ef9ee746d6aed30d152ee"]]</translatorcomment>
+            <translation>Abrir o Index, o gerenciador de arquivos</translation>
         </message>
         <message>
             <source>Open Fiery, the web browser</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["503597676a531fde5e3b68272bd34d4b6acd828c3c8296cbd7c29f351d84df7a", "contextual:0fa902de89a8b9f78233be7724c6ab1571ce65dc01005e92f300ddeb224fbaa5"]]</translatorcomment>
-            <translation>Abrir Fiery, o navegador da web</translation>
+TolkTolk records: [["f7dfac98fee68fdc6fc7d31121ff71e81df6b6f073a555c30c3d162a01fc684d", "contextual:604eeff0e7ad2e63d4f88f2ffbf6f41721d29cca4f501fdcf7336906780ccbe5"]]</translatorcomment>
+            <translation>Abra o Fiery, o navegador da Web</translation>
         </message>
         <message>
             <source>Open Vicinae, the application launcher</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["23c7267aac6b2183bede315b2c9edd9ecd955f61d490140143e039393c56ec07", "contextual:846eb93e2675308c565465d68d00d5bcf0fed92de6da86801839e74de34c0673"]]</translatorcomment>
-            <translation>Abrir Vicinae, o lançador de aplicativos</translation>
+TolkTolk records: [["418ee73a6792526aab56708109a091cb0c7c566bab0c4667f29b1a058cd7edd9", "contextual:9455baa41dd52e41c7969e9c06b420e13e2ce124c3399428f52baeb2a7add1e6"]]</translatorcomment>
+            <translation>Abra o Vicinae, o lançador de aplicativos</translation>
         </message>
         <message>
             <source>Manage Windows</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e0d64bd59aa408bd126530af447837d22e7cecb647356352c139a922f3af7706", "contextual:eb95312d6e1e0d8378a9525fe94b65440d8aae35b7ce900021c9094c20b0008c"]]</translatorcomment>
-            <translation>Gerenciar janelas</translation>
+TolkTolk records: [["8a5302243c2fa657d9ab6d4752303bba33428fb318e2d7fc23f80017ef794bbb", "contextual:3ffea471b383b8eb60ab78dec4ea253b45344e59eebf793621c80cb6bd8335cf"]]</translatorcomment>
+            <translation>Gerenciar Janelas</translation>
         </message>
         <message>
             <source>Arrange, focus, and control the current window.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8d1d7ad20c230bc6563c8054d66e972d1cac062183fb5408e056b4ee2a56303c", "contextual:842c087e79d5831ad9b20d657efbaa8cb1e31c077d225388482ed64bc3f013c6"]]</translatorcomment>
-            <translation>Organizar, focar e controlar a janela atual.</translation>
+TolkTolk records: [["ad6624047db72e4810a76e1e7da9b944c66d2db11e92b2db9a2d2d7b86164989", "contextual:f2fe29964dac80d9f0870e69c20b8a51937ccbfa7424036077963c0b36962273"]]</translatorcomment>
+            <translation>Organize, focalize e controle a janela atual.</translation>
         </message>
         <message>
             <source>Close the focused window</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["12f928abdb039a324586861484793d7b8f069f43628c8e5867fc3436699895af", "contextual:fd6c83e1bddb51d5ec518f7ef988aedf2201d3ed072695325f402b3711fa53bb"]]</translatorcomment>
+TolkTolk records: [["12f928abdb039a324586861484793d7b8f069f43628c8e5867fc3436699895af", "contextual:c574fdf1f1c3dcc7c2e8b8035a568dc9be1f48f1fc60b7baa3c0f78d70372a55"]]</translatorcomment>
             <translation>Fechar a janela focada</translation>
         </message>
         <message>
             <source>Toggle floating mode</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["16de3bcca2cbb1b25639869f82c17946bde5753dfae994a7a80a8a1dffe79d6c", "contextual:af3403f1a61c98c239abc3a2719d96b5bc324650b1d27d56b2d8c46af701336b"]]</translatorcomment>
-            <translation>Alternar entre modos flutuantes</translation>
+TolkTolk records: [["0649670230f2b502d164e65abffad4782f0226083c332c39e507bd0a7a3a0ea8", "contextual:3b8be1868475d6700b98789b2cf8888ec2fe02ebbbd25985acdf2f3b59cd27ca"]]</translatorcomment>
+            <translation>Ativar/desativar o modo flutuante</translation>
         </message>
         <message>
             <source>Toggle fullscreen</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8ffd227ea8547daabc657e11e4bb801eebaa748e61a1e41ac2e93c837fe0b967", "contextual:d6a44227204f01a0b2755590f4859c86e3adbe9b4d159e7704d6976f3805cd91"]]</translatorcomment>
-            <translation>Alternar entre tela inteira e tela reduzida</translation>
+TolkTolk records: [["b16341f80f2728a609a4b0d05dbbe3e108b8d8faed32137055f47cca3daf4aa8", "contextual:987bbf05d2bdcc8ba3cc4378b1d76829a99426c8e3c686a636cab9003cadaf34"]]</translatorcomment>
+            <translation>Alternar entre tela inteira e tela normal</translation>
         </message>
         <message>
             <source>Toggle pseudotiling</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0fe49b1c01771d2d412ea062f13bf2703ba63c3d499243ba909a4d8f7509c5ba", "contextual:acb6f58fd4fb1b16e067230852c331368d14713fb5bb65273bc51bd47c9e89c6"]]</translatorcomment>
-            <translation>Alternar entre o modo de telas múltiplas</translation>
+TolkTolk records: [["e05a46558b025c7e3e636c8fca7aa1b95f0837a4a693b700068b59765399fe7a", "contextual:83dce09e918795b32b1b4341e87ab2415bc36d7c35f648dfe4fb4ea92fb40fc7"]]</translatorcomment>
+            <translation>Ativar/desativar o modo de pseudo-ajuste</translation>
         </message>
         <message>
             <source>Toggle the window split</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6c404cde9186ec0508ce56921fdb3804cc67eeacdf55f24dbb83bb37f9400d2a", "contextual:cce70bccf35d6bd0e557ec64e461f1c5ae6746f9bb05b293b12906137ac22395"]]</translatorcomment>
-            <translation>Mover o foco entre janelas</translation>
+TolkTolk records: [["4544da35cbf7b7f62ea9db37dc198f5803c687ccda75fa87b0dec5f5c2169f79", "contextual:94d99a2d5ef80b3d594589e51e224fc91c99fe06df5465d2be6c63a8e60e3f25"]]</translatorcomment>
+            <translation>Alternar o modo de divisão da janela</translation>
         </message>
         <message>
             <source>Move focus between windows</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3f7c748de182f5960b0c58de73a39351fbfadc1e1813b814e76095d44be26dce", "contextual:5c0f999237d5cd1d202c4846ed9ba3f486d57c4fb25c94420c01faa0e46a346d"]]</translatorcomment>
-            <translation>Mover uma janela</translation>
+TolkTolk records: [["6fefc475e4daad5caf8895a1e163e7ef2d3def9c2829d70124fb6581939a12f8", "contextual:060e3ac07451272452b7b1a3268e2075e898a92d5a3e2355ed491b21336c7c1e"]]</translatorcomment>
+            <translation>Mover o foco entre as janelas</translation>
         </message>
         <message>
             <source>Move a window</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e98a55b88ce434e43d1ae89c6087c8e739c95e5c3e1adef323b3f5b416f76077", "contextual:89901c76dc7ea2e4d0c6ec348128a799e13825bbaa617f907703cf20bd1c3c82"]]</translatorcomment>
-            <translation>Redimensionar uma janela</translation>
+TolkTolk records: [["3f7c748de182f5960b0c58de73a39351fbfadc1e1813b814e76095d44be26dce", "contextual:d23399c2d1a437343e17bc244de62c985b4094fc53e09d03b7b2516755ab7b9d"]]</translatorcomment>
+            <translation>Mover uma janela</translation>
         </message>
         <message>
             <source>Resize a window</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e0d64bd59aa408bd126530af447837d22e7cecb647356352c139a922f3af7706", "contextual:c69619fff5d16760883d6050da160bb4c01c0905e440d986e962e517a47a28a4"]]</translatorcomment>
-            <translation>Gerenciar janelas</translation>
+TolkTolk records: [["e98a55b88ce434e43d1ae89c6087c8e739c95e5c3e1adef323b3f5b416f76077", "contextual:352aaa7f1fa636e0ff84aaa67342453f911bbb6493038ae1544393cca875eb7f"]]</translatorcomment>
+            <translation>Redimensionar uma janela</translation>
         </message>
         <message>
             <source>Move between Workspaces</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7728b65ac5241441e7fbc4d5b35d3898d6d132aa13cd09d53b2289821ca6af92", "contextual:a9a0be3a5d96aee3334caf8229344122d4f16bac1215dac7e8f1ed1d7b417eac"]]</translatorcomment>
+TolkTolk records: [["7728b65ac5241441e7fbc4d5b35d3898d6d132aa13cd09d53b2289821ca6af92", "contextual:77fb9232a2bda489c1fe9f21c7db66eae8111ed855d5351d2d1a30239567e1eb"]]</translatorcomment>
             <translation>Mover entre espaços de trabalho</translation>
         </message>
         <message>
             <source>Switch workspaces, move a window, or use the launcher keybinds.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d5b569f21a5de74641840ddd7ed24f6c0dcb4f929f71c13a8c65b9ef82b358ca", "contextual:b45f53aa1681bfa656e61e650f2387efddb430420dcf8fc9f98589c521b8892e"]]</translatorcomment>
-            <translation>Alternar espaços de trabalho, mover uma janela ou usar as combinações de teclas do lançador</translation>
+TolkTolk records: [["c07c2d757e997ac31ae39c9cfa900b6271b301970d5bcf45c84d078f41389724", "contextual:341b208340f9777f61a5127719cfa7c04c2433f28bf7c3eef65c3abfa7ea38a6"]]</translatorcomment>
+            <translation>Alterne entre espaços de trabalho, mova uma janela ou use as combinações de teclas do lançador.</translation>
         </message>
         <message>
             <source>Switch to workspaces 1–10</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0111e0ad1f86d738be53cbad87b7e9efa4eb3f89264f2d5f9b603d0318f69652", "contextual:27d3f9deae09f258b7507e0a00251546120b030082a6262b6aaf674d9fd684e7"]]</translatorcomment>
-            <translation>Alternar para os espaços de trabalho 1–10</translation>
+TolkTolk records: [["575b57d4f6651224f77f8cdd2bb9d9c01d9c8e9d27bc550e724d735f9e4093c9", "contextual:7fafb764873b4800db555441f69c23e7dd682920515063d9b4cc653c47c67309"]]</translatorcomment>
+            <translation>Alternar entre os espaços de trabalho 1–10</translation>
         </message>
         <message>
             <source>Move the focused window to workspaces 1–10</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b974607e238bc4f07719a2ba3c7b83a395c60632e3eaf5ec237ae665717d7f70", "contextual:e6b1dd52eb275836fa0a7f66ba6b317387a373a71f4834d14f7df9652b9b8c43"]]</translatorcomment>
-            <translation>Mover a janela selecionada para os espaços de trabalho 1–10</translation>
+TolkTolk records: [["e2d238ca23895c2d82629f5d6ee2ee34ed5b0572087b5b1d9d660948a1b82697", "contextual:889e8af819c582f7a934c01ebd1107a0d2c08ba24cce6b4b77281ec7d4d20968"]]</translatorcomment>
+            <translation>Mova a janela focada para as áreas de trabalho 1–10</translation>
         </message>
         <message>
             <source>Activate Marina launcher slots 1–10</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8fcfb18af4022bf712c41151f247d16bf13db29877a38bc19ae940479e53c85d", "contextual:aaab0526de70c102d887bb9247e64cbac9951b26f4f680a044c852888331e8a4"]]</translatorcomment>
-            <translation>Ativar as posições do lançador Marina 1–10</translation>
+TolkTolk records: [["2bff9a26dc177c721262e3b2ac459782040cfea3a1a7872c396bea65491f4ace", "contextual:f5eefa160a32abf8959695debf0723244a44fe795c0b75b8201f84f3e58bdabe"]]</translatorcomment>
+            <translation>Ativar as abas do lançador Marina 1–10</translation>
         </message>
         <message>
             <source>Hold the Marina launcher</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2bdc170dcbd8374a8410e7febb7766956ec2d65b32a24b4697b923e67421ff4c", "contextual:1c131c3433742a63c7dd35b529dbb88035cd2e8cae07710dda42bff143658ec4"]]</translatorcomment>
-            <translation>Manter pressionado o lançador Marina</translation>
+TolkTolk records: [["66c0186a7b8833b5808ebae00ad19785652e17e458f4bcd7e54d015339df94cc", "contextual:196deeeb341f9f314c97f7b83a83173ad40940368badb5ae974e2468c42c4447"]]</translatorcomment>
+            <translation>Mantenha pressionado o lançador Marina</translation>
         </message>
         <message>
             <source>Switch workspaces with three fingers</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4d9ac61caff0f41cce58f994c1c567d5a24b8df7c2339dc1bd9945522b8a5d3c", "contextual:b58ea766d297682f2b190584f400fbba32fc2fc3d437d8f0f1b1d9cf8d258d04"]]</translatorcomment>
+TolkTolk records: [["4d9ac61caff0f41cce58f994c1c567d5a24b8df7c2339dc1bd9945522b8a5d3c", "contextual:fd4ab51b4f2336003db9b40890a3ed7be28805860a5fd6b22b0489e98fa0163d"]]</translatorcomment>
             <translation>Alternar espaços de trabalho com três dedos</translation>
         </message>
         <message>
             <source>Session and Screenshots</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["620620d0f02802d716fd3ee4f1415de5e1fa2486566f9a9e1f8e36140365aa83", "contextual:6cf0fc6d989afca04d50ded87e085d944c8a683cf9b6a84a941cf5cf35a99583"]]</translatorcomment>
-            <translation>Sessão e capturas de tela</translation>
+TolkTolk records: [["7c2ccf0690a6c639ca89e90e11aaf6c1a11acdf2a7e2741cccdc28502770f141", "contextual:d4c941668338aca989a17bf36630624b386dd4c93095414ffda2c582f543780e"]]</translatorcomment>
+            <translation>Sessão e Capturas de Tela</translation>
         </message>
         <message>
             <source>Reach session actions, screenshots, and clipboard history.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f96c37d04bf605309e0bef650b2fd63679225803620b9ed2bc3ed58fe9d4d2ae", "contextual:eecb54e0d859c62220542548c2ca17c2ec86ecf09d93525f2beaed7d85567f72"]]</translatorcomment>
-            <translation>Acessar ações da sessão, capturas de tela e histórico do clipboard.</translation>
+TolkTolk records: [["ac578a43803994f9e3ffd8c1dc7a2a0f4bc0a4c4a4160155a7e5265bbe684186", "contextual:57a70faa9d0c535c469c7011ff7bd4811e3ecc875674a76a5cbfdbf4f506e298"]]</translatorcomment>
+            <translation>Acesse ações da sessão, capturas de tela e histórico da área de transferência.</translation>
         </message>
         <message>
             <source>Lock the screen</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0b323850379bb3a9993b8cb84ae70341bbd0ca57cc743c80557c1992ef68fd21", "contextual:b8de5e1e9a1c5fcfdbf2b1aa5a9c9b26659b59946cf119b14c8fa26caf7493be"]]</translatorcomment>
-            <translation>Travar a tela</translation>
+TolkTolk records: [["0983b8b8e93933358b26127c1ad47668dec97bf8ba7188826250272f0a6a1d3d", "contextual:2af8ee9bcc79b3cbeb842eb6c32b1fc55afe6ba53f97ca4c2cd73a674f4df434"]]</translatorcomment>
+            <translation>Bloquear a tela</translation>
         </message>
         <message>
             <source>End the session</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3bf8caa905d49dc91ca766d6cfc30943ce7ee87a6cac66a90b1a19f15c69f72d", "contextual:c136bb8b75fd15d7e5190710078b1007c81513274c075e3b6d82a392f58826e6"]]</translatorcomment>
+TolkTolk records: [["3bf8caa905d49dc91ca766d6cfc30943ce7ee87a6cac66a90b1a19f15c69f72d", "contextual:f7d5751d0246341b0fc65e4a0d07201edc815c457aa91ae1a100379a402bb8a2"]]</translatorcomment>
             <translation>Encerrar a sessão</translation>
         </message>
         <message>
             <source>Open session options</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c34220d830abb766bc2302213bff31692c39d5f3876fc5c01d25989e1d0e2621", "contextual:127a82ce3b5339de42d3d586d964f748652d8422cc391a5b432a18f1456ff1d8"]]</translatorcomment>
+TolkTolk records: [["c34220d830abb766bc2302213bff31692c39d5f3876fc5c01d25989e1d0e2621", "contextual:f4f1f931b81a998eecf933ff913b88c031713f4cd5a789b29e640c13016078f0"]]</translatorcomment>
             <translation>Abrir opções da sessão</translation>
         </message>
         <message>
             <source>Show clipboard history</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["40064517ce33c3fb317922cf67989b9b3df59a137915d5adf693377f9765406b", "contextual:8c024e9120fd22449803cb1393b37f10364595338fb4fad36ae396fe2ed3f9d9"]]</translatorcomment>
-            <translation>Exibir o histórico do clipboard</translation>
+TolkTolk records: [["e428000f18cda383e6e2668ada7478aacd16a8dbddf1eb39e97466d4d211241a", "contextual:db3d52255d6b677955196f937511e341ec1e7d01f621a7b5b01780eadcbcd1a0"]]</translatorcomment>
+            <translation>Mostrar histórico da área de transferência</translation>
         </message>
         <message>
             <source>Capture the full screen</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1c9a61fa7df3e829bc4fa45275b4138a922fe457243b7bb314bbde6856bca312", "contextual:8c85c5b45c1ee977930a499a13083377d67235ba125306d9cbf0c6ea42a3328f"]]</translatorcomment>
+TolkTolk records: [["1c9a61fa7df3e829bc4fa45275b4138a922fe457243b7bb314bbde6856bca312", "contextual:2c5fc3b156c99f6f18ed821dd7708eeb20f037b4beeb6bfcde2ce2d13b229c0f"]]</translatorcomment>
             <translation>Capturar a tela inteira</translation>
         </message>
         <message>
             <source>Capture a selected area</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["73fc9570c5d33730244553efd0472bd3da56b4109f5aaf4e2c9b5c64d4846fda", "contextual:a61cc73a864f91e3e9c724b8b4ba790533a9da0f094ed8c3db420f6f197c3ee9"]]</translatorcomment>
+TolkTolk records: [["73fc9570c5d33730244553efd0472bd3da56b4109f5aaf4e2c9b5c64d4846fda", "contextual:1333882f09a907443be56bb25939dbf6d5303ed6a29b0be44851ef9f49f73987"]]</translatorcomment>
             <translation>Capturar uma área selecionada</translation>
         </message>
         <message>
             <source>Capture the focused window</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cb4ab516cb64e251ba70e920b9ed5c5432a3aecb1cd270e056f699b70ec9e622", "contextual:400e83c1116370456aa24603c842b2beecf08997b9d3d4388a720080b3e36528"]]</translatorcomment>
+TolkTolk records: [["cb4ab516cb64e251ba70e920b9ed5c5432a3aecb1cd270e056f699b70ec9e622", "contextual:6d8d04867dcb38de00960bf191cdbd221c7344968076a2817f0cb6f7e797c564"]]</translatorcomment>
             <translation>Capturar a janela focada</translation>
         </message>
         <message>
             <source>Workspace Keybinds</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b9a34f9ba30b4bbe2d9c6e9dacb9eaedfd55b85bb8a737a9b28f2e7a3fd29584", "contextual:f4caf0ac67d5498bda528c27f05a12fb80b624cad3e2c56a9b80be43932f27ce"]]</translatorcomment>
-            <translation>Atalhos de Teclado</translation>
+TolkTolk records: [["1e19dc385077a80ab9f7b3324a3d2df285c8d4d158ca3259342ba07669ed3d0f", "contextual:f588f5573aa159b7681792459aaf8920657ea98f8c0859058b46c91337ab99eb"]]</translatorcomment>
+            <translation>Atalhos de Teclado do Ambiente de Trabalho</translation>
         </message>
         <message>
             <source>Follow the highlighted keys to see each shortcut. Super is the Windows key.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3aed3e68c00982719fa3c765e80907086394288347d8a849a72a43dbbf834d7a", "contextual:ca7b5d0d1fea664a8f6dd22248b3ae0f2e3bab6abb66f5cca8723b4a79d06edf"]]</translatorcomment>
-            <translation>Siga as teclas destacadas para ver cada atalho. A tecla ‘Super’ corresponde à tecla Windows.</translation>
+TolkTolk records: [["52db1977807db0951944a9ae8a5b82ec2e9564f681d423e26dc4bac1c9ae5c95", "contextual:7366131b6656b8755cbe6eb9abf80190ece621a2ee71ea565dfff08257689eda"]]</translatorcomment>
+            <translation>Siga as teclas destacadas para ver cada atalho. A tecla ‘Super’ corresponde à tecla ‘Windows’.</translation>
         </message>
         <message>
             <source>Space</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f53807aa6cf5d0277cddaecd8fdf223115627c57a16db747ad27ae26ae01c7ae", "contextual:736ab5a69ca9b8ebd5bc86aecd7dd56239e119ce2eb68fcd050999b379b330c1"]]</translatorcomment>
+TolkTolk records: [["f53807aa6cf5d0277cddaecd8fdf223115627c57a16db747ad27ae26ae01c7ae", "contextual:e5368e8efc24c2daad79d0d0466edc33613e97bd628fe45f6a849db1256d5e40"]]</translatorcomment>
             <translation>Espaço</translation>
         </message>
         <message>
             <source>LMB</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b585d7dec4889b8fafb63df3a4bf46e0587c65e1e5c9d220274b1e76b447d9d2", "contextual:d65ab0499267f06687af648d32e33772063e0d11b4bf7fa98716c3b4aa9caf12"]]</translatorcomment>
-            <translation>Esquerdo do Mouse</translation>
+TolkTolk records: [["a0b0cf417d0b4c7df3f4659867407b37a47acf2aec10bc5d55aae4fc69027a85", "contextual:71b56f87dc73a8a9b34e9d903bf41174e989b5aa38a09e13f946ceacc4cde149"]]</translatorcomment>
+            <translation>LMB</translation>
         </message>
         <message>
             <source>RMB</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["582c4587233f94331c856b86d9a3f812367054a6fd4b88c919412e304b8d5993", "contextual:d65ab0499267f06687af648d32e33772063e0d11b4bf7fa98716c3b4aa9caf12"]]</translatorcomment>
-            <translation>Direito do Mouse</translation>
+TolkTolk records: [["02cb6fa562753c7e2863d7f7251cff6d60435180f1b80156a5a220d591047b3b", "contextual:71b56f87dc73a8a9b34e9d903bf41174e989b5aa38a09e13f946ceacc4cde149"]]</translatorcomment>
+            <translation>RMB</translation>
         </message>
     </context>
     <context>
@@ -626,98 +626,98 @@ TolkTolk records: [["582c4587233f94331c856b86d9a3f812367054a6fd4b88c919412e304b8
         <message>
             <source>The fingerprint reader is unavailable.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["45bdc86c22a458c186063a81ce31da420c46032db175b8c40eaa89dac67b2aa5", "contextual:0ca887901738c18db5993c6183525919223e137a8d7d6cae5b9ee7d7d5c60ce2"]]</translatorcomment>
+TolkTolk records: [["45bdc86c22a458c186063a81ce31da420c46032db175b8c40eaa89dac67b2aa5", "contextual:7b1a7ea611d39a8234a391ca2fd54608fc8cd805aa37fd6540ad4b9a0ce359b9"]]</translatorcomment>
             <translation>O leitor de impressões digitais não está disponível.</translation>
         </message>
         <message>
             <source>Could not connect to the fingerprint reader.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["80d3e78a2455e3424906d9e1dbd0367a1fc4a5e70e59983d7466e2afdba03760", "contextual:c45553d75b00a965aa33435a19934b563c6c03e7d9583755aa889c922560d5e2"]]</translatorcomment>
-            <translation>Não foi possível conectar-se ao leitor de impressões digitais.</translation>
+TolkTolk records: [["6bf681396619b52af60a3f3355b9f073aee71c7bdabfdaa457f78ec682cafba0", "contextual:662a2f59d296146791e7b05ce77218ca550fde5776a64d55d908f82d89fe746d"]]</translatorcomment>
+            <translation>Não foi possível conectar ao leitor de impressões digitais.</translation>
         </message>
         <message>
             <source>The reader is full. Remove an enrolled fingerprint and try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9da3f5a8eae28db5da90968eaca1bcbea13ce223f4cffad5783594f92b0a0363", "contextual:209d7ba5fe228de909aeb7124806137714fe996f97d6b3005001f1ebf6e28e53"]]</translatorcomment>
-            <translation>O leitor está cheio. Remova uma impressão digital registrada e tente novamente.</translation>
+TolkTolk records: [["90ab97fce3f45e7e48c015dc91c8e5484a1319b01611ee375e87953f4c2052a6", "contextual:bf537402e74c557d9010bd4048a552cff0ed618e82338e1f10d4ce9414bf8898"]]</translatorcomment>
+            <translation>O leitor está cheio. Remova uma impressão digital já registrada e tente novamente.</translation>
         </message>
         <message>
             <source>The reader was disconnected. Reconnect it and try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fe5f7936c93193939431c6a33ed3fe6fe49f8975eef99fd47097b19c9bd39a04", "contextual:c0c2d4a09c401028c4371f72e1b9064ea8c9a27ce7c382e634c7382f0b202a47"]]</translatorcomment>
+TolkTolk records: [["fe5f7936c93193939431c6a33ed3fe6fe49f8975eef99fd47097b19c9bd39a04", "contextual:57f88a7985ac1cdea0d94b3cc4e20b938084e1692c26821c55d1a4d8c5443b40"]]</translatorcomment>
             <translation>O leitor foi desconectado. Conecte-o novamente e tente novamente.</translation>
         </message>
         <message>
             <source>This finger is already enrolled. Choose another finger.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6a3a2d594598eb7b80cb75cf1bd154a14569040d94afa8d5396987c7be353db8", "contextual:9bda4eb65ac7b5ffdb47b5c96f246e06734a1a40d539f8541aa99ee94bbb0ba4"]]</translatorcomment>
-            <translation>Esta impressão digital já está registrada. Escolha outra.</translation>
+TolkTolk records: [["09497101a30d472cfbe7204ae3faa8302910a75f91650a5d43e6b6c88eb9cc5a", "contextual:8dfb4a1728e240f6d347c522f46873d339e1546e210d04d7b153c3b153611a01"]]</translatorcomment>
+            <translation>Este dedo já está registrado. Escolha outro dedo.</translation>
         </message>
         <message>
             <source>The reader could not enroll this finger. Try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8859f748985aafdead62877291b3351cbfe4dd258bad6f32b67262bcc440dfe7", "contextual:70c235602e0f4e94ea8a13d0c41dbc403cdd6fed11799bf7a6733877096729db"]]</translatorcomment>
-            <translation>O leitor não conseguiu registrar esta impressão digital. Tente novamente.</translation>
+TolkTolk records: [["a8cf42ddc87f097a051716a13926abd825443d1ef4c0f15d66113de206929022", "contextual:6f395fb16a519463183cac9baa2cba202f02c61641f15dcf0026a4968da6bdc0"]]</translatorcomment>
+            <translation>O leitor não conseguiu registrar este dedo. Tente novamente.</translation>
         </message>
         <message>
             <source>Swipe the full length of your finger across the reader.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4ad077479afdee56298a9ef6761efa6583010f2910865ca133441b1c886c9952", "contextual:4330df25f5320582c597b7cc96f58030d53c3e666ec01f56d8cf5ca23703bdf5"]]</translatorcomment>
-            <translation>Deslize toda a extensão do dedo sobre o leitor.</translation>
+TolkTolk records: [["e26472f8079d0bb59a2a4280a7e5dfe9c633dd9e4e642e6b886f19ae52ca1455", "contextual:eb586a3a0d14f6b2c969d5a71f6b09138c79ba09dfc9d27dc32896922ed9fdb3"]]</translatorcomment>
+            <translation>Deslize toda a extensão do seu dedo sobre o leitor.</translation>
         </message>
         <message>
             <source>Center your finger on the reader and try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b5b7bcf1d9f37ccf2818d593c65035322e690b2b5f55c173ddf0ee103af0a6ba", "contextual:818248cfa031c8b92a08f7fc883230e93f920daa5567ddf730795a9d5cd972fc"]]</translatorcomment>
-            <translation>Centralize o dedo no leitor e tente novamente.</translation>
+TolkTolk records: [["fce94dddd181598346d84d4e88eac630cd351814b6b3f6942ff6f361dbc57eeb", "contextual:700923c3e0267163c8de236dea80621e5e70549484d1880d02293f06d09c1b89"]]</translatorcomment>
+            <translation>Centre o seu dedo no leitor e tente novamente.</translation>
         </message>
         <message>
             <source>Lift your finger, then scan it again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["917baf5d10152fc4cfbde77510e59f4de6454c79d2d91dbfef58c2cd07947d43", "contextual:d9494c3f805dadeb56c6639347889f1397fa35f60676d23710a0f9e9b0b902ba"]]</translatorcomment>
-            <translation>Elevante o dedo e escaneie-o novamente.</translation>
+TolkTolk records: [["d2efa3e1316d0801a00879574d92db506c73b51d9f7c3ff061935b9bd4f81481", "contextual:458b41f963afaa8a83b65c1bbccfdd44f14da997e65dcb2eeed824397831377e"]]</translatorcomment>
+            <translation>Elevante seu dedo e escaneie-o novamente.</translation>
         </message>
         <message>
             <source>Scan your finger again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0d5b159fadc931dc348ca9936b8fc83f97475df3a7abea958495fa98bedab547", "contextual:c501a0c31aaa1b9b56f3a0b08bef9f88dd5aa4d85866e7a97a274b04a5552bf3"]]</translatorcomment>
+TolkTolk records: [["0d5b159fadc931dc348ca9936b8fc83f97475df3a7abea958495fa98bedab547", "contextual:60faa693f33b634d79c2f7a25df69972e28a5c601566c40492c999144757cd8e"]]</translatorcomment>
             <translation>Escaneie seu dedo novamente.</translation>
         </message>
         <message>
             <source>A PIN is already set. You can manage it in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ca62abbf8b01960596a8560ca4821e963a354409ce6ecbe36d69405e2095a1d6", "contextual:09948277d62887cf85180314e505e4988e058789995638138124f470f1c46477"]]</translatorcomment>
+TolkTolk records: [["ca62abbf8b01960596a8560ca4821e963a354409ce6ecbe36d69405e2095a1d6", "contextual:691a1071b21aa93a8f3a2b75225f29b27e551025a2dba35a68bc1310ffb2bd45"]]</translatorcomment>
             <translation>Um PIN já foi definido. Você pode gerenciá-lo nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Enter a PIN with %1 to %2 digits.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4990446cff736c170162d90c516c6c4ba61bdbb48fcccfa25aecd2fa5c973a09", "contextual:b31e0ee677b486058286157c996675d68cdb4a7ae2618313ea1b19cc9ec6765f"]]</translatorcomment>
+TolkTolk records: [["4990446cff736c170162d90c516c6c4ba61bdbb48fcccfa25aecd2fa5c973a09", "contextual:be7e90c484d25f6313675afbade018382d69a79113dbdf1e57854052b593c5a8"]]</translatorcomment>
             <translation>Insira um PIN com entre %1 e %2 dígitos.</translation>
         </message>
         <message>
             <source>Could not start PIN setup. You can keep using your account password.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d824a41e235af581dee1c521c7dc627427f03028aadd923826a0e7ca09293e5c", "contextual:03c53b71fcbcb9cf48d11055198935c47f711f619fc975fd7acad4f24998f22d"]]</translatorcomment>
-            <translation>Não foi possível iniciar a configuração do PIN. Você pode continuar usando a senha da sua conta.</translation>
+TolkTolk records: [["950f8d15015d2237d65c53ebd1bf09a1488084cbf1985edab266744f94cb8993", "contextual:186de35bb03ecaf92b06fd61d7da3c04e2ad0b161b079566cf0a2c9dd6280f7e"]]</translatorcomment>
+            <translation>Não foi possível iniciar a configuração do PIN. Você pode continuar usando a sua senha de conta.</translation>
         </message>
         <message>
             <source>Your PIN is ready.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5495ddc434500d2e3b9cfe845f1f6095fbc0332c9a3db5ea97e6b7ee67b2eb70", "contextual:75b5e76af7b24b1979b847bbf70ba6011800952dfe99aa63e9d77ca0f41b9870"]]</translatorcomment>
+TolkTolk records: [["5495ddc434500d2e3b9cfe845f1f6095fbc0332c9a3db5ea97e6b7ee67b2eb70", "contextual:74f25e2e1e1f33575a10509c439cc7f6e04c287b86bdad0c3285ca38333bb506"]]</translatorcomment>
             <translation>Seu PIN está pronto.</translation>
         </message>
         <message>
             <source>Could not set your PIN. Try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["21f5bc1068fcaab1adddefc5bf06c71dbf9b4c4c8888b294f6361725d4758843", "contextual:745e0bac1df12f5e2fcbb2dd2bef1eff77275e052617c226229983d39400cd7e"]]</translatorcomment>
+TolkTolk records: [["21f5bc1068fcaab1adddefc5bf06c71dbf9b4c4c8888b294f6361725d4758843", "contextual:edf352f4e18983cd6731037015ecd1c7381da50f9432f7fa35ff3b132aadc17a"]]</translatorcomment>
             <translation>Não foi possível definir seu PIN. Tente novamente.</translation>
         </message>
         <message>
             <source>Could not read PIN status. You can keep using your account password.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d4cd08f34352b47f6aa68a230c0a74258bb6656e500ea0e14d70fa33035c5303", "contextual:39260d3b5aee065a63f3b6812fb78f7592e500392f5af0b5a5b9ecd2cfea4fce"]]</translatorcomment>
-            <translation>Não foi possível ler o status do PIN. Você pode continuar usando a senha da sua conta.</translation>
+TolkTolk records: [["63c0db3be6f623447fc25e56e07597c155f804af58d940db2743727addff8d58", "contextual:5a02a1725fe7b8519e093c6c386a9c315176255bbd55b79fbf2d1f45cdc1cc15"]]</translatorcomment>
+            <translation>Não foi possível ler o status do PIN. Você pode continuar usando a sua senha de conta.</translation>
         </message>
     </context>
     <context>
@@ -725,331 +725,331 @@ TolkTolk records: [["d4cd08f34352b47f6aa68a230c0a74258bb6656e500ea0e14d70fa33035
         <message>
             <source>Right index finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["54132d8d1670ec94ee4f5dd4379d30873efae2125bea3c3ce5d4aac4c1f40fa5", "contextual:95f21367e39eccd0d46351ba226f44992d248e431082e7e3030250f6037a7273"]]</translatorcomment>
-            <translation>Direito indicador</translation>
+TolkTolk records: [["0cc60034da7186c0b9e96335bd732ffe04415120013a52dbeb7fd6bc2ade0798", "contextual:337cd08e887acfbec97e1e132d79024ab7e5e57a6823a7d436dc1faee52d2d43"]]</translatorcomment>
+            <translation>Dedo indicador direito</translation>
         </message>
         <message>
             <source>Left index finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ece4b574071ca4a65bef0a185e954004845c8c6537c4cf4fbce5fdbec44a1ca0", "contextual:c9d7c1364552125b4c67a92850b0ca6a4df337b73b17dad8db934fb5f012e7b1"]]</translatorcomment>
-            <translation>Esquerdo indicador</translation>
+TolkTolk records: [["726c873cf0d74c0ba8fb7aadcf3919b10178bdafbc45f75efa8bda8135d4725b", "contextual:2e35e9a016d1fc57846996de150b5dc3ad2f290e9af4d2de238178c8e989c84c"]]</translatorcomment>
+            <translation>Indice esquerdo</translation>
         </message>
         <message>
             <source>Right thumb</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["346a508a3d5ea2b4d905c32e44a926f95b1c6255b03c695853009bab3ce7a69a", "contextual:32ace024c9e354d70216b6c9527a53ca830520364dd254edad839569bbc14011"]]</translatorcomment>
-            <translation>Direito polegar</translation>
+TolkTolk records: [["dc043cea25f884d821dcfa2253686e8bedf7134c6ef9a62eda9066911b1b365c", "contextual:27f0cd7bf9722e2288845d424a091b06d47f95cf5fc93b53445eb0fc3320ada3"]]</translatorcomment>
+            <translation>Pole direito</translation>
         </message>
         <message>
             <source>Left thumb</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8690f40fc3a621b2a29697230dd53b02cfb208cc3c2a0bc1ac00bf4bc4b9726c", "contextual:95646db9039d9a8e818a1b12d2c10d37547774214c109cfd79c3b992873181b2"]]</translatorcomment>
-            <translation>Esquerdo polegar</translation>
+TolkTolk records: [["e2cca5431403f4c758d6f6456a0aec2068fc3c4586e516a243de9f0333d4fe9c", "contextual:191ebcceba93bc517419f44e29ed3233aadf4ab2628a8eff72d2f2e1ba222434"]]</translatorcomment>
+            <translation>Polegar esquerdo</translation>
         </message>
         <message>
             <source>Right middle finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8a232a96d03c912100604bd53b71400ad070c45ef1b0c3c82d5c0810ff28806d", "contextual:a6b71248cd277c6717ad7bb69ffea5ea4ba2cc4bfe607a308649fe1836d630a6"]]</translatorcomment>
-            <translation>Direito médio</translation>
+TolkTolk records: [["a42c0c2c9ec8bf4604738ee6f331f4957b0fd8ce2548cc4b2c83250130f1be06", "contextual:3d5a25adbc9b44e80022d8719135d269c479c0c647878d6cd802237ff6dff02d"]]</translatorcomment>
+            <translation>Middle finger direito</translation>
         </message>
         <message>
             <source>Left middle finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1a9ff1f73be7ed4eeb3ac679830215cc6de07fdca8c7a490af08da7e3a4db15b", "contextual:f192945b432a86ddb7329ae89988862a54f8e8a288d62f89925aea6e90ff1a50"]]</translatorcomment>
-            <translation>Esquerdo médio</translation>
+TolkTolk records: [["07b8583f80fd0f9b25a4f1b454b31d2085cdf1d0dd301165040df5e16b768e74", "contextual:85920f9f48e163b0d0fa0b2bee55f7f70a510d2b2cf8eea7612bb922ce00df1f"]]</translatorcomment>
+            <translation>Middle finger esquerdo</translation>
         </message>
         <message>
             <source>Right ring finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c4628b0f4a49c142e98e6ec83f194350736f765f9c3bceab3fcdd53c71d23eb7", "contextual:d8e9782775071e0c4f0065a78b77ed819a84f0f8ef1045c11cc60569ebe3336c"]]</translatorcomment>
-            <translation>Direito anelar</translation>
+TolkTolk records: [["d1a8a72571261835df9927dccff34dae0f64258d83720048aaa6524d462ed5aa", "contextual:a4c8a7c9b8a249c510705784d7281dacf695d6ebf5a885f943c8b11ac2d2838d"]]</translatorcomment>
+            <translation>Dedo anel direito</translation>
         </message>
         <message>
             <source>Left ring finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["00ea75117f5387a0d49916d231bd40dda8380779b316dfa28a90fb72f041a008", "contextual:6f39d14f4664da5bb6c84fba06ed192af213023703b2d67712765c256974e660"]]</translatorcomment>
-            <translation>Esquerdo anelar</translation>
+TolkTolk records: [["302d135b6feaf4ed496114042f90d1b3b7d978b1174c755686cd185117a1a3d7", "contextual:84376ba79a1fad881f357efc47dc7be3250c7e3b0bb03f474faa523ace589870"]]</translatorcomment>
+            <translation>Anelar esquerdo</translation>
         </message>
         <message>
             <source>Right little finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["634f9f0ddfe56f6747ae6214e5d1105473064360918c40d84990cf5a61e9cd91", "contextual:14fb74ed97134b30f82038d6c61290b1954390930d4299ca42f5bce9c989c160"]]</translatorcomment>
+TolkTolk records: [["634f9f0ddfe56f6747ae6214e5d1105473064360918c40d84990cf5a61e9cd91", "contextual:b2f5ae56ebfcf054893c7cc35e40f8c625ada7fa25632c41902d4b44df941aa5"]]</translatorcomment>
             <translation>Pequeno dedo direito</translation>
         </message>
         <message>
             <source>Left little finger</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cf860dcd2a42083180d17021b4506bdb68680f29e1b257c7763487ba9ea0d074", "contextual:c7a8e6f124f2a62f2e129718ee32e8f754420a7e63b132fb43c25f604d28a71a"]]</translatorcomment>
-            <translation>Pequeno dedo esquerdo</translation>
+TolkTolk records: [["53ce2700141e534914c8c4bd6339fcb71349c25542e7f1ede459a30f276a7910", "contextual:1e3966d82f8a6d1a724c629776667b09e4c832eaff1bd4c9f0780d8ab3d6bd86"]]</translatorcomment>
+            <translation>Pequeno dedo da mão esquerda</translation>
         </message>
         <message>
             <source>The PINs do not match. Enter your PIN again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["086b58be4751d1ca81d5284578158b27e8b56f8b70de8550cf26021f32a25246", "contextual:4f86f3f96c7f492624fb328de0feceb6c48a8871b637c63c7d396ae2959c109e"]]</translatorcomment>
+TolkTolk records: [["086b58be4751d1ca81d5284578158b27e8b56f8b70de8550cf26021f32a25246", "contextual:22122bbd89a567c3ca4d617b5d23824243031a9cca8d8aceef7b31810a1b6785"]]</translatorcomment>
             <translation>Os códigos PIN não correspondem. Insira seu código PIN novamente.</translation>
         </message>
         <message>
             <source>Configure Account Security</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["84ea35d4544dc19ae7e6e77403c73de422f06d22c555eabd9e8d93c27fa44b67", "contextual:8248e9e42bcb39d46019a41b0d3fb8345afb5e3fa1ef3cf73e9ba414758ea495"]]</translatorcomment>
-            <translation>Configurar segurança da conta</translation>
+TolkTolk records: [["ec5d09950cda6803029b0726179f7c4d62b144b6426562e58a364e045a8cb949", "contextual:1878ba2461a69d07287d882879e25ef22444bbccbd12ce7e4bb4e027a2d2e596"]]</translatorcomment>
+            <translation>Configurar Segurança da Conta</translation>
         </message>
         <message>
             <source>Set up a PIN to unlock your screen, then add a fingerprint if your device supports it. You can also set this up later in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4cf5d5ce9784b3942a8748beb6474319aa5faba30950501e84dcaccb6c300c84", "contextual:75beabf4b1fef1ab1857bb793b3931008af57a62638b5c89195a6c6c3f28abd6"]]</translatorcomment>
-            <translation>Defina um código PIN para desbloquear sua tela e, se seu dispositivo o suportar, adicione uma impressão digital. Você também pode configurá-lo posteriormente nas Configurações do Ambiente de Trabalho.</translation>
+TolkTolk records: [["cd7183376a28914131db936d0654218f4df74b9d1f0ca33712fe29cc2e77be90", "contextual:dc859764acc9a6ad438ed97855e9919cc66438ad54d226ec5a5292798aafc3da"]]</translatorcomment>
+            <translation>Defina um código PIN para desbloquear sua tela e, se seu dispositivo suportar, adicione uma impressão digital. Você também pode configurar isso posteriormente nas Preferências do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Your PIN Is Ready</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fd6af8bf82cc20b4b1fb03de899eca130f11ed6ba6e5ce4dfb6ea28070b53351", "contextual:8d4a559e8bd800f54574390804fe7c11fd46ff7562cf599517b9c7e7abcf0815"]]</translatorcomment>
-            <translation>Seu código PIN está pronto</translation>
+TolkTolk records: [["0145ab23e368549fd0107148d213f4efd95cedc3ead0a91bd8e656e860e738d9", "contextual:1b578be31141b8302dc4cbd2464541058c8a42f479a5d6bd8851afd43847a241"]]</translatorcomment>
+            <translation>Seu PIN está pronto</translation>
         </message>
         <message>
             <source>Confirm Your PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5786f76731b42e13580bee51eb674ee55d84e3ce8f5cc33f7e9c6e36a1054d62", "contextual:55ce43f0239b75b502e1c5aca82b6aa6e0fda32e45864a4f2bebdd88cab81afd"]]</translatorcomment>
-            <translation>Confirme seu código PIN</translation>
+TolkTolk records: [["3255b2cf79bf2e44d378cf1fe535175414fc211a303707541ef29efd5b4bf58b", "contextual:33e4963554b77413ff887bcb80d431d61882d3526eaa24308eb85fcd05a58735"]]</translatorcomment>
+            <translation>Confirme seu PIN</translation>
         </message>
         <message>
             <source>Create a PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["32bf93bf0c7704923560d2c762bec725b3ac04e64c8e0cf123abb65eb95a9b9b", "contextual:55ce43f0239b75b502e1c5aca82b6aa6e0fda32e45864a4f2bebdd88cab81afd"]]</translatorcomment>
-            <translation>Criar um código PIN</translation>
+TolkTolk records: [["c3f0addf54df0d2b22e9a08d488c7946e13523e693b6d62626a47993f848b3ab", "contextual:33e4963554b77413ff887bcb80d431d61882d3526eaa24308eb85fcd05a58735"]]</translatorcomment>
+            <translation>Crie um PIN</translation>
         </message>
         <message>
             <source>You can use your PIN to unlock your screen. Manage it later in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e53ec8504228a4e1c699ee702668bfab3e44c2df2a5aaa4319100993759b4794", "contextual:9cee579d8e16c6d3f32c672bf2e971af608c9c4a0e9af493c4dbe1066888615c"]]</translatorcomment>
-            <translation>Você pode usar seu PIN para desbloquear sua tela. Gerencie-o posteriormente nas Configurações do Workspace.</translation>
+TolkTolk records: [["8b1f560f7825e3fc904a1c7b8718d40c536d74fa0bb65a57f1375c31880295ea", "contextual:1641feac3e4911f711a8b3f0320c77fef9493853ca49b21186a93e798f5b7a9c"]]</translatorcomment>
+            <translation>Você pode usar seu PIN para desbloquear a tela. Gerencie-o posteriormente nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Enter the same PIN again to confirm it.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ab210c30bd1b1493fd930b4574b3886dc80864bd8c0adbed1a199baa34fbf246", "contextual:b52f511f25362302d413abe208592423361d799d00f6d8ce067f434d07ce49ce"]]</translatorcomment>
+TolkTolk records: [["ab210c30bd1b1493fd930b4574b3886dc80864bd8c0adbed1a199baa34fbf246", "contextual:bbd227c83cacd757508ad570e3ad1ed178eb931dd8968aa1f43b9cbdc75e4b1b"]]</translatorcomment>
             <translation>Insira o mesmo PIN novamente para confirmá-lo.</translation>
         </message>
         <message>
             <source>Choose a PIN you’ll remember. Use %1 to %2 digits.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b3f125c50db4e31e22fca4dc7f3b6a61f4bbabd73c7517beb45880f47eb93f6d", "contextual:15756709d1feffa7cc5ffa705406b0e2fdc01228397b7dcc9fe76c7f700295ed"]]</translatorcomment>
-            <translation>Escolha um PIN que você se lembre. Use de %1 a %2 dígitos.</translation>
+TolkTolk records: [["6eb4fabd02d9d11078dbab531caaf56cc9a49814c5ec39e2337dba8efc60f378", "contextual:283d1458cb4e9a8747deab63d4814c129c07dea0fe2bb6bb92f133ce4d64bcbd"]]</translatorcomment>
+            <translation>Escolha um PIN que você possa se lembrar. Use de %1 a %2 dígitos.</translation>
         </message>
         <message>
             <source>PIN setup</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["df8c01fcd155bb5fd05077ca21d083e3fcccb1fc952592d1307cecfbbc64b1f8", "contextual:f767e63d12d5e43ff7b7b50d5a662534d1c643bb66962101c81d91cb61ba4da1"]]</translatorcomment>
+TolkTolk records: [["df8c01fcd155bb5fd05077ca21d083e3fcccb1fc952592d1307cecfbbc64b1f8", "contextual:d85e0ef6f64f11f9cf9689a333c3a9a02ac320ad4cdb83a6f344be96e4f61636"]]</translatorcomment>
             <translation>Configuração de PIN</translation>
         </message>
         <message>
             <source>A PIN is already configured for your account. You can continue.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b563fb051c5170b7be29448ff2137c50caff89bc2a7699894001bdf43490b615", "contextual:bfeec494f65d7c4c99ef36af6282219fdf613aa90206f8b33d998a83239943b9"]]</translatorcomment>
+TolkTolk records: [["b563fb051c5170b7be29448ff2137c50caff89bc2a7699894001bdf43490b615", "contextual:52063d9ced5252652681a87eedd1eb8996a056c0afda69379ba3006e2ab9c9cd"]]</translatorcomment>
             <translation>Um PIN já foi configurado para sua conta. Você pode continuar.</translation>
         </message>
         <message>
             <source>PIN setup is unavailable. You can continue using your account password.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["09b9a5df7f8e4832b4c47b21db49fb7160c2743f6b0767b9079cea3aacafbd72", "contextual:19c836865ba4fa457014ce62fddc5f174f858a30b10b06e9ea82239f219fb6b4"]]</translatorcomment>
-            <translation>A configuração de PIN não está disponível. Você pode continuar usando a senha da sua conta.</translation>
+TolkTolk records: [["036dd8cc016d2262a8f81c9ac5fe7f9e59cee9c5336250b4123dfde7f7bbcd0d", "contextual:5fedc3e9353251b14bfcf27d58ef723bebab64241bf6ca29797d3a524917c62e"]]</translatorcomment>
+            <translation>A configuração do PIN não está disponível. Você pode continuar usando a sua senha de conta.</translation>
         </message>
         <message>
             <source>Checking PIN setup…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["22dbde41615ed88f4927911349c08e6b1a008df465bde6a484de5aa3bac2332a", "contextual:52fa9f0d6627820ab30c5ad99471861405aab305e02a66a92a02ea28eba9750f"]]</translatorcomment>
-            <translation>Verificando a configuração de PIN…</translation>
+TolkTolk records: [["33e8a85a8f11fe129696090fcfd1b0922639c0a7ada120ebccaa45be6eac7013", "contextual:d4eeb3b66ded063f17309a919934ebe55921c0203194ea50d08a7eb4cd31d017"]]</translatorcomment>
+            <translation>Verificando a configuração do PIN…</translation>
         </message>
         <message>
             <source>Could not read your PIN settings. You can set up a PIN later in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5bcf3328ebc783452963a06d7051ece7f09e76fa72e6ff217fff4db47b9903c8", "contextual:422db9b4e952112ef9ea740a3b51b0ad1482d25d9f709baad1cd2e4ea76a2488"]]</translatorcomment>
-            <translation>Não foi possível ler suas configurações de PIN. Você pode configurá-las posteriormente nas Configurações do Workspace.</translation>
+TolkTolk records: [["fbea2e7d5cc318229416ce2d7777a244b82623ed54dca2740002070a29827235", "contextual:a81d560fa7647438ec99d7b9253927929921ca550062713664012c48b3935206"]]</translatorcomment>
+            <translation>Não foi possível ler suas configurações de PIN. Você pode configurar um PIN mais tarde nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Confirm PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f8c0995e0d5c20c12f362a8a5b6a530b1932c233e69b362c41c987de5701d1c4", "contextual:2d8ef12a71cffec06696d3d1e1980b91d6a07ee6cd4c8f0a6fef972b117b2e51"]]</translatorcomment>
-            <translation>Confirmar PIN</translation>
+TolkTolk records: [["a1fc99c7d5e029c15b0fde01cb83162ad263a1da4bb5c78ac25cf504a6aa6766", "contextual:683c613d71790e6449b0f781b3da79fe770bcaf0e7d58f97bc416af03243cdee"]]</translatorcomment>
+            <translation>Confirme o PIN</translation>
         </message>
         <message>
             <source>Enter PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["05996b8033aaf81e7cc9994e53f5e64302107767210cec589d7ddc8d27959f89", "contextual:2d8ef12a71cffec06696d3d1e1980b91d6a07ee6cd4c8f0a6fef972b117b2e51"]]</translatorcomment>
+TolkTolk records: [["05996b8033aaf81e7cc9994e53f5e64302107767210cec589d7ddc8d27959f89", "contextual:683c613d71790e6449b0f781b3da79fe770bcaf0e7d58f97bc416af03243cdee"]]</translatorcomment>
             <translation>Insira o PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0c209768e1846ded201d99730fd9b98b112a375833b2023e9135cf54a47e6fdc", "contextual:2cdd4bd937ea41dd581abc563d6c03578459515b0c8b56c67ebd6712d726ebea"]]</translatorcomment>
+TolkTolk records: [["0c209768e1846ded201d99730fd9b98b112a375833b2023e9135cf54a47e6fdc", "contextual:c51f814e1a6b2412add2d94c68337cefad0d15fa7190f720e4a4ce58a1e9547d"]]</translatorcomment>
             <translation>Definir PIN</translation>
         </message>
         <message>
             <source>Delete digit</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["10193dc8cf17e7d4960338ae78acfc0e603aa453c9cd2d29bfaf583681090644", "contextual:5cce0a978737a2f2005e175f7e2cdf193ac6d0e5c1e4ec8ee9d98c6c3e63524f"]]</translatorcomment>
+TolkTolk records: [["10193dc8cf17e7d4960338ae78acfc0e603aa453c9cd2d29bfaf583681090644", "contextual:6ad3c18cef4fd63e2ac8ccd5d580781af34e422304bc7392822bd79e31662e92"]]</translatorcomment>
             <translation>Excluir dígito</translation>
         </message>
         <message>
             <source>Choose a Different PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4018403250c56757a4c7cab6e7ea4d087510a9b600e53dc8e798e03e6f654d3c", "contextual:4e86a43530bcbbe721a630dae069493cf381984ca10b3a6d7d88ed93b0703f5a"]]</translatorcomment>
-            <translation>Escolher um PIN diferente</translation>
+TolkTolk records: [["72fbab50b82e74523c2178cc7ee4117deb4b0c867ddf1a54abf59fb882f96d7a", "contextual:ed281313e1b605bb0c3d40a07dd818e18a41721f9f49ebdd2ef472c10b154915"]]</translatorcomment>
+            <translation>Escolha um PIN Diferente</translation>
         </message>
         <message>
             <source>PIN confirmation</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a5aa1ebd9e005f798bcf2164b48e13986dc48b062d65065b24abe57bfa29a305", "contextual:a8cf7c896c8f4141b6f17136ad1defb5390b816617d72a0390eacc3fd7e7cee4"]]</translatorcomment>
-            <translation>Confirmação do PIN</translation>
+TolkTolk records: [["fec71b4c6390a800381e9d951a76ba2154592857205cd9859d41ec5593217bb9", "contextual:f84ff9d5b9e7997960cfdfe7625e70696ad9e0898081c76b8e4822c7f840f271"]]</translatorcomment>
+            <translation>Confirmação de PIN</translation>
         </message>
         <message>
             <source>Add a fingerprint</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["002c1fccc8f7b17d69c1aff583e96afc3c20cb916da229dc80801bd5689ed49e", "contextual:d73cc30c5f759be6825db10a1fda8c90d0f2b70bb0824cf48ccc4386685b2409"]]</translatorcomment>
-            <translation>Adicionar uma impressão digital</translation>
+TolkTolk records: [["2d55ebaf33e63e4104e11b727f9b9b5c735537bb243a74b13d62c4a7fbe143f5", "contextual:7f02e8c047218306690b2534ce43a6d620b4fc9842b5f8b30e54819b086608d4"]]</translatorcomment>
+            <translation>Adicione uma impressão digital</translation>
         </message>
         <message>
             <source>Choose a finger and follow the reader’s prompts. Keep your password or PIN for times when you can’t use the reader.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9c4831dea40f771690a9ef5b4dc542b77ddd4b99371d113645d1949d1cde9bd5", "contextual:7c7c4539ff5c2aa684464c6bdc11e788e136f31fb49ff2a066f45abfda80ecf7"]]</translatorcomment>
-            <translation>Escolha um dedo e siga as instruções do leitor. Guarde sua senha ou PIN para quando não puder usar o leitor.</translation>
+TolkTolk records: [["121951b1b568b0b9daf8824b45d29a0144da286f7afd05b20beb4262d192e818", "contextual:ff1dbd7bcc857cf241923da10b692810a067a2b814002edb1f6efb8f9b931c98"]]</translatorcomment>
+            <translation>Escolha um dedo e siga as instruções do leitor de impressões digitais. Guarde sua senha ou PIN para quando não puder usar o leitor.</translation>
         </message>
         <message>
             <source>Fingerprint reader detected</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7a084be1ee5962552144e0c70103ec61e3d3d9e6775a845b9a9e96515fe023ac", "contextual:71fcb9b2f2f8733ef14fda84d60be8b0764fb37963b31bcc5f687f2bf30ed885"]]</translatorcomment>
+TolkTolk records: [["7a084be1ee5962552144e0c70103ec61e3d3d9e6775a845b9a9e96515fe023ac", "contextual:a655175a35264507fb4b3bb4a9ee33b3d87fdc8d5b5a650fb94154544dfc673d"]]</translatorcomment>
             <translation>Leitor de impressões digitais detectado</translation>
         </message>
         <message>
             <source>No fingerprint rader detected</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4e46ebff83f4c0d43508b774e928dc7b4a79ec79af45b2f78d296dc00d008e95", "contextual:71fcb9b2f2f8733ef14fda84d60be8b0764fb37963b31bcc5f687f2bf30ed885"]]</translatorcomment>
-            <translation>Nenhum leitor de impressões digitais detectado</translation>
+TolkTolk records: [["db27de3b092dcdfb5dfeecfa2075702d678ff8e8e4e623a588ffecf1bd81335e", "contextual:a655175a35264507fb4b3bb4a9ee33b3d87fdc8d5b5a650fb94154544dfc673d"]]</translatorcomment>
+            <translation>Nenhum leitor de impressões digitais foi detectado.</translation>
         </message>
         <message>
             <source>This device has a fingerprint reader.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["032f54d7fcc558df83faaaf2bb8fe14b39bb65cfe0e4445410013937a1813eae", "contextual:eac6e2818590d9fd0302ec93d8a88fbfed961f55264b84d50e7827630a6a43d6"]]</translatorcomment>
-            <translation>Este dispositivo possui um leitor de impressões digitais</translation>
+TolkTolk records: [["89582d16029ab2b33fc2f43e90817c6e9b66ae2a6cf587a6427c660a3b381f4c", "contextual:530d0d5bf4e6f37f5390e394b280dd55e08fdbbf29bdcb3569f05623bb6c207d"]]</translatorcomment>
+            <translation>Este dispositivo possui um leitor de impressões digitais.</translation>
         </message>
         <message>
             <source>You can use your password or PIN to unlock your screen.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f8897828f008242c3b4bf27c1db821d3e931bb3c19fc5f2827adc4c8e59968fd", "contextual:e55f87123b9a27892e054058f7cbb9965bb70c0429eb7093e255710d89c09dfe"]]</translatorcomment>
-            <translation>Você pode usar sua senha ou PIN para desbloquear a tela</translation>
+TolkTolk records: [["aff533cf1dfd4fe456d26e7c2cfde6133835c80afaa3c1b5d5b77bf248506fd6", "contextual:e924b7a376a5cfc377b6fc00eb34bddea2ac31d09a87ac2f11d12e6e1ae6aea4"]]</translatorcomment>
+            <translation>Você pode usar sua senha ou PIN para desbloquear a tela.</translation>
         </message>
         <message>
             <source>Enroll Fingerprint</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cf7b98e864599369e49482e78f548abcc02daa46dc07462d7c1db2a4cbcde4ea", "contextual:7afab55342534c40b3a66b10f68f7aa1d839a0244ed615ed067325ec94f65a50"]]</translatorcomment>
+TolkTolk records: [["cf7b98e864599369e49482e78f548abcc02daa46dc07462d7c1db2a4cbcde4ea", "contextual:7c0ed855e3991f830a97e519f119b0568d0bea176e95470bffd2e25138176f1d"]]</translatorcomment>
             <translation>Cadastre impressão digital</translation>
         </message>
         <message>
             <source>Fingerprint setup</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d8a750e924f40813ccea08035daf11376d1b4da875daa58de6058d0c54e280ed", "contextual:88df4c1e346e14a31b07a2dcd99c439b9797965c1f2dec8302f6900619e152f6"]]</translatorcomment>
+TolkTolk records: [["d8a750e924f40813ccea08035daf11376d1b4da875daa58de6058d0c54e280ed", "contextual:0620e2ad7eb8f408900306a9aa1ae5982fca6a631bdc4fbcd94efbee5f52ba30"]]</translatorcomment>
             <translation>Configuração de impressão digital</translation>
         </message>
         <message>
             <source>Enrolled: %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["dd1a66f3424e5960deb99303bd405d1111f26e0564cd96bfb33cb56ed58b5dad", "contextual:3f4544004829eeed797b24ed1439a54822271607e9664e75e28d833cc66a7c27"]]</translatorcomment>
-            <translation>Cadastro concluído: %1</translation>
+TolkTolk records: [["cca5a75544d455004031c535c8ed5307a010ad93bfb82419a94e608c87f89995", "contextual:845f20ff361e34abb8486810f691eebff956dd0c1e08d5e6c4e4496fb29dd115"]]</translatorcomment>
+            <translation>Registrados: %1</translation>
         </message>
         <message>
             <source>, </source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0a07f659461970d8d8dcefe4fff96a1745599810dc7d47391e95c803b7b2072c", "contextual:a97306ea397ec8c07803f03f3cf737af99947bef8a26cee18d33cd203c1edc36"]]</translatorcomment>
+TolkTolk records: [["0a07f659461970d8d8dcefe4fff96a1745599810dc7d47391e95c803b7b2072c", "contextual:c5706fdbac2bb40eb9d6fdac892ce33cd232155426b1c0e1858cea48ecc90206"]]</translatorcomment>
             <translation>, </translation>
         </message>
         <message>
             <source>Fingerprints for %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["805ec354f8ad8a1d87d626fc0f9e9ca7c85f4e3bbaf70469f21168b22b57333d", "contextual:4dffa134295362524b929693a18f7976b6604974ce809d6ab7eb32cb33d94ade"]]</translatorcomment>
+TolkTolk records: [["805ec354f8ad8a1d87d626fc0f9e9ca7c85f4e3bbaf70469f21168b22b57333d", "contextual:85eee775907e86af5c73fbcd8b46e88874ac290fa3fbf3402bb18d6b63dcd021"]]</translatorcomment>
             <translation>Impressões digitais para %1</translation>
         </message>
         <message>
             <source>Done</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["039eb59231cce07c6b4186d764924f47fbf3415c2312b90453db477d121e6a57", "contextual:f98fd20dcfc680697eb6c7f986bad8c61a8fde8e738fa3dee2b43f0e791575de"]]</translatorcomment>
+TolkTolk records: [["039eb59231cce07c6b4186d764924f47fbf3415c2312b90453db477d121e6a57", "contextual:f70e63fcf519b6b4022b613371fb5c8cf082f0995576137ef89c697b9259990a"]]</translatorcomment>
             <translation>Pronto</translation>
         </message>
         <message>
             <source>Back</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["59dc926760d04aeaf3f80c4c954b3d948f2594a6b73c8e0332f4ca1436676e4b", "contextual:43e74f6c8b701dedd837285e96ede99103b63fd2fb8a6a2a65596032d949ee1b"]]</translatorcomment>
+TolkTolk records: [["59dc926760d04aeaf3f80c4c954b3d948f2594a6b73c8e0332f4ca1436676e4b", "contextual:4bf45d3607c3a00bc9654cc2e938fdfd8a8eb5db8ca3948261f4d001512f3dc6"]]</translatorcomment>
             <translation>Voltar</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2aad915", "contextual:375042d87c4ed90372dc5b5dac21e904b6d5a0c0f6b8aeb4bf07275649bee55b"]]</translatorcomment>
+TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2aad915", "contextual:af080faf3c9cf7b637f3f9cb70c497092601fbe071450606dac58e5891f669b3"]]</translatorcomment>
             <translation>Cancelar</translation>
         </message>
         <message>
             <source>Finger to enroll</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["554198b00214da024ba7f4d0b6e88806fbdd8d3316bf00a93eef2b05dc95d199", "contextual:78f70e8dfb66f666e409d924dd5455716295278a39e42df30c743610b0a8d2a2"]]</translatorcomment>
-            <translation>Escolha o dedo para registrar</translation>
+TolkTolk records: [["ca0b482b6d9c93c21d30f68857294838a240e6a79b44e086e562647296aff40e", "contextual:bf88348b16f6fc04619ca7d63bb1e5fd13b42e4d3c99939457e0d3f2b832c13c"]]</translatorcomment>
+            <translation>Use seu dedo para se registrar.</translation>
         </message>
         <message>
             <source>No fingerprint reader available.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f25f07ade5e66973b58502ee2eeeaf57382f1035b5c6fc136025e0b0462d83bc", "contextual:cfb0e516f3b05bdce4502ab9f7f15e9a5872a89ca91081f00ff28628d80d0faf"]]</translatorcomment>
-            <translation>Nenhum leitor de impressões digitais disponível.</translation>
+TolkTolk records: [["de04df196bb63f9c3534afe80ceadf3b2a453ba3e26c47f9d57d1cc8f3ec1b16", "contextual:e02d4430d8da45b186f22d83abb502855bba6fd84591ab5beb2df2f9df3d42aa"]]</translatorcomment>
+            <translation>Nenhum leitor de impressões digitais está disponível.</translation>
         </message>
         <message>
             <source>Fingerprint list unavailable.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6fe3dd103b42f4929961dca1a333038ad7eb552d1075893176e4e9a77b97ccb6", "contextual:38c4fc8ffb3d76acdd2a66c131eb04112b54d4f7cc9e6a3d404118f793cbeeb2"]]</translatorcomment>
+TolkTolk records: [["6fe3dd103b42f4929961dca1a333038ad7eb552d1075893176e4e9a77b97ccb6", "contextual:20dcbb7862058c5aa6f3aa6920034c9ea9c203f8c03ad33efec68db6ff3af0e5"]]</translatorcomment>
             <translation>Lista de impressões digitais indisponível.</translation>
         </message>
         <message>
             <source>Choose the finger you will scan.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["77f9ce0e19c23e2611fd1a857faf2cd0f7e77d9e2db26a2660a80853c25a947f", "contextual:4880e0feaab304f515fd262bef030f6c55d16ee9dbf93ad1c7dd04f9c9a45f2b"]]</translatorcomment>
+TolkTolk records: [["77f9ce0e19c23e2611fd1a857faf2cd0f7e77d9e2db26a2660a80853c25a947f", "contextual:1b7338ddfaa156a407eb37a4623af99bacb1a1e9b46b1d8232d8b9d6c41c3c77"]]</translatorcomment>
             <translation>Escolha o dedo que você deseja escanear.</translation>
         </message>
         <message>
             <source>100%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["32e48995f98ce3b76f2d3f5e2d2acddfeff6650b7b18628cfa739bfef4a03312", "contextual:f17284e0ae06c320032447f42ae51513f1f6b02950e6b6956710d9403c2a3c1c"]]</translatorcomment>
+TolkTolk records: [["32e48995f98ce3b76f2d3f5e2d2acddfeff6650b7b18628cfa739bfef4a03312", "contextual:f5aaa4ff123cd1a70d26ed74898e66f91ad5974efebd8a7f8a4291f264c19397"]]</translatorcomment>
             <translation>100%</translation>
         </message>
         <message>
             <source>%1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5c43294297944e10fb5fcdea937b13d1baa1a2ae6d2779ef01f8ce82150092aa", "contextual:df5e96a01bc75227d2352b97bb3e2a868d30ffec29ff689752ef5a6aed5c7045"]]</translatorcomment>
+TolkTolk records: [["5c43294297944e10fb5fcdea937b13d1baa1a2ae6d2779ef01f8ce82150092aa", "contextual:5a116050070bb4307b24336158ad8ae21d60f71072577e581e73560181ebaa79"]]</translatorcomment>
             <translation>%1%</translation>
         </message>
         <message>
             <source>Preparing the reader…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e7f19c1d8e9f451bedf7e05110f41d3d8f85902335ab77c915c6177ca15220bc", "contextual:6eb41320c2f478577ff67fc9fa65e20a58214b36981f32c3dcd27fd1711f8360"]]</translatorcomment>
+TolkTolk records: [["e7f19c1d8e9f451bedf7e05110f41d3d8f85902335ab77c915c6177ca15220bc", "contextual:a0fb42d0155521a18047ec38bb594f32115701aa3bc1ddd8b9f8f4f38ce21b73"]]</translatorcomment>
             <translation>Preparando o leitor...</translation>
         </message>
         <message>
             <source>Swipe your finger across the reader, then repeat.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b4b32ab9ede78c31205fbddfbef8f114436ab24ff3d0c16fcc1b6febbd8cffdf", "contextual:9069357304156daea5983ff94e476ff1136aa0cb85b773236b3f6724bee0e3dd"]]</translatorcomment>
+TolkTolk records: [["b4b32ab9ede78c31205fbddfbef8f114436ab24ff3d0c16fcc1b6febbd8cffdf", "contextual:c0d3a178e117af6bdbb6daffcdc4bff48d87d8f78e84a5b8dc70f6363270379d"]]</translatorcomment>
             <translation>Deslize seu dedo sobre o leitor e repita o processo.</translation>
         </message>
         <message>
             <source>Touch the reader, then lift your finger and repeat.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9d7a5e86dbc4e31be6e444968ce8c4a00d3342043eec5e39ee5e7ab1795c397a", "contextual:aa869f29e787d77c3fc21136f82e4394a878ecb3e65ad2523129e1bea8aea007"]]</translatorcomment>
-            <translation>Toque no leitor, depois levante seu dedo e repita.</translation>
+TolkTolk records: [["30e639d76bfc17e8c8a7040e7b2594b15b940fc397462ee6bb15dd2a28d06103", "contextual:16fe25297c6e1310ddf94f26d274a08ee1dc81a5127a0e305244e8160afefc17"]]</translatorcomment>
+            <translation>Toque no leitor, depois levante o dedo e repita.</translation>
         </message>
         <message>
             <source>Scan your finger again until enrollment is complete.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8e387c5f94259409949f82de785bea947eafe84025f170e6a821414978b2d911", "contextual:8a689dbe9ac51adfb0df8464b854de88078d1fc7834ceee50efe87b071acb571"]]</translatorcomment>
-            <translation>Deslize seu dedo novamente até que o registro esteja completo.</translation>
+TolkTolk records: [["53cec13b472f39cadc26061228be032ee60ef02f7287862e3c92ef9eacd8238e", "contextual:26f7bffb584ca1cb73bf2d5df1cb2e05a9bd1224da4c4eb4009eefd3a3d6e29f"]]</translatorcomment>
+            <translation>Escaneie seu dedo novamente até que o registro seja concluído.</translation>
         </message>
         <message>
             <source>Fingerprint added.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["395967012dc612fb20010c64c41768eab56c41114e58c177eb68a97371a937eb", "contextual:0723d7a86e41abdf198fae1f9946625f6eb806212f5263bad51dc0617951dfd4"]]</translatorcomment>
+TolkTolk records: [["395967012dc612fb20010c64c41768eab56c41114e58c177eb68a97371a937eb", "contextual:c99d695ff06d2755b24541d73819904ad0eb618c06ba1ff8d888140801c227d6"]]</translatorcomment>
             <translation>O dedo digital foi adicionado.</translation>
         </message>
     </context>
@@ -1058,247 +1058,247 @@ TolkTolk records: [["395967012dc612fb20010c64c41768eab56c41114e58c177eb68a97371a
         <message>
             <source>Workspace Settings</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["76b0fb6ad18939aca1204d1c6ce78a9f8ed2c17c755ef808c56cd77e2a2800e9", "contextual:19347d3c5f7f0913f2be0b4b324071d5c1e87100301722cecc327b43abf43be7"]]</translatorcomment>
-            <translation>Configurações</translation>
+TolkTolk records: [["90d6b2107180f6cc67ead2da43820d5ab4c76ce0d8ca3344e80ea130dd420d5e", "contextual:ad2579396f624793925179875b1b50a57141dbba2ab8dce6d921128105bd3ca6"]]</translatorcomment>
+            <translation>Configurações da Área de Trabalho</translation>
         </message>
         <message>
             <source>Open Network to manage Wi-Fi, DNS encryption, and VPN connections.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e908914143173b017185861f8ba361adcc2be89cfc7ab44e98775dc6ca1b4838", "contextual:19347d3c5f7f0913f2be0b4b324071d5c1e87100301722cecc327b43abf43be7"]]</translatorcomment>
-            <translation>Abrir Rede para gerenciar Wi-Fi, criptografia de DNS e conexões VPN</translation>
+TolkTolk records: [["868e02907d427b36248d1d1ccf8eb09b0bb5a526265616572c4c3459899dda73", "contextual:ad2579396f624793925179875b1b50a57141dbba2ab8dce6d921128105bd3ca6"]]</translatorcomment>
+            <translation>Abrir Rede para gerenciar conexões Wi-Fi, criptografia DNS e VPN.</translation>
         </message>
         <message>
             <source>Cinderward</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7e175b330efd349c4315bce34cc0e2d109155dba66ce382ff46de48124c7dd03", "contextual:a6885192211327e9fdd06e7bfd30108f08098b389b7df0cc4414905008b2d527"]]</translatorcomment>
+TolkTolk records: [["7e175b330efd349c4315bce34cc0e2d109155dba66ce382ff46de48124c7dd03", "contextual:5a9d9c7e4977df13f653de781f8a214d1746ebf111c398cf2853c156981a9936"]]</translatorcomment>
             <translation>Cinderward</translation>
         </message>
         <message>
             <source>Choose the firewall profile for the network whose rules you want to edit.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1cb6b8d1e747c7c0b6d4907d178cbd23631eb480325e1486c1a18404614a68b3", "contextual:a6885192211327e9fdd06e7bfd30108f08098b389b7df0cc4414905008b2d527"]]</translatorcomment>
-            <translation>Escolher o perfil de firewall para a rede cujas regras você deseja editar</translation>
+TolkTolk records: [["657453b7c8f7bca40bd871e288323bb9b6e42049588382e759f0d18fc8d5910c", "contextual:5a9d9c7e4977df13f653de781f8a214d1746ebf111c398cf2853c156981a9936"]]</translatorcomment>
+            <translation>Escolha o perfil de firewall para a rede cujas regras você deseja editar.</translation>
         </message>
         <message>
             <source>Wirecloak</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54", "contextual:4d5ef54ba135883739791dd9d45846396ac31f323e1842baef413b552ac2d282"]]</translatorcomment>
+TolkTolk records: [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54", "contextual:7b0491dc3e1c137692d2765d6dac2a3a886d68b904e24178109ca2ad58d4ad30"]]</translatorcomment>
             <translation>Wirecloak</translation>
         </message>
         <message>
             <source>Add a WireGuard configuration here, then select the tunnel to connect.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9a147fccf60e0dfc5c74556ac365671f1cf39e28f3200e7fea2785dd0a4d5064", "contextual:4d5ef54ba135883739791dd9d45846396ac31f323e1842baef413b552ac2d282"]]</translatorcomment>
-            <translation>Adicione uma configuração WireGuard aqui e selecione o túnel para conectar</translation>
+TolkTolk records: [["c242518473255fa2776aec4ecdbf2fd79c8c694cffcc2ced7102e1284903dc06", "contextual:7b0491dc3e1c137692d2765d6dac2a3a886d68b904e24178109ca2ad58d4ad30"]]</translatorcomment>
+            <translation>Adicione uma configuração para o WireGuard aqui e, em seguida, selecione o túnel para fazer a conexão.</translation>
         </message>
         <message>
             <source>Make the desktop feel like yours.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["99654908acdc528dd97342dd6930f1fc8c03fc07e5c8cf70c9d5e1ef840e9106", "contextual:d76b4664fb087a45e2dba1d9bf19098a13f795d201c604a9da872df1279feddf"]]</translatorcomment>
-            <translation>Personalizar a área de trabalho</translation>
+TolkTolk records: [["30c1e69c7ed6fe44a010bdb675eb3973f70f46bcd2fbd07c123f784758aa6e4a", "contextual:2be7e14c31225f284081ee86cb6e303723af4c7ca66eaebb07ffe6f198a3955b"]]</translatorcomment>
+            <translation>Faça o seu próprio ambiente de trabalho.</translation>
         </message>
         <message>
             <source>Open Workspace Settings to change the wallpaper, choose default apps, or adjust the dock. Its Network page brings wired connections, Wi-Fi, and encrypted DNS together.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c4524762cd205693a38de3ae30ec87b635bec13bd6f67535102a5004feeda528", "contextual:f168f1cecefc74c564c2641496b3d529f132efcaf2520e428e28dc92c7a474ce"]]</translatorcomment>
-            <translation>Abrir as Configurações da Área de Trabalho para alterar a papel de parede, escolher aplicativos padrão ou ajustar a barra de ferramentas. A página Rede reúne conexões com fio, Wi-Fi e DNS criptografado.</translation>
+TolkTolk records: [["c5399cdaaac43de1825cc074546d2197aaf894dada1fc9221f3be7c93aa66515", "contextual:0e3bf45a18fe325de3520a9462c3a3a65361c809c4354bb01db145d146e2f30c"]]</translatorcomment>
+            <translation>Abra as **Configurações da Área de Trabalho** para alterar a imagem de fundo, escolher aplicativos padrão ou ajustar o **Dock**. A sua página **Rede** reúne conexões com fio, Wi-Fi e DNS encriptado.</translation>
         </message>
         <message>
             <source>Application Security</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a79bad93e32c7f29471a827470f85733646edaf5c60f09f43710213ee56d5400", "contextual:c9a51cf9b84410dca2e498286f41c822bd523845a80cc354cfd23b96ca3d6cc9"]]</translatorcomment>
+TolkTolk records: [["a79bad93e32c7f29471a827470f85733646edaf5c60f09f43710213ee56d5400", "contextual:ff14cc91a0ccb438d994bccc24b5ed24cc0ef863cb3a55a1a72e7850726721ee"]]</translatorcomment>
             <translation>Segurança de Aplicações</translation>
         </message>
         <message>
             <source>Limit what an app can access.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5670fd1ad6bdf1049a83b7cc3ab49e03c14ac3deeed57d220532d1e731872b0c", "contextual:156344cf4edab674b465b3765dbfa41b298abf8e846464b841d347aa499fb137"]]</translatorcomment>
-            <translation>Limitar o que um aplicativo pode acessar</translation>
+TolkTolk records: [["e436a501712702090c8473f9040f2976c9f521c2767cc26875cc7e707196ab68", "contextual:cbe67efad08a37519418409770a4b98567c9b273242c7c1f12321307cddd8ec2"]]</translatorcomment>
+            <translation>Limite o que um aplicativo pode acessar.</translation>
         </message>
         <message>
             <source>AppBoxes and Flatpaks use sandboxes. AppArmor profiles and Firejail also limit what supported programs can read or change.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5d8112fe5d6f5629c0be1d7a3569812030357546e949faef55b4f4d0d25f37cc", "contextual:53142702137be8144b318dad0084b7b04a77fa6530258dc42c6c97b7b5a22194"]]</translatorcomment>
-            <translation>AppBoxes e Flatpaks usam sandboxes. Perfis AppArmor e Firejail também limitam o que os programas suportados podem ler ou alterar</translation>
+TolkTolk records: [["d9b22ee8f016cd3f35d23c1445f1331692ecd21958e0a1a382220ad9bb0d3232", "contextual:2fd1999c7b568aa03b09a7c59d7d60f4395e23ac8e28afb004a8b296a506e1bf"]]</translatorcomment>
+            <translation>Os AppBoxes e Flatpaks utilizam sandboxes. Os perfis AppArmor e o Firejail também restringem o que os programas compatíveis podem ler ou alterar.</translation>
         </message>
         <message>
             <source>Identity and Access</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4d30cbee87b7f5482d9504c56e005f3c4a98d899924110338e0b3e51333da9b1", "contextual:60495a80ed8248e86c9ebb0192926d0a9a1a5160fadf2e73d04b1901bda6e759"]]</translatorcomment>
+TolkTolk records: [["4d30cbee87b7f5482d9504c56e005f3c4a98d899924110338e0b3e51333da9b1", "contextual:2f563c0dc245bb0bb4e01ea6159541c595aa68e05e614106f316c7d71aa88cc2"]]</translatorcomment>
             <translation>Identidade e Acesso</translation>
         </message>
         <message>
             <source>Use your own account for administration.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5fcb92f3cacf63a38032bf4f18234c5627a252a1279ea691d8fb85cc09ae121d", "contextual:4b4e0f4631502b248da9d54c29c565259a2ec21fb5e079e85a0843ad6b083902"]]</translatorcomment>
-            <translation>Use sua própria conta para administração</translation>
+TolkTolk records: [["2e73f4eaafcdb0234a799cadaa878be52fa5a05aae7c3dc168563293f1ecb568", "contextual:952bd088538804ef9151dd9e9cd35255c27b10a849a8da43d15d951f13814005"]]</translatorcomment>
+            <translation>Use sua própria conta para administração.</translation>
         </message>
         <message>
             <source>Sign in as yourself and use sudo when a task needs administrative access. Repeated failed sign-ins trigger a temporary lockout.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0c4c8b4e22d27ba1393283b8eb01c9acae5ece338ececcb0e5e61d84638001af", "contextual:cb703feb4dcddb06ec589c186e40475eab649661f33e9f88c2ef9555bb9da152"]]</translatorcomment>
-            <translation>Faça login como você mesmo e use sudo quando uma tarefa precisar de acesso administrativo. Tentativas fracassadas de login repetidas desencadearão um bloqueio temporário</translation>
+TolkTolk records: [["94702a5a82b056ba5cc8d9426285307bc22f344236a47f80952e0908ba2a33df", "contextual:711044b679e2f84d467520b8d2108a9e417e13bd78d54e6d62a5eb5f49e007b3"]]</translatorcomment>
+            <translation>Faça login com sua própria conta e use o sudo quando uma tarefa exigir acesso administrativo. Tentativas fracassadas de login repetidamente acionarão um bloqueio temporário.</translation>
         </message>
         <message>
             <source>Kernel and Memory Hardening</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e24f5276291954d582cb4709385fabc8ec788c4102ef8e19aafc44344bb2c831", "contextual:2bce3a9a77b777a37faea9d998a65ac1c7d7eed293f9da5204c668a19d5ede73"]]</translatorcomment>
+TolkTolk records: [["e24f5276291954d582cb4709385fabc8ec788c4102ef8e19aafc44344bb2c831", "contextual:f0d9b7d2ffe98314b4b6cdb3c92c838b5d41e9a57ca5515dba41cf1c9a4eea76"]]</translatorcomment>
             <translation>Fortalecimento do Kernel e da Memória</translation>
         </message>
         <message>
             <source>Protect data between processes.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e5257e4733e22755fbb99e4fcedc8843de2fb959cdfe5aca6e9de5c5edf620bd", "contextual:071398312b7403a7cd32138a0a641f4d0a0ab75b24724d27d10b6c6606f5aa1b"]]</translatorcomment>
-            <translation>Proteger dados entre processos</translation>
+TolkTolk records: [["12e0ca6089c8cdc9825f0a83cf444031d2630669226857e0d84f30891bcb5f42", "contextual:b0fe578365498ada1ffb32d40874b7a346f825437ca214db8532d64950d3dd38"]]</translatorcomment>
+            <translation>Proteja os dados entre os processos.</translation>
         </message>
         <message>
             <source>Nitrux clears released memory and restricts access to kernel addresses. These defaults help keep information from one process from leaking into another.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["de516606462d3d951b99e9041369ea6cfde259ffd127d7dd8c21a94147ea63ea", "contextual:f5d3bd6124368f5ad11dc1c348fc38e5109f6c69254eb64d046e9da4268e70da"]]</translatorcomment>
-            <translation>Nitrux limpa a memória liberada e restringe o acesso aos endereços do kernel. Essas configurações padrão ajudam a evitar que informações de um processo vazem para outro.</translation>
+TolkTolk records: [["618d40e60a78c7f1f8e3e2ae21d0d770b1f6db001256552451e9a194310b6730", "contextual:15639dc64bf028c7f11faa30c9a68f64d0950638a6777244c7b05402194ccada"]]</translatorcomment>
+            <translation>O Nitrux limpa a memória liberada e restringe o acesso aos endereços do kernel. Essas configurações padrão ajudam a evitar que informações de um processo vazem para outro.</translation>
         </message>
         <message>
             <source>Network Privacy</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["059a7c8084b00fc99223f7c7b96eabb84265d9912252ad78bb65ac827ff4e42d", "contextual:07f265bcb6e4d344d42aa77717638d47c2640b7414a37e8799455954efca09c9"]]</translatorcomment>
-            <translation>Privacidade na rede: compartilhe menos dados quando se conectar.</translation>
+TolkTolk records: [["c3b62e082f5a228c9c83c7af4b60a5619b7b70905e5d706987db79e5a31d5985", "contextual:7d23350ee8602e1117ee0a105c7bf90d003b9743a893883bb37d87e172edb489"]]</translatorcomment>
+            <translation>Privacidade na Rede</translation>
         </message>
         <message>
             <source>Share less when you connect.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bf60fed38fac2be5afd743e45146414d74e5df6bd1cabfd2045fce1515d3dbe0", "contextual:7e334c420ae0c6c7d77fa4fcd27556ce8d63336f15d6d3c3cd3143c0c51c0fab"]]</translatorcomment>
-            <translation>Compartilhe menos dados quando se conectar.</translation>
+TolkTolk records: [["167239be6c0b971f61cb12ad8a46d8e0379f8ee0a6fc806eb03015a583a13e55", "contextual:65c172820f92e4f981bc917987d097f8c1bd7a213ef32cf41665fc557ebc3853"]]</translatorcomment>
+            <translation>Compartilhe menos informações quando se conectar.</translation>
         </message>
         <message>
             <source>Encrypted DNS protects queries on their way to the resolver. Randomized hardware addresses and temporary IPv6 addresses make a device harder to track across networks.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7f9053d1136439cc64640ff046c1c4c3b529fc075f9627dddb0dd21b9f51a3b8", "contextual:c23b376bc1ff49800615f392a55de31a67c3ca7587f87ab71a1a378762a9be5c"]]</translatorcomment>
-            <translation>O DNS encriptado protege as solicitações enquanto elas estão a caminho do resolvedor. Endereços de hardware aleatórios e endereços IPv6 temporários tornam o dispositivo mais difícil de rastrear em redes.</translation>
+TolkTolk records: [["15126df24ede8cdf20065222202886c721c78e7b9f89d4713947fcf7ac87131e", "contextual:323c98f5d9b85c3b7a90dc13bcf104ef27795603f318570a864305f9814bbbb3"]]</translatorcomment>
+            <translation>O DNS encriptado protege as solicitações em seu caminho até o resolvedor. Endereços de hardware aleatórios e endereços IPv6 temporários tornam mais difícil rastrear um dispositivo em diferentes redes.</translation>
         </message>
         <message>
             <source>Firewall and VPN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["096fea76e77277763d599cf6c2f6207193f9c4ccecbf2f9c139e26619dd289b3", "contextual:7f0be00fe0e9f6a1cde72b3f5dfcacc9092c6e5e015d7f4360068d8204a5856a"]]</translatorcomment>
-            <translation>Firewall e VPN: escolha como se conectar.</translation>
+TolkTolk records: [["7287f7bc80c064ecc0041ec6d4302233fa38fc2af2ce5cf133cb447ea4ea46ee", "contextual:c3ec5197af128c67dbec20babdc79646c07ae3100bc1a37966bdb4da517d8046"]]</translatorcomment>
+            <translation>Firewall e VPN</translation>
         </message>
         <message>
             <source>Choose how you connect.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0764acf8eec40546dced0e7450b8ad94147e2f390c3e6fdc502c135cc9678aa6", "contextual:9e767ade1f51750a8c7ff979d4602783ad8d9b034131207b3498794d068ee7d2"]]</translatorcomment>
-            <translation>Escolha como se conectar.</translation>
+TolkTolk records: [["552e4842c0f8ae6df7d69a6b385277e4e8fee14c880be8c59c406ee09dea1d71", "contextual:2595c97e72891b95da6337b487e09b263fe605e44bef56726352c2fcf6931883"]]</translatorcomment>
+            <translation>Escolha como você se conecta.</translation>
         </message>
         <message>
             <source>Use Cinderward to review which services a firewall profile allows. If you have a WireGuard configuration, import it in Wirecloak and switch the tunnel on when you need it.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a06acb8611d21b053edd49d3898fff78281732251592ebe9bf8621731d290a9a", "contextual:96f207afec2a093781e65bd03c5cf700d8ecdc9260f6d8bc9d7c6788f3fc5caf"]]</translatorcomment>
+TolkTolk records: [["a06acb8611d21b053edd49d3898fff78281732251592ebe9bf8621731d290a9a", "contextual:e7a4d873c1189b358ad787ce68b4263a91f7b63aabbf1c21233911caf5561149"]]</translatorcomment>
             <translation>Use o Cinderward para verificar quais serviços um perfil de firewall permite. Se você tiver uma configuração do WireGuard, importe-a no Wirecloak e ative o túnel quando necessário.</translation>
         </message>
         <message>
             <source>Session Hardening</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cc0999fd5c8d1a0849915eedba2cf680a3b082039d565f94d90bc22260aed627", "contextual:83955ad3b401c349a5d3001a23b1ee6ec6fa16267ec6d423d9d107c8b6b4df41"]]</translatorcomment>
-            <translation>Segurança das sessões: saiba o que acaba quando você sai da sessão.',</translation>
+TolkTolk records: [["09ba9cd439377b049f1e9155f87cb6ff3a2af9e0ada1bf65070c93b9611e95b8", "contextual:ab6638c7519f68dd84a7e819a69992770be7902049a406d54c06a8b209272281"]]</translatorcomment>
+            <translation>Fortalecimento da sessão</translation>
         </message>
         <message>
             <source>Know what ends when you log out.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3d9e7cb8a107182b0d644ae520dde19fb941337d50dc0cdad4529646e2b8d49c", "contextual:fd1a962a0158488ba77a5b8f9b26f232b60814eda7fe1f37603b2b32ff931144"]]</translatorcomment>
+TolkTolk records: [["3d9e7cb8a107182b0d644ae520dde19fb941337d50dc0cdad4529646e2b8d49c", "contextual:be3bc23cdbc14c702aec852dcde6e4469eca91eb97ecbcafbb506c2a96b62c9c"]]</translatorcomment>
             <translation>Saiba o que acaba quando você sai da sessão.</translation>
         </message>
         <message>
             <source>Each login gets a session keyring. Logging out revokes its keys. Default file permissions also keep other users from writing to newly created files.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0499fdd183169373c0b5d1830f797fae9c215e4e69c9588df9847a002a5749f5", "contextual:3d9faeaafcb0147847cafcf503c90f31f70d2fe3f60abd236a2a14f79c46beca"]]</translatorcomment>
-            <translation>Cada login gera um chaveiro de sessão. Ao sair, essas chaves são revogadas. As permissões padrão dos arquivos também impedem que outros usuários escrevam em arquivos recém-criados.</translation>
+TolkTolk records: [["7aee1c595e73a0afd8cb0b61e8fac60a0ad78d8f73537074bddfa2966bfe5005", "contextual:855c9c81c6397d122be90b68acc5ae8ce676c0905b28dd9abe76445296a0ee81"]]</translatorcomment>
+            <translation>Cada login gera um chaveiro de sessão. Ao sair da sessão, esses chaves são revogadas. As permissões padrão dos arquivos também impedem que outros usuários escrevam em arquivos recém-criados.</translation>
         </message>
         <message>
             <source>Bluetooth Security</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["62798f6a8c92e2144556dc6b4c007e31cba10d947648639eaa25c004eb0d3f3c", "contextual:c2fbe173c55e2b457c4ed9982c7fb2dfb837cadbd2e2d28632478f7ee09e7504"]]</translatorcomment>
-            <translation>Segurança Bluetooth: Confirme os dispositivos que deseja emparelhar.</translation>
+TolkTolk records: [["2135c0a9e1d45e42ee5f488f98c8aa6529c03415fec39923aa23e25ffc3fd44a", "contextual:68d80834a262de8663f4e127e82fefa4ba4e1aa0930f0f3f7e60c53ce8f55585"]]</translatorcomment>
+            <translation>Segurança Bluetooth</translation>
         </message>
         <message>
             <source>Confirm the devices you pair.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["160d474b750fbefdd06e5aac6b2eb2a6a39aa3f0a080485769401b1192cbb657", "contextual:5d0b62fa1bff14d89354bd1a8c2f37e439d8f9ceb28b4597e4fe87709141f5f6"]]</translatorcomment>
-            <translation>Nitrux exige um emparelhamento seguro e limita o tempo que seu computador fica disponível para conexões. Confirme a solicitação de emparelhamento ao conectar um novo dispositivo.</translation>
+TolkTolk records: [["6ac0102900d8d89615873d3a95a73f25b8f6f37b7ef3273f911fd185c36eed92", "contextual:13d127903abe2ceb071649427f07c940c44f8c402f95d88d504601a4368086ea"]]</translatorcomment>
+            <translation>Confirme os dispositivos que você deseja emparelhar.</translation>
         </message>
         <message>
             <source>Nitrux requires secure pairing and limits how long your computer advertises itself. Confirm the pairing request when connecting a new device.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0b36ff230830896bee604c77b0e10600156fe5a6f87f29a1265f34dc03e05861", "contextual:4bd26388b72234e3a1878d8974235e9317c900762bcdf6f445b527d12c8db93d"]]</translatorcomment>
-            <translation>XFS para armazenamento do sistema: Saiba onde fica o sistema básico do seu computador.</translation>
+TolkTolk records: [["8efc8d6fa571f40255b0d6d98d36a54fe893f0d425b715c3cfbe4e671c9b2c30", "contextual:698e26bb334d9d69cbf6fe73c5acfab40e3f5b03bae2bae71d378f5ee2e4baf2"]]</translatorcomment>
+            <translation>O Nitrux exige uma conexão segura e limita o tempo que seu computador fica disponível para conexões. Confirme a solicitação de conexão ao conectar um novo dispositivo.</translation>
         </message>
         <message>
             <source>XFS System Storage</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["88dc0011f6b24199e187dadfd6950cabfc0c16d7c78f00561ee8b77cfc0a37c1", "contextual:59e9c305dd804928b10b43cc029a717a80c50f7592259ebc3a9a4320483109b0"]]</translatorcomment>
-            <translation>O layout recomendado usa o XFS para o diretório NX_ROOT. O XFS permite que os metadados de um arquivo fiquem próximos de seu conteúdo, facilitando a leitura pelo disco.</translation>
+TolkTolk records: [["3f5ec64914009a5d52cadc7355e6cfd40b7ca2a2310a290328c66537c7d30f3b", "contextual:6b90e50deaf9371b0d38dc8e013c568891e0f529d6eef2ef54f02fc65c388849"]]</translatorcomment>
+            <translation>Armazenamento do Sistema XFS</translation>
         </message>
         <message>
             <source>Know where the base system lives.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7c19309879c9a84f12b443ea8c55558813ef1bebcb29264e191b5f045f76bfbf", "contextual:d438d0d4c83d1256ca40654ad6208922da9c4db620190db7cfbaec195ddaf7ab"]]</translatorcomment>
-            <translation>Saiba onde fica o sistema básico do seu computador.</translation>
+TolkTolk records: [["7c0fb167eeae742e1b5dfaf7140f9aa176babd19ef8caa48d3c6003561192722", "contextual:85ed9e63d554b3eba31f948f94a83c31869061b7a518278056027616f6d5d626"]]</translatorcomment>
+            <translation>Saiba onde fica o sistema básico.</translation>
         </message>
         <message>
             <source>The recommended layout uses XFS for NX_ROOT. XFS can place a file’s metadata near its contents so the drive can read them together.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["88dc0011f6b24199e187dadfd6950cabfc0c16d7c78f00561ee8b77cfc0a37c1", "contextual:9e40d6b8c38765e80aac74a7755687f311aac96de3a6703154b5eed107fc4c25"]]</translatorcomment>
-            <translation>O layout recomendado usa o XFS para o diretório NX_ROOT. O XFS permite que os metadados de um arquivo fiquem próximos de seu conteúdo, facilitando a leitura pelo disco.</translation>
+TolkTolk records: [["7b5fe5c0bee0089412e89d1d9c4d1296044aba0d7c2cd9ec692c6062a5490b9b", "contextual:bfd1264bcf688d2a09ab661a4fc51e4c1a6e2b3a6f8729d67e72dad7f250a507"]]</translatorcomment>
+            <translation>O layout recomendado utiliza o XFS para o NX_ROOT. O XFS permite colocar os metadados de um arquivo perto de seu conteúdo, facilitando a leitura simultânea por parte do disco.</translation>
         </message>
         <message>
             <source>F2FS Personal Storage</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["38efb471dc6f987e0aa86d8a255417682655af900364468b0fc4e83a8726f1ff", "contextual:5a6d083e49ee1e539d680c8c6e12375c62716ed00856eb444cfdccdd978ef485"]]</translatorcomment>
+TolkTolk records: [["38efb471dc6f987e0aa86d8a255417682655af900364468b0fc4e83a8726f1ff", "contextual:15d54f80c034a4ddd725c0b8a2b534b70951d9831bf36634a98fe98a85413d10"]]</translatorcomment>
             <translation>Armazenamento Pessoal F2FS</translation>
         </message>
         <message>
             <source>Reduce writes to flash storage.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d9ff59063ead02218a03e70755d3cb0cc3f5205607811c0e6bb5e4f8c3747a75", "contextual:73d1817bb2d8cb2aba9c039ce820a26df91bc423171fd1e44f87fc6777da65ad"]]</translatorcomment>
-            <translation>Reduzir as escritas no armazenamento flash</translation>
+TolkTolk records: [["7cc33fd129e0d9d71cf5a6a079388a60da510dadca58b104451b5d6b56204d34", "contextual:f45c7eb19f77c3a3b51bbc1c7d0c916d4fbcd1ebfdcd413fe8f0ab127963969a"]]</translatorcomment>
+            <translation>Reduza as escritas no armazenamento em flash.</translation>
         </message>
         <message>
             <source>Home folders and persistent service data use F2FS in the recommended layout. Compression on supported volumes reduces writes, and checksums verify compressed blocks.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["372fd8371d98fa64770e36dd3ba5d2a09e2b32b20f6bdc3076e650fe6442fd37", "contextual:93970652627f6e398e8ec0b7ea2f6266dfa48117b55c442dbc8b2c668a0373ed"]]</translatorcomment>
-            <translation>As pastas pessoais e os dados de serviço persistentes usam o F2FS na configuração recomendada. A compressão em volumes compatíveis reduz as escritas, e os checksums verificam os blocos compactados.</translation>
+TolkTolk records: [["9d320ae3fa2d6d81523232034b48d0aaa3a52b1aa0464ae0586f0928c797944a", "contextual:f3f42681b7e7d0a2b34e07795072b3ca0966637c52ccf616e339ce20825b3216"]]</translatorcomment>
+            <translation>As pastas pessoais e os dados de serviço persistentes utilizam o F2FS no layout recomendado. A compressão em volumes compatíveis reduz as operações de escrita, e os checksums verificam os blocos compactados.</translation>
         </message>
         <message>
             <source>Memory Management</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d7f4e37b7467bc56a06ec2c809713a838bf5a3a626b984231b4b37d9f25848a3", "contextual:0dc9aa36f687631bcb641cc9d6ce14947e745dee426dc35433c61edbf7c6e4e1"]]</translatorcomment>
+TolkTolk records: [["d7f4e37b7467bc56a06ec2c809713a838bf5a3a626b984231b4b37d9f25848a3", "contextual:0c41aaf195fc29d26b94d7ffccc2ce741a591f6d47127fcb6a49e8676fa417bb"]]</translatorcomment>
             <translation>Gerenciamento de Memória</translation>
         </message>
         <message>
             <source>Give demanding apps room to work.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["30ceef10aa2e0a309a3e43bb6d07d87c0ec308ae0c9beff63e599f12977d7f09", "contextual:60758e284da4f696d9ffbe62c497edb95e38c005094aa1c3c24861c71c41e505"]]</translatorcomment>
-            <translation>Dar espaço para aplicativos que exigem muita memória</translation>
+TolkTolk records: [["54402e5c387d1c8f067250dac0a12aca4ca63fb2901b091214f656f321280e0c", "contextual:dc7e509aa9e0d3e13db3c530783a79feee3ab0081f0d0b3c83273cb3472ca4c4"]]</translatorcomment>
+            <translation>Dê espaço para que os aplicativos exigentes funcionem sem problemas.</translation>
         </message>
         <message>
             <source>A higher memory mapping limit supports large games and development workloads. When graphics memory is tight, foreground apps get priority over background processes on supported hardware.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["04c7c70542bf3b079020679ea1754e1e5a90d66bb5d3c9c4a6aed5a9bb623998", "contextual:721a837fa462e7ec0aa6bda4b19bd2aa1fec58c8e88c7ffb9cfa2d7fcdc4e3ff"]]</translatorcomment>
-            <translation>Um limite mais alto de mapeamento de memória suporta jogos grandes e trabalhos de desenvolvimento. Quando a memória gráfica está limitada, os aplicativos em primeiro plano recebem prioridade sobre os processos em segundo plano em hardware compatível.</translation>
+TolkTolk records: [["33bbf34ca52b60c2db02cdb2ffc0059f42e366817c34f05bb76c6e00c104f0ce", "contextual:872f4bee020d7059a7a0316a121a5b34f90bb9f0b89f605a07743bb7e4c323c8"]]</translatorcomment>
+            <translation>Um limite mais alto de mapeamento de memória suporta jogos grandes e cargas de trabalho de desenvolvimento. Quando a memória gráfica está limitada, os aplicativos em primeiro plano recebem prioridade sobre os processos em segundo plano em hardware compatível.</translation>
         </message>
         <message>
             <source>Performance and I/O</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f6518f59584ee92e57eb3a6bb2495dd2226d4ff08b28f18fb8231ed9604847c3", "contextual:44e6abbe47555f7d9654a9bb7469a8b94c989ed5033966816da454795ceba1f7"]]</translatorcomment>
+TolkTolk records: [["f6518f59584ee92e57eb3a6bb2495dd2226d4ff08b28f18fb8231ed9604847c3", "contextual:118e4be18856d2884bdc625a706037e50bf495b5abc5e748072c6e73b93cab39"]]</translatorcomment>
             <translation>Desempenho e E/S</translation>
         </message>
         <message>
             <source>Keep storage responsive under load.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7ed1e6213996f77c2671fb76e888b633001f6af3a7ca6033373bd128a701d4cd", "contextual:90e40d9adb80fc0134dd9481e78c75a5ac73b543668088d6f27ca6181213fe1a"]]</translatorcomment>
-            <translation>Manter o armazenamento ágil sob carga</translation>
+TolkTolk records: [["8ff81579b256772863330622d457adba33220066b7f7ff5736f850e163c845a7", "contextual:cf1cd902681d70c12986c58113556bf9a1d252c272f04e7e064a095079dd3e41"]]</translatorcomment>
+            <translation>Mantenha o armazenamento responsivo sob carga.</translation>
         </message>
         <message>
             <source>The ADIOS disk scheduler balances competing requests. When RAM comes under pressure, zswap compresses pages in memory to reduce writes to swap.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4cb6520145ead3453f02387faf3df6b96bbff7645ff75cc5d8106362435bedea", "contextual:79b1c2c3c49fbdacbc66d99afc3c9d451621bb7a594fdd129cae91470843efec"]]</translatorcomment>
+TolkTolk records: [["4cb6520145ead3453f02387faf3df6b96bbff7645ff75cc5d8106362435bedea", "contextual:87fe7497aea5123d961482a6f901a5a635089cb3b53c44da153c251926fc0db8"]]</translatorcomment>
             <translation>O agendador de disco ADIOS equilibra solicitações concorrentes. Quando a RAM fica sob pressão, o zswap comprime as páginas na memória para reduzir as escritas no disco de swap.</translation>
         </message>
     </context>
@@ -1307,170 +1307,170 @@ TolkTolk records: [["4cb6520145ead3453f02387faf3df6b96bbff7645ff75cc5d8106362435
         <message>
             <source>Nitrux filesystem architecture</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["aad55c1f90c38238b133160662f9250f5a35968a6677ad4511ad496a49ca49c1", "contextual:f9285682dcc997f4d16c0033ce806f2b77ec9c771f561f5e1176ccfbc8ec831d"]]</translatorcomment>
+TolkTolk records: [["aad55c1f90c38238b133160662f9250f5a35968a6677ad4511ad496a49ca49c1", "contextual:df540281f7f53fb814c2b7fab94b4735c43ace4684c591d5780ebeda9e93e139"]]</translatorcomment>
             <translation>Arquitetura do sistema de arquivos Nitrux</translation>
         </message>
         <message>
             <source>The root mount merges a temporary writable layer in RAM with the read-only NX_ROOT filesystem. Home directories and service data use separate persistent filesystems, NX_HOME and NX_VAR_LIB.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7cf0b8bd6e4c7f8981ad979f3e2c81a716865afe6da5418fe3de4537f4f832c5", "contextual:ce9d0d4bf444ff2b9a6df7638ef6d66dc22022f871ef6632d87ad34d179f28fd"]]</translatorcomment>
-            <translation>A montagem raiz combina uma camada temporária gravável na RAM com o sistema de arquivos NX_ROOT somente para leitura. Os diretórios pessoais e os dados dos serviços utilizam sistemas de arquivos persistentes separados, NX_HOME e NX_VAR_LIB.</translation>
+TolkTolk records: [["a5c0b56502e7391b2f737c963ae947b23362a9c63907be5bd4276b8e216238f7", "contextual:331fc4ab961692c188f9726a33e378ea24443e5cf86e2290ad11dc18fd3cff1d"]]</translatorcomment>
+            <translation>A montagem raiz combina uma camada temporária gravável na RAM com o sistema de arquivos NX_ROOT, que é somente para leitura. Os diretórios pessoais e os dados dos serviços utilizam sistemas de arquivos persistentes separados, nomeadamente NX_HOME e NX_VAR_LIB.</translation>
         </message>
         <message>
             <source>Browsing with Aesthetic FHS</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["89303734735ffa7553ba06b7586e6227dcccac7c73c971b4d34ce58ad1a74931", "contextual:32c8f20539d865ab22a75494d48bbf1e068a0216ba91bba318b0a03724464c1e"]]</translatorcomment>
-            <translation>Navegação com o sistema de arquivos FHS esteticamente agradável</translation>
+TolkTolk records: [["27f4abeabae36da0d149bac698c60244523f7733852983463d73d729adc2acdb", "contextual:7e08956a0373581a5e27c95d52aa764996a2562df774cc880b0c5772818b033f"]]</translatorcomment>
+            <translation>Navegação com um visual estético FHS</translation>
         </message>
         <message>
             <source>Browse /Applications, /System and /Users in Index. The kernel filters selected entries from directory listings. Apps can still open traditional paths such as /etc and /home directly.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2af1012e4cf1fb8baa05de5ca3cfeb1d1a228f8dcaf5ef81541a39a67ef6e040", "contextual:c88c9f18787e16158dd2aae8120a17d2c7c6a5fd658726d5677bbd823188c9a3"]]</translatorcomment>
-            <translation>É possível navegar pelos diretórios /Applications, /System e /Users de forma organizada. O kernel filtra os itens selecionados na lista de diretórios. Os aplicativos ainda podem abrir caminhos tradicionais, como /etc e /home, diretamente.</translation>
+TolkTolk records: [["6ac0b93820190cb5e4653f5e0da7f2e79a458d097a49e554b12253acf0b7dbcd", "contextual:c8bcb38a8bbb035f15d9e630b75023a872b43d4d896f82d39e36f0c8868d2a5e"]]</translatorcomment>
+            <translation>Navegue por /Aplicações, /Sistema e /Usuários em índice. O kernel filtra as entradas selecionadas das listas de diretórios. Os aplicativos ainda podem abrir caminhos tradicionais como /etc e /home diretamente.</translation>
         </message>
         <message>
             <source>Immutable Architecture</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8000cee64ac29d5ae28f15c1f50ca5724c0ff25a25fc7a5c95c4b7249f7965ec", "contextual:71feae1391a2e4ea8ebd9c00f4e014f66b2b5c36b6c178531154df5d5807ee88"]]</translatorcomment>
-            <translation>Arquitetura imutável</translation>
+TolkTolk records: [["36476f4f87183886082559f25f5d855c18b52c25e65c75d6f0e70c9a13d3aabe", "contextual:ae4fa7f90dcae91c1eb3ead750fec509364681b2a1eb1835dc2b0d7f466872d3"]]</translatorcomment>
+            <translation>Arquitetura Imutável</translation>
         </message>
         <message>
             <source>Know what survives a restart.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e808f6febe61daa9b82f4dfa954cd19c4daee359bce225d9b9a933f86bb342c9", "contextual:c74e69b1c0dccd95825962a271b5053b236aece2a76c7448744cb44673ac610a"]]</translatorcomment>
-            <translation>Saiba o que permanece após uma reinicialização</translation>
+TolkTolk records: [["49570dcf695b3394466f7fb4c98c87b028c00fe4f4aeb06b614ba94276b03fb6", "contextual:42c0e284a740ce01e27723217fd63891b2e786bd806fe0ac06a62e30fcd187b0"]]</translatorcomment>
+            <translation>Saiba o que permanece após uma reinicialização.</translation>
         </message>
         <message>
             <source>Your documents and preferences stay in your home folder. Nitrux keeps the operating system’s files read-only and stores persistent service data, such as Bluetooth pairings, in /var/lib.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d1bcfe19023cff3fd4ddf41f9e16f360bd74badb24857d557f081b865a0d13b0", "contextual:5487db908061955072e615faa5cecc3282938139b365bddd1f7aee13bae1a876"]]</translatorcomment>
-            <translation>Seus documentos e preferências ficam no seu diretório pessoal. O Nitrux mantém os arquivos do sistema de operação somente para leitura e armazena dados persistentes dos serviços, como as configurações de conexão Bluetooth, em /var/lib.</translation>
+TolkTolk records: [["d2cb4387b912aa0fa16a45508ab4114f97d8474729e5ce9abd8023c05c3eed89", "contextual:a2757a93217a376098a68c7b8f04c90065a7fa486abddb268829dadf5fdde87b"]]</translatorcomment>
+            <translation>Seus documentos e preferências permanecem na sua pasta principal. O Nitrux mantém os arquivos do sistema como somente leitura e armazena dados de serviço persistentes, como as conexões Bluetooth, em /var/lib.</translation>
         </message>
         <message>
             <source>Rootless App Model</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f8fc80387f9c10b4ddb4d81b3f12f35f4c59cf3ff1350288cc19ea37912dffcf", "contextual:fb32e256e204f7eb3c8f5eec0753aaaaedf738d0e92cd75697b42a9932af2985"]]</translatorcomment>
-            <translation>Modelo de aplicativos sem acesso root</translation>
+TolkTolk records: [["409eecb0f47ad6044c358a8a5084aa780c140d618c72939ba5ff177cb70f104d", "contextual:d0014a16b76c787ededc1e82a83b6a0c29748da1da639b34622e22e36ea41a4e"]]</translatorcomment>
+            <translation>Modelo de Aplicação Sem Raiz</translation>
         </message>
         <message>
             <source>Make the workspace your own.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7f5bfa34a79ba0ed525e1e7eba81d18e4c47a356369a239f1e4a18a49d16edae", "contextual:0008f150201dd26ef1e2cd03722c54c72e4f004fc25cd73481fe40f71e8102df"]]</translatorcomment>
-            <translation>Faça do seu próprio jeito o espaço de trabalho.</translation>
+TolkTolk records: [["de67c1bebb77e41ca41f72c3fea145a1e4eaed380dcb9f0b24bc475e925149b6", "contextual:79dca0e9a5080546e1f4259c1a548995b347635a507e7101de44f00fe957ac58"]]</translatorcomment>
+            <translation>Faça do seu espaço de trabalho algo exclusivo para você.</translation>
         </message>
         <message>
             <source>Install an AppBox or a user Flatpak in your home directory. For development tools that need a traditional package manager, create a rootless Distrobox container.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c55aa80d39044dca5ba3ae9d582c4e207079b36427f502fbabe1a6ed379e01ac", "contextual:c76bc2d1963236537681d13f22e96169272b0581cb3c834885648b7995bd2f91"]]</translatorcomment>
-            <translation>Instale um AppBox ou um Flatpak no seu diretório pessoal. Para ferramentas de desenvolvimento que precisam de um gerenciador de pacotes tradicional, crie um contêiner Distrobox sem root.</translation>
+TolkTolk records: [["2f8af7b842d37bb5eb265c5f8a361c5d3f69de335a33a4f7dacd439e5956e53e", "contextual:e3e784634efd3dca86ec86cbf5442528af36d29c0b558d343137084118fcb8d4"]]</translatorcomment>
+            <translation>Instale um AppBox ou um Flatpak pessoal em sua pasta principal. Para ferramentas de desenvolvimento que precisam de um gerenciador de pacotes tradicional, crie um contêiner Distrobox sem acesso root.</translation>
         </message>
         <message>
             <source>Aesthetic FHS</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["16b774551d6256f04bed8e7aab44ba44d5c96f7d6471ad2548a11270e3d0b98d", "contextual:ed35f878c0a37d595b6613edeb91abfbc984ee8e52b8a53f51048023f5c12c56"]]</translatorcomment>
-            <translation>Organize o seu sistema de arquivos de forma agradável aos olhos.</translation>
+TolkTolk records: [["1e5bf12f518b6e4012fa1833a2920c9bd2c120af99e020a7c15e7ddf17206e46", "contextual:4e59d533d49ed02b58109404597be162830f05f83c74bf14d80e7d4fbfd87ef2"]]</translatorcomment>
+            <translation>Estrutura de Arquivos Hermética</translation>
         </message>
         <message>
             <source>Find your way around the filesystem.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["57cec9b9aaf56be5869d96c011887a7dda03474d9d2f4c5a9793618b2bddc123", "contextual:21a01162806ca358f8c4d879432facc4721221949981cdf002f3df5a6fe4c2db"]]</translatorcomment>
-            <translation>Encontre o caminho certo pelo sistema de arquivos.</translation>
+TolkTolk records: [["664cda902b3e990be67176aca52bf0162493b8e824cab0a35886d33094ca8c39", "contextual:2364e22767a28038ac09441acee20b1978ae5a45b40a448f1e55a02a552bedda"]]</translatorcomment>
+            <translation>Encontre seu caminho no sistema de arquivos.</translation>
         </message>
         <message>
             <source>Look in /Users for home folders and /Applications for system-wide bundles. Under /System, names like Configuration and Boot tell you what each folder holds.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8369e9f08cfa8abb57ac7e9c0f4bdea3949ebb7a6f794f56b14fa2dabba7014a", "contextual:e3e5ac99d1787fd497c1ba620a9260b40f270c28d8fb465963475dc541fb02d3"]]</translatorcomment>
-            <translation>Procure pelos diretórios pessoais em /Users e pelos pacotes para todo o sistema em /Applications. Pastas como Configuration e Boot indicam o que elas contêm em /System.</translation>
+TolkTolk records: [["b954ed1000001d61147f0b83867fc352c01d8d9d1a100d5718867b314f408d8e", "contextual:41065e297a717e2b3703f1b971a581d83df1e2f9737fa0e8af409a7e4294d39b"]]</translatorcomment>
+            <translation>Procure pelos pastas pessoais em /Users e pelos pacotes de uso geral em /Applications. Em /System, nomes como Configuration e Boot indicam o conteúdo de cada pasta.</translation>
         </message>
         <message>
             <source>OpenRC</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5306e4ecb11c16d49eea99f44de7e339ecebfe0638672cff8d53586bc6556ad1", "contextual:d658c56d202e26674a7bb0842abab8fe00a662140f1244214c4b094800969eff"]]</translatorcomment>
-            <translation>Conheça o gerenciador de serviços OpenRC.</translation>
+TolkTolk records: [["30c6dbb1bb547119326775dd7b0e4397a5889ba72f3e8b72d014e5b9900c3125", "contextual:721cb0d81886207dbde4c056e0995dee22d20eb4dd7713eac9bf104e1cc2b178"]]</translatorcomment>
+            <translation>OpenRC</translation>
         </message>
         <message>
             <source>Meet the service manager.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["27d26d092c9c91c0ae63c28981f55dc89e7f50d992db62d432568c09c4a0e335", "contextual:e40584d53453ece0fa4ca59bd5b0205751e30f4a36647a294387c5dfe4923c6b"]]</translatorcomment>
-            <translation>No início da inicialização, o OpenRC verifica quais serviços dependem um do outro. Ele inicia os requisitos prévios primeiro e pode iniciar serviços independentes em paralelo.</translation>
+TolkTolk records: [["e3568d6bfe20364c00d1fdabd87d2bf04bbf4c2e44237ae5b4a076dbd6f6a56e", "contextual:41c7230fb991a2919979c724d6cf2f84b935aeaee945a63a0674a78f1e6abf62"]]</translatorcomment>
+            <translation>Conheça o gerenciador de serviços.</translation>
         </message>
         <message>
             <source>At startup, OpenRC checks which services depend on each other. It starts prerequisites first and can start independent services in parallel.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["537d24aac551504ee2a4aebb201011f52540702fbd8e6591797b454dc250269c", "contextual:750be4c1d4d7640c7a54f34f9e27796fc053a33a655e74042db976140668fbfc"]]</translatorcomment>
-            <translation>Atualize o seu Nitrux com segurança.</translation>
+TolkTolk records: [["fbe55e36034073e406e89e1b7b14dda50743a4e97114c6f64c2fcc2b2bfc5f50", "contextual:1dc89f8374c53d50f45ea32792dc3297b4307eee6fe4a020b976225851e71784"]]</translatorcomment>
+            <translation>Ao iniciar, o OpenRC verifica quais serviços dependem um do outro. Ele inicia primeiro os requisitos prévios e pode iniciar serviços independentes em paralelo.</translation>
         </message>
         <message>
             <source>Nitrux Update Tool System</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0d56c2aaa3d65367d66a1d3e85a59252d6d59a301f0ed0eee32332d1feb08fbb", "contextual:5c0ce8921d66a1cd759c9e55ab07b7b233a80b3d6eae9e7ff053a7c6bb088f86"]]</translatorcomment>
-            <translation>Nitrux Update Tool System</translation>
+TolkTolk records: [["2b7af27ab24057ac8988a44444b7bf38602142288bc2be6b799c7cbb2a0c1cfc", "contextual:4e7925c4b9e0c8590fd9b34420905e64f5ab9ad3186a3f88665e432518af140d"]]</translatorcomment>
+            <translation>Sistema de Ferramenta de Atualização do Nitrux</translation>
         </message>
         <message>
             <source>Update with a way back.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["68757a60059dc85aef222ed936658d332007518f29714e098bd62e02e29e75d7", "contextual:3e35e26ef03bd8dc526d7e97b42effed63bd52fe493b66edc87d6976eb335a5a"]]</translatorcomment>
+TolkTolk records: [["68757a60059dc85aef222ed936658d332007518f29714e098bd62e02e29e75d7", "contextual:2ad28199741231e7c4909185d57c63053e734ad6614d4c042f7693ebd8133799"]]</translatorcomment>
             <translation>Atualize com uma opção de recuperação.</translation>
         </message>
         <message>
             <source>Open NUTS and choose Update to install a new release. It backs up the current root partition first, so you can use Rescue to restore that version offline.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["95ad1c3f4b6edb174d694cf8df78081ca79dff2ff7a599391f4b6e3857a964ac", "contextual:ff0f94572b2217b5eae44278859d170e294c0cf525865f4b1fbc1a804dee7d0f"]]</translatorcomment>
-            <translation>Abra o NUTS e escolha ‘Atualizar’ para instalar uma nova versão. Primeiro, o sistema faz um backup da partição raiz atual, para que você possa restaurá-la offline com o recurso Rescue.</translation>
+TolkTolk records: [["ecd03f067050fe9e6333728b634bc64280001b39a734becb7248b71b74e6a69f", "contextual:400f6527ad20e3030b31b5804e3a506991e54daeefd753d343ad87648f4a350b"]]</translatorcomment>
+            <translation>Abra o NUTS e selecione "Atualizar" para instalar uma nova versão. Primeiro, um backup da partição raiz atual será criado, para que você possa usar o Rescue para restaurar essa versão off-line.</translation>
         </message>
         <message>
             <source>NX Overlayroot</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8a9903161866ad2c6b9896b6f32121f7fa9e5abfc652fe948f2b75e4b1d75010", "contextual:1d17972ad78136a68c8bee43cd25c429d67fd4dc405e4b850a9f5acbd52ab2ce"]]</translatorcomment>
+TolkTolk records: [["8a9903161866ad2c6b9896b6f32121f7fa9e5abfc652fe948f2b75e4b1d75010", "contextual:e38019ef573b7385783d2a54774e20662dc2987fa522c47c059dc73cad3c186c"]]</translatorcomment>
             <translation>NX Overlayroot</translation>
         </message>
         <message>
             <source>Understand temporary system changes.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5c20678e2afc45887d82cd8ab6c620f6ed953d5ac41a782ef2ce6023e824c80f", "contextual:eecac95a4b6049861330eb47f2169818075a4d90c4d1bc7ead9def9e6f93208e"]]</translatorcomment>
-            <translation>Entenda as alterações temporárias no sistema.</translation>
+TolkTolk records: [["fe0ed8f2f461768cbd2ab66f40f94ab90886d52081a9fa5910f56bc2d461494b", "contextual:a724cfaeeff1b6d442bf627c51e69a1a6d06c0fc5fca352ec3fa594438f04840"]]</translatorcomment>
+            <translation>Entenda as mudanças temporárias no sistema.</translation>
         </message>
         <message>
             <source>During a session, writes to the protected root go into a layer in memory. Restarting clears that layer. Save work you want to keep in your home folder.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0332a7c7969f407dc075df95cb279b74aafd3dca99622ae5950696b84d43ec37", "contextual:7a234a5c997465e110e4b640fa9c7cf55c81d9356223f292badcd94ebeb73cc5"]]</translatorcomment>
-            <translation>Durante uma sessão, os dados escritos na partição raiz protegida são armazenados em uma camada da memória. Ao reiniciar, essa camada é apagada. Guarde os arquivos que deseja manter na sua pasta pessoal.</translation>
+TolkTolk records: [["97150072956cefe2dfea6d401ef82ab3779bec10aa92a429ee2cd3dc0af8683e", "contextual:577a9a754c14faeeffe7659084239dcdc00df6e2c3c40cb5067a425fa387399b"]]</translatorcomment>
+            <translation>Durante uma sessão, as escritas na raiz protegida são armazenadas em uma camada da memória. Ao reiniciar, essa camada é apagada. Salve os arquivos que deseja manter na sua pasta pessoal.</translation>
         </message>
         <message>
             <source>Nitrux GRUB Modes</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1c788b870e629e8d3cbe6c20f4092c7d2e8d563e4a95c52e9b7d965bd4fbfa64", "contextual:2c39493c8039ba6fd9b05a9b1e65fe155046a8ddbf56c4ed8854445166441e31"]]</translatorcomment>
-            <translation>Nitrux GRUB Modes</translation>
+TolkTolk records: [["f53b8d501525ccf6bd0fbab2dcde225be024bd7561a1e648eedc3e1e17ac0353", "contextual:f9176fd57cf30e24fc9637e191c6de986d78e53189f158940d52d9cc28a914f7"]]</translatorcomment>
+            <translation>Modos GRUB do Nitrux</translation>
         </message>
         <message>
             <source>Recover from the boot menu.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3a4f7eb88571a9cda96bc23e209546aa7a90f76ad91bca6f9a825059ea022aec", "contextual:9774810ff22308dd4851788c81e2918b03a24f550e6bec7350679b3c3ccf44f0"]]</translatorcomment>
-            <translation>Recupere-se através do menu de inicialização.</translation>
+TolkTolk records: [["c5d650f5d69c318729aaf051e73e0652cc39442d2a8206194a060301122f080f", "contextual:5da5bdd4676c483bd5cf71fc8347ec2abeace0f0d8858c121d6d23b586a90c42"]]</translatorcomment>
+            <translation>Recuperar a partir do menu de inicialização.</translation>
         </message>
         <message>
             <source>If an update leaves Nitrux unable to start, Rescue Mode can restore the root partition from a verified NUTS backup. On supported Intel graphics hardware, Intel Xe Mode lets you try the Xe driver.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["84b3efc682f184d8eba46d25ee80ac5e63d380e070d1028939a45607eb5ea16d", "contextual:444a0a0d08fbda5130f7959cef88c348b450d87618b556a4297f08798e9109b0"]]</translatorcomment>
-            <translation>Se uma atualização impedir que o Nitrux seja iniciado, o Modo de Resgate pode restaurar a partição raiz a partir de um backup NUTS verificado. Em hardware gráfico Intel compatível, o Modo Xe permite testar o driver Xe.</translation>
+TolkTolk records: [["50554d039f9c514d3c889ff5dc49e431fcc6ca5c88344211a00036cbd1122414", "contextual:8fbfab068fc1bbcf22caf933d47f3565b73146c573156ad3a52355c0eb2a2907"]]</translatorcomment>
+            <translation>Se uma atualização impedir que o Nitrux seja iniciado, o Modo de Resgate pode restaurar a partição raiz a partir de um backup NUTS verificado. Em hardware gráfico Intel compatível, o Modo Xe permite que você teste o driver Xe.</translation>
         </message>
         <message>
             <source>Language Stratification</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8a42d4e311127a51277823add4c8b03ceb4f0a40d4539fcf69da5846bfc40f99", "contextual:43e4af164fccfeb980e83f262204bd314c5baba9e8d01857859aab50e85c9376"]]</translatorcomment>
-            <translation>Estratificação de idiomas</translation>
+TolkTolk records: [["151191f152a7964d5a364341330d704138c112d4e28d50cf3937075334717c40", "contextual:b18a77b88fefc1815416d1cd9679a8a4e93283e9cdfb2505b28a6c356cbcd9ce"]]</translatorcomment>
+            <translation>Estratificação de Idiomas</translation>
         </message>
         <message>
             <source>See which languages power Nitrux.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3512bc4eb4c72613739c223ed02b23d298ca1b7c56f15e572f8a3a64b8eaead5", "contextual:826fe2e8cb4a7affbe2b74c89f60bd8528aa47415565931a2615fa96e6f9d110"]]</translatorcomment>
-            <translation>Veja quais idiomas são utilizados no Nitrux.</translation>
+TolkTolk records: [["15bd2516e2562ec3d112c481fdd48e50d16ebba843835fe73251deea3c873c31", "contextual:e15a875ee6958364d98922daa6cbb3b95243bce60e5f167285a6f89ba874630e"]]</translatorcomment>
+            <translation>Veja quais linguagens alimentam o Nitrux.</translation>
         </message>
         <message>
             <source>Nitrux uses C++ for performance-critical components, Python to coordinate system tools, and shell scripts for startup and maintenance. Its native graphical tools use MauiKit for a familiar interface.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fadaf312e639f90f0dd2785c85d0b25f518ef41da42b66cbbe8888fc3823309f", "contextual:2794e7e6a68635aa2dfe05351bd77dcd704c71de71396940366b97a51c6d3b18"]]</translatorcomment>
-            <translation>O Nitrux usa C++ para componentes críticos em termos de desempenho, Python para coordenar ferramentas do sistema e scripts shell para inicialização e manutenção. Seus ferramentas gráficas nativas contam com o MauiKit para oferecer uma interface familiar.</translation>
+TolkTolk records: [["7251ecc9f6916ba636944b5894b5e7a97d5a6ef608af6a7d0adb9a08568b8351", "contextual:fac22b7718b9d2a39f206f95b144be66b6f0ae03707d0c06f0e75d1b56050feb"]]</translatorcomment>
+            <translation>Nitrux utiliza C++ para componentes críticos em termos de desempenho, Python para coordenar ferramentas do sistema e scripts shell para inicialização e manutenção. Seus ferramentas gráficas nativas usam o MauiKit para oferecer uma interface familiar.</translation>
         </message>
     </context>
     <context>
@@ -1478,73 +1478,73 @@ TolkTolk records: [["fadaf312e639f90f0dd2785c85d0b25f518ef41da42b66cbbe8888fc382
         <message>
             <source>Welcome to Nitrux %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4cbd4a5262c25707a4d70662066f2bd409eb59d2488710d25c6068c1c38be1c9", "contextual:579de0628a1784e613f5ae2e2702bba958dff7c898d98883ebf156198cc305bf"]]</translatorcomment>
+TolkTolk records: [["4cbd4a5262c25707a4d70662066f2bd409eb59d2488710d25c6068c1c38be1c9", "contextual:23fbbb353e25be252259399bb035490ef359d8a26ba8decb8ec055ee837eacab"]]</translatorcomment>
             <translation>Bem-vindo ao Nitrux %1</translation>
         </message>
         <message>
             <source>Welcome to Nitrux</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["dc1d2bb45269b6f6a454c4d4dfb6039785f7cb75e97041c89dc04c2e51632b1e", "contextual:a02a559ca47407b62b30d1aaf2a1ad622c20c44533d9a0916caca8da3d2c2641"]]</translatorcomment>
+TolkTolk records: [["dc1d2bb45269b6f6a454c4d4dfb6039785f7cb75e97041c89dc04c2e51632b1e", "contextual:166e689d7337c960beb66837939718be8382cdea81cdcc9590477e6eb648c880"]]</translatorcomment>
             <translation>Bem-vindo ao Nitrux</translation>
-        </message>
-        <message>
-            <source>Nitrux is a Linux distribution with its own system architecture, software, and desktop experience. Explore the workspace, discover the tools included with Nitrux, and learn how to manage applications and system updates.</source>
-            <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3894f79c0574cf0cdbbad760c10e6c07b1dffaa5ac00503015248b21823c35de", "contextual:a276d9f9c968eb757979fc08ced8e128fc7747426c93a9cdacdc65384a4ebad7"]]</translatorcomment>
-            <translation>O Nitrux é uma distribuição Linux com sua própria arquitetura de sistema, software e experiência de área de trabalho. Explore a área de trabalho, descubra as ferramentas incluídas no Nitrux e aprenda a gerenciar aplicativos e atualizações de sistema.</translation>
         </message>
         <message>
             <source>Take the Tour</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["585642f87547986f18be4cfa19cb1c0ea5e3be4022b47a94d5e059959118d5e7", "contextual:0bc7856082d2f555245b19e5eef1a7e0425fd0d58ca3796434a17ee8e5049822"]]</translatorcomment>
-            <translation>Faça o tour para experimentar o dock, aprender os atalhos de teclado Hyprland e descobrir como o Nitrux gerencia aplicativos e atualizações de sistema.</translation>
+TolkTolk records: [["0778f1d977056d9c88dc0fefd28a7b97b9d013467e4c716fa1fbb877d03409a0", "contextual:f737c8f1eaf662bace6d98fbc63a70b8942cf62c865443bfdeed96bcffc8cde0"]]</translatorcomment>
+            <translation>Faça um tour</translation>
         </message>
         <message>
-            <source>Start the tour to try the dock, learn Hyprland keybinds, and explore how Nitrux manages apps and system updates.</source>
+            <source>Nitrux is a Linux distribution with its own system architecture, software, and desktop experience.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ba0f3e4456005edc4a9743f583f588d973d62962fc5d3b413a080c0dda0f351a", "contextual:9f2db83a5a27dc9eadf58b159b5a39772b49b3514aba9a026151b2d272022c73"]]</translatorcomment>
-            <translation>Inicie o tour para experimentar o dock, aprender os atalhos de teclado Hyprland e descobrir como o Nitrux gerencia aplicativos e atualizações de sistema.</translation>
+TolkTolk records: [["90ffffd86e07ec1186eae5e14f2e359bbb0262458b3464d25ce91e82cd5afeae", "contextual:70bf1d93458947d6fe4a53e5353ae135b9079251211d0aa69bb6dbae02b3f3e0"]]</translatorcomment>
+            <translation>Nitrux é uma distribuição Linux com sua própria arquitetura de sistema, software e experiência de área de trabalho.</translation>
+        </message>
+        <message>
+            <source>Explore the Nitrux desktop, initial setup, software tools, security features, and system architecture.</source>
+            <translatorcomment>Machine translated by TolkTolk.
+TolkTolk records: [["632f39c9518c687fc44d06833e93cefb0d064a9aa2ea5e91576a73f9c9232088", "contextual:1cf016712892b7294e0ebe4ece4e001a687cfff6db3894a521d472b034e0d1ed"]]</translatorcomment>
+            <translation>Explore o ambiente de trabalho do Nitrux, a configuração inicial, as ferramentas de software, os recursos de segurança e a arquitetura do sistema.</translation>
         </message>
         <message>
             <source>Start Onward at Login</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9133e4c7ee04948cc9be35a6c35e5dad8b5c0f8de7d9e6124576c5ddf070b650", "contextual:197d36f44f25f2ee9d30a5e75548c92eca2e33fbc6c9c1d441018d6960fe0e51"]]</translatorcomment>
+TolkTolk records: [["9133e4c7ee04948cc9be35a6c35e5dad8b5c0f8de7d9e6124576c5ddf070b650", "contextual:1defe457f218d781e3ce2bc5d777e97ce2f7f21f85c82249d1e23f2c360dfc0d"]]</translatorcomment>
             <translation>Inicie o Nitrux ao fazer login</translation>
         </message>
         <message>
             <source>Open the tour when you sign in to Nitrux.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["72236955ef7c313abbe34d6569f71b7338b43bec92a05457eed2f80b7150e5f7", "contextual:08fafec4c403fb8ad6d07d0e7f7b008ee18b10fd54e1e12ce302dac771e63518"]]</translatorcomment>
-            <translation>Inicie o tour após fazer login no Nitrux.</translation>
+TolkTolk records: [["cec5b05ac79177d343a82616aab7e5aad6f64cfd10d37f9e23007d3ae6dfc89f", "contextual:382a4f574d809106816c42c85de5d5a89dd0d7a793130e3218b87ed9d9924a2c"]]</translatorcomment>
+            <translation>Abra o tour quando você se conectar ao Nitrux.</translation>
         </message>
         <message>
             <source>Could not change the OpenRC login service.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5857a0379eafb988e159449090a5e803e827fe83669b4ddf09a7f5a06a4ead9d", "contextual:4b36f84e4a193dfe32dba13202f1999e17c6bcbefa87397d498722aa4056d195"]]</translatorcomment>
+TolkTolk records: [["5857a0379eafb988e159449090a5e803e827fe83669b4ddf09a7f5a06a4ead9d", "contextual:c8ebd6a529ded62c4da78e77d8087a60eed2905e229af9701bd6bce21562be34"]]</translatorcomment>
             <translation>Não foi possível alterar o serviço de login OpenRC.</translation>
         </message>
         <message>
             <source>© 2017-%1 Some Rights Reserved, made with &lt;font color='red'&gt;&lt;b&gt;♥&lt;/b&gt;&lt;/font&gt; by Nitrux Latinoamericana S.C.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8720c2d5c8470e80211636b4b625ac11203fdb24d5fab59394e33e024f8c83f3", "contextual:78a94c65d30e1fcb58ef895472b8b1230f6092338d5de5f27228df951f21944c"]]</translatorcomment>
+TolkTolk records: [["8720c2d5c8470e80211636b4b625ac11203fdb24d5fab59394e33e024f8c83f3", "contextual:f05038050fb00a61cc73af36827534a9063f879222d860242a79d4b4c7a45272"]]</translatorcomment>
             <translation>© 2017-%1 Alguns direitos reservados, criado com &lt;font color='red'&gt;&lt;b&gt;♥&lt;/b&gt;&lt;/font&gt; desenvolvido pela Nitrux Latinoamericana S.C.</translation>
         </message>
         <message>
             <source>Discover Nitrux</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bfd11838ad8202d56fc00fe623228f034e62601c204c263bc3bbf364a8266f16", "contextual:2706527b1d539a05750cfadb726b8138ee5c5403438cf5907881cb9fc128d3ba"]]</translatorcomment>
+TolkTolk records: [["bfd11838ad8202d56fc00fe623228f034e62601c204c263bc3bbf364a8266f16", "contextual:d8366cf03f46ac6c0f0096b337126630c9669a8e598dff655fee1fda414c23b5"]]</translatorcomment>
             <translation>Descubra o Nitrux</translation>
         </message>
         <message>
             <source>or</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fc74181ece96ac0d3a8d14da85058f9a336cab3ea77d797cfbb9fadcf49e86d0", "contextual:e2f863bb6a5aabae9ff9ca4a135c2efbf5bbf67f589c4c34754d2e6d3e1f9e52"]]</translatorcomment>
+TolkTolk records: [["fc74181ece96ac0d3a8d14da85058f9a336cab3ea77d797cfbb9fadcf49e86d0", "contextual:b5cecea5943dd6a0348ea766b8dacea685e1c9a8deabfe1137586f3eb44adfac"]]</translatorcomment>
             <translation>ou</translation>
         </message>
         <message>
             <source>Install Nitrux</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d66430475a80367f2040fb638f7c0892e0ebc5010d62a37221721468e17170f1", "contextual:496b83c583f31888c7fb5ea410f1a4d81b5662d0deb9e71542f4f545245f38b9"]]</translatorcomment>
+TolkTolk records: [["d66430475a80367f2040fb638f7c0892e0ebc5010d62a37221721468e17170f1", "contextual:390e8919d944618e820172428ecff9cecbb09b2cbc79b06ff7d52b64d89a5ddd"]]</translatorcomment>
             <translation>Instale o Nitrux</translation>
         </message>
     </context>
@@ -1553,43 +1553,43 @@ TolkTolk records: [["d66430475a80367f2040fb638f7c0892e0ebc5010d62a37221721468e17
         <message>
             <source>Could not connect. Check the password and try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2d4b9c8827b64cbf06827a6d8b7dde1bfdc2600e92234bc1c2a273215812fe46", "contextual:5a8cb247e2b49d7c35a2f210f3572a0bc4ddfb1e3430ddf14a3c6d7a5c356a58"]]</translatorcomment>
-            <translation>Não foi possível se conectar. Verifique a senha e tente novamente.</translation>
+TolkTolk records: [["3cd4b80474189e4a1d12be13f2e08ba4ddedb2eb7d3949811a0913f6a6870197", "contextual:3060a63f46d4b8de2e5be6ced3db9e80a112faea73f996fa7a78a5bd762fc55c"]]</translatorcomment>
+            <translation>Não foi possível estabelecer conexão. Verifique a senha e tente novamente.</translation>
         </message>
         <message>
             <source>Connected via Ethernet (%1).</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["289106066cd1d37abfd45628084cd0e687bdad42876c2fc8a7e292a7454894c4", "contextual:c29471188785517df79ec1aa35985d9fb943795ff2c54a83679a0b872d162f4c"]]</translatorcomment>
+TolkTolk records: [["289106066cd1d37abfd45628084cd0e687bdad42876c2fc8a7e292a7454894c4", "contextual:cfc7fc2f59d3bb31d69d57ff986a0afcb5ec26efcdff22eb153533cd9a13e6f7"]]</translatorcomment>
             <translation>Conectado via Ethernet (%1).</translation>
         </message>
         <message>
             <source>Connected to %1 via Wi-Fi.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["761e4665d9ef8deb694037b1b536f2d91072ef2ec374ab7ba5f34922bf052ea9", "contextual:943da7597c58122cd6a28d81b688e2ca57380630e0fc36ef13edec15007d5a56"]]</translatorcomment>
-            <translation>Conectado à %1 via Wi-Fi.</translation>
+TolkTolk records: [["8eb26122a65b5c5fcb3a20ef167ee5661043cff1fb6e202126dae81c35f670da", "contextual:6c92fc38a076fc83b72ffd3ef8dbbc32c41ff25133b914360724e64c8e6d70ec"]]</translatorcomment>
+            <translation>Conectado a %1 por Wi-Fi.</translation>
         </message>
         <message>
             <source>Connected via Wi-Fi.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["180afc0a39d8a161c3c6c5e51d1aa4de80e8c2952b72c9bb8b9820771af80f6b", "contextual:943da7597c58122cd6a28d81b688e2ca57380630e0fc36ef13edec15007d5a56"]]</translatorcomment>
-            <translation>A rede sem fio não está mais disponível. Escaneie novamente.</translation>
+TolkTolk records: [["c2d3ccfdfb994aec46370a6cf225f2ee00dd9f36b7bd704d77a4771b4d3c66af", "contextual:6c92fc38a076fc83b72ffd3ef8dbbc32c41ff25133b914360724e64c8e6d70ec"]]</translatorcomment>
+            <translation>Conectado por Wi-Fi.</translation>
         </message>
         <message>
             <source>The wireless network is no longer available. Scan again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b7f5cbd95d55692cc66c5be61d06214ad07970a273a77b797a3e83674aef6f43", "contextual:611c484c1f6cd638ff417cf71381d1d4dd316e045a8332b0364524a56c9cae05"]]</translatorcomment>
-            <translation>O adaptador Wi-Fi foi removido.</translation>
+TolkTolk records: [["180afc0a39d8a161c3c6c5e51d1aa4de80e8c2952b72c9bb8b9820771af80f6b", "contextual:6443c12e9a84902424a870cf9819e7750bc7c0de8e468e1df0e7346c2e62db2d"]]</translatorcomment>
+            <translation>A rede sem fio não está mais disponível. Escaneie novamente.</translation>
         </message>
         <message>
             <source>Configure this enterprise network in Maui Settings &gt; Network.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9e1489a5781e9345524604fb8c0cfe9dd9b006d2f84a41f7b2f079150bd6ae39", "contextual:5c28a7c9823722c63d88bd3cbfea9247d502f1f1542e79db4d58d9577c7eece4"]]</translatorcomment>
-            <translation>Configure esta rede empresarial em ‘Maui Settings &gt; Network’.</translation>
+TolkTolk records: [["a9e9e4cf44991ad1db80765c88edcb310a0709e610fe646f53c7219e1de8b9e1", "contextual:418fae62b2b21e2f77936dc54ce935f6b43dcafa5d6c7a141122f70f0992f9cd"]]</translatorcomment>
+            <translation>Configure esta rede corporativa em "Maui Settings &gt; Rede".</translation>
         </message>
         <message>
             <source>The Wi-Fi adapter was removed.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b7f5cbd95d55692cc66c5be61d06214ad07970a273a77b797a3e83674aef6f43", "contextual:eec1f1a68d0f5b0d8f37ed410f7e20cc9d5a21205f5d174a6b902836feb66c0a"]]</translatorcomment>
+TolkTolk records: [["b7f5cbd95d55692cc66c5be61d06214ad07970a273a77b797a3e83674aef6f43", "contextual:08edac13a18a3290180c4aab9cc85635c6976a21ee131d9924fc26bb545b0cf1"]]</translatorcomment>
             <translation>O adaptador Wi-Fi foi removido.</translation>
         </message>
     </context>
@@ -1598,181 +1598,181 @@ TolkTolk records: [["b7f5cbd95d55692cc66c5be61d06214ad07970a273a77b797a3e83674ae
         <message>
             <source>Connect to the Internet</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e84761cad56de3535096e472437d38641cb237911511c9ebd8c2e2d4d66ee6eb", "contextual:fc5560bafa6e69e76dea2bf4bbc43d300f7f5d77fba405c029636ae2b67814fc"]]</translatorcomment>
-            <translation>Conectar à Internet</translation>
+TolkTolk records: [["d6e63d6d790b9029e5541adcc1cad411ec69ce87b823a5d1099c7f8e3019ac44", "contextual:d952633f527ccb692c9a42878552014152a7373da458c7fdadd6bc775d70a4cc"]]</translatorcomment>
+            <translation>Conecte-se à Internet</translation>
         </message>
         <message>
             <source>Choose a wireless network to get online. You can also continue and set this up later in Workspace Settings.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["99389685b3f2145663bc9241a3c886403561092428a4ede02a39a0577f7c2cf1", "contextual:87121d36d78f944953d054f1611c352f5c68e15f154c1114c287c9690ce5f406"]]</translatorcomment>
-            <translation>Escolha uma rede sem fio para se conectar. Você também pode configurá-la mais tarde nas Configurações do Ambiente de Trabalho.</translation>
+TolkTolk records: [["89d79cfdf82e46236c488114cd6435ce0f697370d2c1ed28796ac7624ea95b54", "contextual:4c309e05301788e8267ebbd48bdbc97c9ca746fe575259ced44311ad177c6036"]]</translatorcomment>
+            <translation>Escolha uma rede sem fio para se conectar à internet. Você também pode continuar e configurá-la mais tarde nas Configurações do Ambiente de Trabalho.</translation>
         </message>
         <message>
             <source>Connect to a Network</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["62b6acf6e770375d39fdf1d3c41715de30456a44f8632b67e5d6f4b9267fd932", "contextual:083940b0d9cd9a1c494f9467677542312368a6a918e86b2eb33985b45da63804"]]</translatorcomment>
-            <translation>Conectar-se a uma rede</translation>
+TolkTolk records: [["81c7ae2badce1ddfc0a5483f57d816abf6945c81fb671f6c21f857bbd2fa3411", "contextual:9fbc97e61db035f1e103d95e670b9a965a516514e328cd3c3795e4e8161a4053"]]</translatorcomment>
+            <translation>Conecte-se a uma rede</translation>
         </message>
         <message>
             <source>Turn on Wi-Fi and scan for nearby wireless networks.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f9aa3e78b68551ca81322346a91aed4e8769f2a2c70db5cfab5c6d1bac3e87fe", "contextual:248b47ea9d1e5246d5ee3c588fcb16c3370db470bd311d444459336751d9cc87"]]</translatorcomment>
+TolkTolk records: [["f9aa3e78b68551ca81322346a91aed4e8769f2a2c70db5cfab5c6d1bac3e87fe", "contextual:c1cc423904d8c3e4a1bc11514674267d2269aae78e95aeac7e4fb017e1944aa2"]]</translatorcomment>
             <translation>Ative o Wi-Fi e procure por redes sem fio próximas.</translation>
         </message>
         <message>
             <source>Connected to a network</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4ced1a81a9dc62ec170a8dfad2163c33cdafbbec5f17fbafcf33913a50cd83bd", "contextual:d06e22a75ba35b34d68b735e60a21aa5dc76c103dbeccf69d7e8db533604bf52"]]</translatorcomment>
+TolkTolk records: [["4ced1a81a9dc62ec170a8dfad2163c33cdafbbec5f17fbafcf33913a50cd83bd", "contextual:5ab9eb45114c7b5e4febc56b9f37a7e38b2f6536c77348b6bd26a6a58f1ada73"]]</translatorcomment>
             <translation>Conectado a uma rede</translation>
         </message>
         <message>
             <source>Wi-Fi</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["337253f2e8d4d14af575667d2e74aba123c5098fcf998ed7a63f1abf90830f09", "contextual:78d1517b3fab7d69b72c0d67672e2a97d3a55fac079c2eb1b7a4c602fa4ea434"]]</translatorcomment>
+TolkTolk records: [["337253f2e8d4d14af575667d2e74aba123c5098fcf998ed7a63f1abf90830f09", "contextual:9dac2e5d8167feafa13e81cc55d571d5b4c9eae5c544dbdf0064e039def510e2"]]</translatorcomment>
             <translation>Wi-Fi</translation>
         </message>
         <message>
             <source>Connect automatically when your network is available.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["102c1228f5ac6e7ff6a8c6093e407471f5de7ebc22b57bf207462e041524f245", "contextual:5cc529c487cfa446b2b36a13afd374508032cd681bedfe20df1c1b734e49a179"]]</translatorcomment>
-            <translation>Conectar automaticamente quando sua rede estiver disponível.</translation>
+TolkTolk records: [["1ccffd5568ba23eb70206effb96700b74aaed1239e9ff7dd8cb1fbe927000038", "contextual:0024998f4ba9efe1e3ae4cf38b3d646af29ca732bb78749622e8679215aebe3e"]]</translatorcomment>
+            <translation>Conecte-se automaticamente quando sua rede estiver disponível.</translation>
         </message>
         <message>
             <source>Wi-Fi is blocked by the hardware switch. Enable it to connect.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0be2f0975d14e20279ff69f721bcda52b56c1846f663ffa5a308ba40a60f51ea", "contextual:7e4d21513722bde2e47ba3280e31e96669b83640e0d2d5494199803744cc1ca5"]]</translatorcomment>
-            <translation>O Wi-Fi está desativado pelo botão físico. Ative-o para se conectar.</translation>
+TolkTolk records: [["96650d9b61d82d26a3a2955ee34a2f710391bdbb39b83f2d57f134043336ad55", "contextual:d6ddadc8450d9ba85c23d4e2d32eecdd28c507ad48d605f1b46766db34faf9aa"]]</translatorcomment>
+            <translation>O Wi-Fi está bloqueado pelo interruptor de hardware. Ative-o para conectar.</translation>
         </message>
         <message>
             <source>Scan for networks</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d7b091bec5be6d72084806e7214ffae774645847d063b9851fcbdef6cd36ef9b", "contextual:4b28047178a0ccbe86eb5fba14596abc5aee4ea1d30dd74a419f3372df015413"]]</translatorcomment>
-            <translation>Buscar redes</translation>
+TolkTolk records: [["2aaa8ff4be2d3e6615188e9dc33471d00e9a96cdde851e3148a74e33e10cb68f", "contextual:baef595010ba15979b62fa793205306e31bdacfdcc2b542f4a924f413a20fc08"]]</translatorcomment>
+            <translation>Procurar redes</translation>
         </message>
         <message>
             <source>Scanning for nearby wireless networks…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4ae801af70d9a35007d643aba66ed1fba9c129c934c8363fa9d4fcad61820726", "contextual:3bb22f7eadfe3d0e3959c8fe13e711583fbca2fd1b798fa251d862a4449fb20e"]]</translatorcomment>
-            <translation>Procurando redes sem fio próximas…</translation>
+TolkTolk records: [["0e9588aa5010364c6ea05c2633c7d5c085273ff047a353aab4da8934430ca67b", "contextual:e943f02d86bfdc396c3e8df6c58b4ba75f528877c693826d3d778a53455094f8"]]</translatorcomment>
+            <translation>Procurando redes sem fio nas proximidades...</translation>
         </message>
         <message>
             <source>Refresh the list of nearby access points.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c253ff064a509ce595b31af2904c401a5dfde0124eb5681760b29029619cd50e", "contextual:a3a9e18cb678313509f1925f1cf3991c63ad76dcd738da98cc1b88098d638d9b"]]</translatorcomment>
+TolkTolk records: [["c253ff064a509ce595b31af2904c401a5dfde0124eb5681760b29029619cd50e", "contextual:f996f47cf952741848469dd10376bf3809ae865d1d069542881ef8cfcd584383"]]</translatorcomment>
             <translation>Atualizar a lista de pontos de acesso próximos.</translation>
         </message>
         <message>
             <source>Scan</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5f55edf9008960128df99fce2812a6b1e54e099351ed83fa544b7fb7b4c1a1c5", "contextual:9baf9248e86472dd90b57e1cf72682f015e6ab11e021dc0d8dc2233a839de03c"]]</translatorcomment>
-            <translation>Buscar</translation>
+TolkTolk records: [["12cf969040ce4384f567cf457b9c7076fb76219b60ed22f1b00160d2366fdabd", "contextual:b33dd82fed4e0bb5adc151306940ce8a51146903f2a5641c2dd61d406b94d634"]]</translatorcomment>
+            <translation>Escanear</translation>
         </message>
         <message>
             <source>Available Networks</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["53b30c5231ef297aa1d5edacd93b4c82c0dd576e433161bcbe21888386c76315", "contextual:6643b201aa9fbc225d29cb98f1aa89c47b98e76fe1c3de583821f04392272a7b"]]</translatorcomment>
-            <translation>Redes disponíveis</translation>
+TolkTolk records: [["6b14e830b0c7791f84bbdb736404d29d7941321a6a8df359d60ca0fb4d5f5ffe", "contextual:17fa45488f91e2beafae331c59d74d580082f3d9d7fc74edc0f4e1d9d0985a27"]]</translatorcomment>
+            <translation>Redes Disponíveis</translation>
         </message>
         <message>
             <source>Searching for wireless networks…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["403afd4ded55275a905fc3efd2df1fc0b29bc6dff35fc8ffdb9b46104d352628", "contextual:04b3c2f444899201a210f7d8ac84c5240f1eabcad704c51bdca4e544b63ffc9a"]]</translatorcomment>
+TolkTolk records: [["403afd4ded55275a905fc3efd2df1fc0b29bc6dff35fc8ffdb9b46104d352628", "contextual:4e4b57e6574d7b2d0ee682d0b744577b190eaa1de53032ddd8ee0dd893e42536"]]</translatorcomment>
             <translation>Procurando redes sem fio…</translation>
         </message>
         <message>
             <source>Connecting to your network…</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8d9c970a6f5aad3ca59af86b34c2f493cfe1f4d47751463855807450e727332e", "contextual:b8e8eb189c431daab0b1a1cfe65a528ff53f2cdb74dd567e51fcb5fb92aabd68"]]</translatorcomment>
+TolkTolk records: [["8d9c970a6f5aad3ca59af86b34c2f493cfe1f4d47751463855807450e727332e", "contextual:63ec8888ff9ae0a187ac0ca5bea31366a95bae5bfd7afd49ca4586c2523d7e0b"]]</translatorcomment>
             <translation>Conectando-se à sua rede…</translation>
         </message>
         <message>
             <source>Select a network below.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1d4be1078654b189a10153416b1fd1071665e94a966e32e49e2815efd46b8727", "contextual:23b25d24a0a3b0136ecd0faf5d5134301cbfc19ff244bd8912057ae4805d4536"]]</translatorcomment>
-            <translation>Selecionar uma rede abaixo.</translation>
+TolkTolk records: [["89d0a4897bd282cd793ea19e89d6a3416ecdb0340bce81bdc995013b3e4dee21", "contextual:85b011c5c5c07bf1c0ba0e5311ac78603b896778e4d9297e38f6962cb71f8f51"]]</translatorcomment>
+            <translation>Escolha uma rede abaixo.</translation>
         </message>
         <message>
             <source>Connected</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7444e37ea660c24cfd6b41770439c893cc43ec1a8c8a2ecf99aa4d826c4f385b", "contextual:8db99a2e9402e0d14c493c285c1c8c08ab3b05814367b6c1aae6ef6b83837d25"]]</translatorcomment>
+TolkTolk records: [["7444e37ea660c24cfd6b41770439c893cc43ec1a8c8a2ecf99aa4d826c4f385b", "contextual:089aa5b5b6a36b10cb7f9d78c323372f704aa5ed71901841510f5d7a34b27fde"]]</translatorcomment>
             <translation>Conectado</translation>
         </message>
         <message>
             <source>Enterprise network — configure in Maui Settings &gt; Network</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["268765fc141706e6a42f9d446aa4a5d110173f4b366b0e1c20f2ee2b1561b05f", "contextual:40f638aa161bd3861182eb0e7d934f55cee3c6317d23c6e634bfd2e4037c52e1"]]</translatorcomment>
-            <translation>Red corporativa — configure em ‘Maui Settings &gt; Rede’</translation>
+TolkTolk records: [["b092d9e6c8974a7b1fe391cccaeffd8df49388ec32916bc4a857dd48db9b829e", "contextual:76b4dfe7c7a491fd6bbf27c6dafda7d04d8c3173118ad0a9d063561e7fd5ff12"]]</translatorcomment>
+            <translation>Rede empresarial — configure em Configurações &gt; Rede do Maui</translation>
         </message>
         <message>
             <source>Saved • %1% signal</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b3f91a660c2997f89a2d21530b425f7ca395e95becf934fbdb47da7046e6ac10", "contextual:40afd41b3308a0ac54ba3c208a5ca3edf24f95c6e356b97d640138977708c167"]]</translatorcomment>
+TolkTolk records: [["b3f91a660c2997f89a2d21530b425f7ca395e95becf934fbdb47da7046e6ac10", "contextual:25cbe07c185ccf88f86c93ece00b4ad2fee7da7e5dc689ef071bb016e351c4d2"]]</translatorcomment>
             <translation>Salvo • %1% sinal</translation>
         </message>
         <message>
             <source>Secured • %1% signal</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b5a99d2a02199ad5e6975331e8261a00f6008424764d363d6142d58a0b953db6", "contextual:056933b00a5b204b0bf1286871b2437a4211c57511725bcc6f367d65d548aa84"]]</translatorcomment>
+TolkTolk records: [["b5a99d2a02199ad5e6975331e8261a00f6008424764d363d6142d58a0b953db6", "contextual:e938f77b99f46e1d1d0786a8016412eea7542da928b67bd8358e2b21751b8eea"]]</translatorcomment>
             <translation>Seguro • %1% sinal</translation>
         </message>
         <message>
             <source>Open • %1% signal</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["77040bfd3c6cefca6deb64116e8e6061ed7ab899204b7192b5bbfa828bb9a367", "contextual:610f6d7830deb6849e461de594caefd25d053afebe3824d2ab254c204d5bdf05"]]</translatorcomment>
+TolkTolk records: [["77040bfd3c6cefca6deb64116e8e6061ed7ab899204b7192b5bbfa828bb9a367", "contextual:a048b920050cde28b69c563827ab433491a84c49cfdfd5106dfbc6b219c57c04"]]</translatorcomment>
             <translation>Aberto • %1% sinal</translation>
         </message>
         <message>
             <source>No networks found</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9c33ac0efbc46d4d6db82c1a7c04821306e5bd26685046507229b16c1b2540d3", "contextual:4a6ec249d402194809ac30834842b83ea4b6e3bd4a6303d45a310d5090253bf8"]]</translatorcomment>
-            <translation>Nenhuma rede encontrada</translation>
+TolkTolk records: [["0531f6b81055e041b94b0783a934068138179af2e17b13c17c4be5e6e1239755", "contextual:6de51248a0c74472535a0ce0414b047585ad6a730c0341bf1deb355faeddb3bf"]]</translatorcomment>
+            <translation>Nenhumas redes encontradas</translation>
         </message>
         <message>
             <source>No networks found. Search again or move closer to your wireless access point.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d54e85c4c40475e8cbeed48a572f9a8c2a395e6d588d956f8863a70c64183f16", "contextual:533c0ede5cc256b3db7103022f7cfd53db1cdd9efd9ebf571e393f0afdedfaa5"]]</translatorcomment>
-            <translation>Nenhuma rede encontrada. Pesquise novamente ou aproxime-se do ponto de acesso sem fio.</translation>
+TolkTolk records: [["4069de8442bccc5ff2de82021b160c2d295841e80333c6502f146728acf78ca3", "contextual:a4f8951561c396e28b0ed3515671056e937b5647e1f7a4e772fe0dddc9f0d80e"]]</translatorcomment>
+            <translation>Nenhuma rede encontrada. Tente novamente ou aproxime-se mais do seu ponto de acesso sem fio.</translation>
         </message>
         <message>
             <source>Join %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["37c6c049dba9ad1864de95b33ab879e5eda8b36545db6177d1c58ba8380ba430", "contextual:be2df9a2d824e2f0fe75cc928f0c1d638e4f456cb2b4db280060e3c820cb9489"]]</translatorcomment>
-            <translation>Conectar-se à %1</translation>
+TolkTolk records: [["106d4a8a4d1336df71f6400354f14d31d94235c566ea8aad888416ac730922f7", "contextual:a61e43443a2b27205a149893c84fa1c73480e173c9d49e0963919343bc22317e"]]</translatorcomment>
+            <translation>Junte-se ao %1</translation>
         </message>
         <message>
             <source>Leave the password empty to use the saved password, or enter a new one to try again.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bc97a4105e3123598a6cf651d863d012f8abf2e9e2077db4ad69e13fb82877ba", "contextual:9bdc0e213ea02f7a3b6a5c8052c74845612198b58e4ab172aef11a917a769166"]]</translatorcomment>
+TolkTolk records: [["bc97a4105e3123598a6cf651d863d012f8abf2e9e2077db4ad69e13fb82877ba", "contextual:c1ea482eafb26cfee34e40338f903576db3c87aafb9de249fbe668d41eb3adec"]]</translatorcomment>
             <translation>Deixe a senha em branco para usar a senha salva, ou insira uma nova para tentar novamente.</translation>
         </message>
         <message>
             <source>Enter the password for this network.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bbe6f2c51027e53c8d2ee0534c16ab706b3dbc21cb6c451ddf651e5c08beacc4", "contextual:42a3858c8ef76998b2c4588f6430512bf7011253b8be15126e3551529c511663"]]</translatorcomment>
+TolkTolk records: [["bbe6f2c51027e53c8d2ee0534c16ab706b3dbc21cb6c451ddf651e5c08beacc4", "contextual:8afa7bafc24af6dddd13823a99ea30bd515973aa742feada0094e9cf5c68aa20"]]</translatorcomment>
             <translation>Insira a senha para esta rede.</translation>
         </message>
         <message>
             <source>Password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d482c10b3d4d2a198042e6c042e7a6d292dd4d4abd4bf7820813fcc316135063", "contextual:380d15efeb1ba0b62bf032a9c692251c17408c072f58e2abc404a850a0d6b431"]]</translatorcomment>
+TolkTolk records: [["d482c10b3d4d2a198042e6c042e7a6d292dd4d4abd4bf7820813fcc316135063", "contextual:9ea6bc44cac5f9f391ba4f72bad4ccbc0acde7d813be157d42bdda544e8760d4"]]</translatorcomment>
             <translation>Senha</translation>
         </message>
         <message>
             <source>Network password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4d03b0659733c614265af50f28a4b4dafed3ae3ba3f5c5b77f82b6b8fb94ad58", "contextual:5effe4df4426a90cfa6f71da996a7cf0904ae68f694312dd7ab17e2e1cce772a"]]</translatorcomment>
+TolkTolk records: [["4d03b0659733c614265af50f28a4b4dafed3ae3ba3f5c5b77f82b6b8fb94ad58", "contextual:8a46caebd061c4860db0c16de1ea44e660b6b123b66d3ed07b8284ed0824da53"]]</translatorcomment>
             <translation>Senha da rede</translation>
         </message>
         <message>
             <source>Join</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3b0b0fdfe2e3a691cd74f988612c6997feab43bb1fadd343a0616ef885349b3c", "contextual:88698a0e3f1757375bee34b1dbe1d639fa0a7727bea38cdccb821158f7a56188"]]</translatorcomment>
-            <translation>Conectar</translation>
+TolkTolk records: [["c13eecd1c6089a17fce806e3bbd48d330761d3f03895e1b4b1efc06d9d6d197a", "contextual:336dc889f1bdb48866608db6f06dc4b63996828398eebd75c3d1da58714e2cee"]]</translatorcomment>
+            <translation>Junte-se</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2aad915", "contextual:6e09d93d5df2b8d53bbc040fdc4ab0eb49ffd4eb50cd44ce7c01427e306fa9f9"]]</translatorcomment>
+TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2aad915", "contextual:676840e5078c51d4426178fedc85ff93bee89cdbbbb68c41cfd3510093b9f1a6"]]</translatorcomment>
             <translation>Cancelar</translation>
         </message>
     </context>
@@ -1781,218 +1781,218 @@ TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2a
         <message>
             <source>The Workspace Environment</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["28b6f8ff338a1b19611b5ac8eb58dd7361747d2348150e71aefbbe89cce0725d", "contextual:3ca04b769514b4d404a87afc8439a8ca0a7a3beaf7ad554ba1c55c57a9c5aaf5"]]</translatorcomment>
+TolkTolk records: [["28b6f8ff338a1b19611b5ac8eb58dd7361747d2348150e71aefbbe89cce0725d", "contextual:2bc765299b4ccb5a1528725a52caaa126d3c70401f6a245eb1efd227c1519572"]]</translatorcomment>
             <translation>O Ambiente de Trabalho</translation>
         </message>
         <message>
             <source>Open two apps and Hyprland tiles them side by side. Give your next task a workspace of its own, and use the panel, dock, or keyboard to move between them.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2a7b5b3cf4cd2efa5caac073d51ee38a1582b9d3e034aa9d6c3885e2538abdc7", "contextual:e805210c7ec088d7de8209daab48632df97d68cd3c6357eca4fc710858ba45d9"]]</translatorcomment>
-            <translation>Abra dois aplicativos e organize-os lado a lado no Hyprland. Dê à sua próxima tarefa um ambiente de trabalho próprio e use o painel, a doca ou o teclado para alternar entre eles.</translation>
+TolkTolk records: [["c3798f6c1b74a8c292e88973d3ab9633c8a115f4af5e6c8a42bbf8e309277316", "contextual:70aab7d65c9bba08cf5b7eaf743ed37076bcc45703eeeb0bf30aa32de6fe179a"]]</translatorcomment>
+            <translation>Abra duas aplicações e organize-as lado a lado no Hyprland. Crie um ambiente de trabalho específico para sua próxima tarefa e use o painel, a Dock ou o teclado para alternar entre elas.</translation>
         </message>
         <message>
             <source>Workspace switcher</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["27c92002a5091379bdf571b65f6e75245efba26e5a392ff8636f1ec6763abd41", "contextual:147ccfcd9c609eae1aa164fc047982672673b8683672a2a6b39615957eb108c8"]]</translatorcomment>
-            <translation>Alternador de ambientes de trabalho</translation>
+TolkTolk records: [["d3cf6ac06aa6896140a9202b8e5553b8afeae3b5c636b8e8f4ee94019fe04b02", "contextual:47d109ecc82a7cb7b50e967718bb22874bfa97d30e409745bba8f6d10bd70096"]]</translatorcomment>
+            <translation>Alternador de espaços de trabalho</translation>
         </message>
         <message>
             <source>Use the arrows to move between workspaces.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c1a98499c2121d1d8e2d0adf80e2f998d38f50b37d55a15300944f9634166588", "contextual:147ccfcd9c609eae1aa164fc047982672673b8683672a2a6b39615957eb108c8"]]</translatorcomment>
-            <translation>Use as setas para mover-se entre os ambientes de trabalho.</translation>
+TolkTolk records: [["70191c4724f31f93cb60b9df023daa55645500c7fd64aa45ec93cf94240cd793", "contextual:47d109ecc82a7cb7b50e967718bb22874bfa97d30e409745bba8f6d10bd70096"]]</translatorcomment>
+            <translation>Use as setas para alternar entre os espaços de trabalho.</translation>
         </message>
         <message>
             <source>Volume indicator</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["94a0a60cc1f06e4701f16477010f7570dc12e503f4149a0e4266e7714a6beee1", "contextual:c4d86623c33ae6faddb018bebeeb0f19e6ccf2a2f67a6652d61c1dca114a7bdb"]]</translatorcomment>
+TolkTolk records: [["94a0a60cc1f06e4701f16477010f7570dc12e503f4149a0e4266e7714a6beee1", "contextual:99c95775f1b2b9a5b44c4398025790ee00878ba5b53a8b4fbee45a762853ae6b"]]</translatorcomment>
             <translation>Indicador de volume</translation>
         </message>
         <message>
             <source>NudgeOSD shows the level as you adjust the volume.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c720a0f0748c98dec47f0ca6843eecc8274513749dd4f398d4b74781e1aee8ef", "contextual:c4d86623c33ae6faddb018bebeeb0f19e6ccf2a2f67a6652d61c1dca114a7bdb"]]</translatorcomment>
-            <translation>O NudgeOSD mostra o nível de volume enquanto você o ajusta.</translation>
+TolkTolk records: [["da2f7a137ce7d53662763a3831e1f467f2e7d57476e22493f296c753c48fb44d", "contextual:99c95775f1b2b9a5b44c4398025790ee00878ba5b53a8b4fbee45a762853ae6b"]]</translatorcomment>
+            <translation>O NudgeOSD exibe o nível de volume conforme você o ajusta.</translation>
         </message>
         <message>
             <source>Calendar and forecast</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["56cd466b2c3ace7242866fd12b4c7b7d98f8a9a6c5fc23cf27512988757de69b", "contextual:4e73e391c235a09417e6b98b79d525f63a6f52a7bc09433e72db520681f5a1f9"]]</translatorcomment>
+TolkTolk records: [["56cd466b2c3ace7242866fd12b4c7b7d98f8a9a6c5fc23cf27512988757de69b", "contextual:8e87aa877dfadae9611b36e32259ba328df2f168aed18483c0ede63b6f82d1c1"]]</translatorcomment>
             <translation>Calendário e previsão do tempo</translation>
         </message>
         <message>
             <source>Click the clock to see the month and local weather.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6283f7e4176013ed295ba0035d48de560fd087c7b6c82a3ba5b8fe934809f81d", "contextual:4e73e391c235a09417e6b98b79d525f63a6f52a7bc09433e72db520681f5a1f9"]]</translatorcomment>
+TolkTolk records: [["6283f7e4176013ed295ba0035d48de560fd087c7b6c82a3ba5b8fe934809f81d", "contextual:8e87aa877dfadae9611b36e32259ba328df2f168aed18483c0ede63b6f82d1c1"]]</translatorcomment>
             <translation>Clique no relógio para ver o mês e o clima local.</translation>
         </message>
         <message>
             <source>Vicinae launcher</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ac0b7276a8ce1002bff72131ecf72409d18c099d844d95d44467f5f68a9ea146", "contextual:bbe7d3caeaab2335028f949c07b536db2a2ac0c700d5ddee72fdf195c5164b65"]]</translatorcomment>
-            <translation>Lançador Vicinée</translation>
+TolkTolk records: [["5a4462dd48ea0da232e1709f4576891389ac98b66e300b06baab9b0574b19650", "contextual:5aa2188f7dea6459f25db33a0a8a909bb61893a7574d53f4d1a50622629fee15"]]</translatorcomment>
+            <translation>Lançador Viciniae</translation>
         </message>
         <message>
             <source>Type an app’s name here to launch it.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["14318b3102747e489575070fa109fb7681123cfb1d9918c205b6563e373a8026", "contextual:ae427d97531037bd05bd2bfb7e4b0e765d54dbe54718a5416318d350d14a6b84"]]</translatorcomment>
-            <translation>Digite o nome de um aplicativo aqui para iniciá-lo.</translation>
+TolkTolk records: [["d6c557a2832d09e7e0890c1634841e98ed84bbd0e4f3258cd8f35261155d49c5", "contextual:6350a36e6bcd0fdb9fcc617095647c5cb3d023c24d4b46c960c84eb600ddddd5"]]</translatorcomment>
+            <translation>Digite o nome do aplicativo aqui para iniciá-lo.</translation>
         </message>
         <message>
             <source>Control Center</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d0de49d2b3bb1e30956d5afd888e46b86fabed8eefc11ef787cf708b3455f140", "contextual:ee0663c5fd2e4149bed0034b6af275d68914ebcb5178bd8ca51a9bd7df9440ba"]]</translatorcomment>
-            <translation>Central de Controle</translation>
+TolkTolk records: [["8b1105941aa694c1ec9a242c58bbcb09a341bcfd6e08d70eaa1406d2e73a8789", "contextual:281f821cd4e028a4735461ec24f530435d7b730e8e284a94f8cb061485d18044"]]</translatorcomment>
+            <translation>Centro de Controle</translation>
         </message>
         <message>
             <source>Adjust sound, wireless connections, and more from this panel.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["709f244916ec2484e4ec0b3e691f4b35f329685418e6db4df6a22df445c40bde", "contextual:e43e914008808f542848bfb2e17ea613462f68094ac290d569c1c1508318b081"]]</translatorcomment>
-            <translation>Ajuste o som, conexões sem fio e muito mais a partir deste painel.</translation>
+TolkTolk records: [["4a6426e048aa4bc7b26980598c4388b8507da9d933708ad17759311fd4e640cb", "contextual:1aae656146b4049ba2e038e9fc6509d11853555dc6cf330949906e1138a488f4"]]</translatorcomment>
+            <translation>Ajuste o som, as conexões sem fio e muito mais a partir deste painel.</translation>
         </message>
         <message>
             <source>Notification center</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c33800c373f392ffae6d5bba93720ec1053d9a5759423b8568f2a4645fddafe8", "contextual:3c096aa16c7242036e674078bd4100fd1db3c57a9f3dbb71c18ff9b1bd5834fe"]]</translatorcomment>
-            <translation>Centro de Notificações</translation>
+TolkTolk records: [["d68ed1db0a70bbb22089e6615fb96eae04100f91d423209971b6cc34407d035c", "contextual:793226deb96def581c5fedaa745ae71e2ae071c960559e5c3ce2cf2dfb268f74"]]</translatorcomment>
+            <translation>Centro de notificações</translation>
         </message>
         <message>
             <source>Click the bell to revisit recent notifications.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b4cbf1f6d3596c1ae74c8d74adbaa1c78aefc776b13dee329bed202ae75238fd", "contextual:8de626c2faece347338de61309cfe6435cd93614fb8c4c17c432b5d4e316c32f"]]</translatorcomment>
+TolkTolk records: [["b4cbf1f6d3596c1ae74c8d74adbaa1c78aefc776b13dee329bed202ae75238fd", "contextual:9afd2cf00d1c6436c4582f533e9f3fa5932d9996f158a3db218396ed359b5b35"]]</translatorcomment>
             <translation>Clique no sino para revisitar as notificações recentes.</translation>
         </message>
         <message>
             <source>Tiled windows</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fe058b6ccfc84e9ecd8307c25682f13f7cb9efe7797c2213790d358ffd3be995", "contextual:bc05ebc5b3db36e5774fe19dc3297b96f5a0d724ef3aa1b3343a7ec13891cb14"]]</translatorcomment>
-            <translation>Janelas Tiled</translation>
+TolkTolk records: [["806281f3e786a7ec2057791ce8abb689c95b291e4b58d8de6313a4d4d0c46fda", "contextual:69fe76d39db8bc4889dfc71822f58d8f6bdf64c352d028aed8a79a8cfcf66b05"]]</translatorcomment>
+            <translation>Janelas organizadas em mosaico</translation>
         </message>
         <message>
             <source>Hyprland arranges apps side by side so each has its own space.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["808f7ecf27027c338fea8fb65d2cae1dea730d8c7c089a439f80a6903fe54ba6", "contextual:bc05ebc5b3db36e5774fe19dc3297b96f5a0d724ef3aa1b3343a7ec13891cb14"]]</translatorcomment>
-            <translation>O Hyprland organiza os aplicativos um ao lado do outro, para que cada um tenha seu próprio espaço.</translation>
+TolkTolk records: [["3287699b9713f42cb1fd61461b620a4b1f4b1d83052f08bd36e34f6be99a7ea6", "contextual:69fe76d39db8bc4889dfc71822f58d8f6bdf64c352d028aed8a79a8cfcf66b05"]]</translatorcomment>
+            <translation>Hyprland organiza as aplicações uma ao lado da outra, de modo que cada uma tenha o seu próprio espaço.</translation>
         </message>
         <message>
             <source>Floating windows</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b0d5bd027c4fb48521ac4125d5ad44f34052dd79777988957dc166831abda758", "contextual:ec20b79d1bc5e6c1829af5664626fb9db29a34e0e89014d13542593e05ee3943"]]</translatorcomment>
+TolkTolk records: [["b0d5bd027c4fb48521ac4125d5ad44f34052dd79777988957dc166831abda758", "contextual:e532436d9a765977d712c45cddc81e8232ace21ff54687c7375a87610f0ce9b3"]]</translatorcomment>
             <translation>Janelas flutuantes</translation>
         </message>
         <message>
             <source>Move windows freely and let them overlap.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6ca23fc4be2e58ed8dda40c3b11ee741542179eb147baf08c2f55eb6f9e8f975", "contextual:ec20b79d1bc5e6c1829af5664626fb9db29a34e0e89014d13542593e05ee3943"]]</translatorcomment>
-            <translation>Mova as janelas livremente e deixe-as se sobrepor.</translation>
+TolkTolk records: [["bca394ed94e5736bf6f6b0e24dc8910625fb0bf20797a191fa34a953203e5f63", "contextual:e532436d9a765977d712c45cddc81e8232ace21ff54687c7375a87610f0ce9b3"]]</translatorcomment>
+            <translation>Mova as janelas livremente e permita que se sobreponham.</translation>
         </message>
         <message>
             <source>Lock screen media controls</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ae861dde4f620574d4e123e918bf34ce4a3eec3b0ead7f0494ef8dee3191eddd", "contextual:295798c8fbb42a06da87fbc41b2a73bc1f0f241aa149a7873b422558d188984b"]]</translatorcomment>
+TolkTolk records: [["ae861dde4f620574d4e123e918bf34ce4a3eec3b0ead7f0494ef8dee3191eddd", "contextual:261c05a8649158965e561547944f76b151c5d3077bfa5f83395a4d4faae2793c"]]</translatorcomment>
             <translation>Controles de mídia na tela de bloqueio</translation>
         </message>
         <message>
             <source>Pause or skip a track while your session is locked.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0986bc653900a951a1401cdbfae52f45d24533423be1a3a8f4ad7647b2b8bc52", "contextual:295798c8fbb42a06da87fbc41b2a73bc1f0f241aa149a7873b422558d188984b"]]</translatorcomment>
+TolkTolk records: [["0986bc653900a951a1401cdbfae52f45d24533423be1a3a8f4ad7647b2b8bc52", "contextual:261c05a8649158965e561547944f76b151c5d3077bfa5f83395a4d4faae2793c"]]</translatorcomment>
             <translation>Pausar ou pular uma faixa enquanto sua sessão está bloqueada.</translation>
         </message>
         <message>
             <source>Explore the top panel.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2ffebb29e4acbb00dfd5a01c47f44d388566b73ab212546251ac611c5522cbec", "contextual:8824ca26da98e8d5402bdec2d1dec48e6bfcb2f39485ad22d8ba814bc6b27b79"]]</translatorcomment>
+TolkTolk records: [["2ffebb29e4acbb00dfd5a01c47f44d388566b73ab212546251ac611c5522cbec", "contextual:a131926691ba50e4923f67e37c715f4b61194de79935ac971e46609c7e950fb9"]]</translatorcomment>
             <translation>Explore o painel superior.</translation>
         </message>
         <message>
             <source>Click the clock for the calendar and a three-day forecast. When you have several windows open, click a window tab on the left to bring it into focus.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2a1864860723497961baa42248c9f0a8484ce211f50810738de2605afb5522dc", "contextual:cc80471197f2ccac2d9c278aee32ab8b18d50ecd0cdf8ae1b0568eaf3ecf0879"]]</translatorcomment>
-            <translation>Clique no relógio para ver o calendário e a previsão de três dias. Quando tiver várias janelas abertas, clique em uma aba à esquerda para focá-la.</translation>
+TolkTolk records: [["27bdcc5a402911d7fd95c612a9bf8f76089868c6023636b724ba6207def711da", "contextual:4638e915ca2f14e869ca1fec0ba10ffef031a7f617ececa0ea6490ce779eda66"]]</translatorcomment>
+            <translation>Clique no relógio para ver o calendário e a previsão para três dias. Quando você tiver várias janelas abertas, clique em uma aba à esquerda para destacá-la.</translation>
         </message>
         <message>
             <source>Keep your favorite apps on the dock.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["45062710a85a3beaf2af050bf0f2f0f04131956701c0857fe33be7a44a4d252a", "contextual:63df6e9887d3d030a59c53a19c3416f9c107d32f47526766459e2e07ea5a1684"]]</translatorcomment>
-            <translation>Mantenha seus aplicativos favoritos na barra de dock.</translation>
+TolkTolk records: [["fec2286f21e6d5f6b44237df52bc6fc26fdd85c6cda25777f7a8a6b1a044e213", "contextual:ad07b48e3dadeb62462ca2631c56347fbcea3433c3bb85c4910d49fafa20ff4a"]]</translatorcomment>
+            <translation>Mantenha seus aplicativos favoritos na Dock.</translation>
         </message>
         <message>
             <source>Click an app in the dock to launch it or return to its window. Right-click a running app to pin it, then drag its icon where you want it.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5dfe71f9e3605898ed4be36ef6fa72ad233df24b094ccf324a2b674c141cf127", "contextual:08f31179ec01209bf2650dc0b5ad28335445b34e1111d04d1c1e631f5d922f4e"]]</translatorcomment>
-            <translation>Clique em um aplicativo na barra de dock para iniciá-lo ou voltar à sua janela. Clique com o botão direito em um aplicativo em execução para fixá-lo e, em seguida, arraste sua ícone para onde desejar.</translation>
+TolkTolk records: [["a924a55622df242f55ea88d42bd1a9b357cd0ffc4450fcb3bd6d1629785a50ae", "contextual:11296674940275ec858e39868b0fbc3c4c404999246a862991fdadf33fa05314"]]</translatorcomment>
+            <translation>Clique em um aplicativo na Dock para iniciá-lo ou voltar à sua janela. Clique com o botão direito em um aplicativo em execução para fixá-lo e, em seguida, arraste sua ícone para onde desejar.</translation>
         </message>
         <message>
             <source>Launch an app by typing its name.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e71e45aaa74549c6c2f4890a25f4a6f93d18984f4d0cabcaa4e232eee7b2945d", "contextual:ea4cdbc75dfa6588ce6bf1193707976899ec8d0d959edc645796ed1325ec69d4"]]</translatorcomment>
+TolkTolk records: [["e71e45aaa74549c6c2f4890a25f4a6f93d18984f4d0cabcaa4e232eee7b2945d", "contextual:3fe5226d9c8207566cf0988d23dd641df4e84ab440ed5a0f9bc7574aef0a8637"]]</translatorcomment>
             <translation>Inicie um aplicativo digitando seu nome.</translation>
         </message>
         <message>
             <source>Press Super + R and start typing. The same launcher can help you find a file or switch windows. To retrieve something you copied earlier, press Super + Shift + V.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ca517e9b522c24c141038f4c621444c44392e67d4789bd6054e3cf23f0493ffe", "contextual:3022a971ebff09a809e4c63ceefff7c87602e9a3bd2cc318fb5b11574130e993"]]</translatorcomment>
-            <translation>Pressione Super + R e comece a digitar. O mesmo lançador pode ajudá-lo a encontrar um arquivo ou alternar janelas. Para recuperar algo que copiou anteriormente, pressione Super + Shift + V.</translation>
+TolkTolk records: [["676266a3797370eb30f7789029a3bd2ec272fcc05a120252c2cddd5617cf2dde", "contextual:75d4ffcb577e33d88672f6654e19d2820733646f697ffc7f00d0a87d7780dea1"]]</translatorcomment>
+            <translation>Pressione Super + R e comece a digitar. O mesmo lançador pode ajudá-lo a encontrar um arquivo ou alternar entre janelas. Para recuperar algo que você copiou anteriormente, pressione Super + Shift + V.</translation>
         </message>
         <message>
             <source>See what your media keys just changed.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e7343f81984d8b88f3ed1476bb985824cb51a9186835988b3b6cd228c06843da", "contextual:a8c997456126be97fe52d31f0fdd54af6c60fdb7ef3d2f437faa9d44311fcf14"]]</translatorcomment>
-            <translation>Veja o que os seus botões de mídia acabaram de alterar.</translation>
+TolkTolk records: [["356f76b31c49edd11155407a8e3d52f2c0f440764e0578592be025e56a847cf6", "contextual:d90e6e65067f5b093de99d1e1057c9964545b2f50a48fdc98d2f24b7920f1920"]]</translatorcomment>
+            <translation>Veja o que os seus botões de controle de mídia acabaram de alterar.</translation>
         </message>
         <message>
             <source>Tap a volume or brightness key. A small on-screen indicator shows the new level, then fades so you can keep watching or reading.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5b7425d08438781501361b8e647a205b62010fea97b3220349cc80a7dde670e2", "contextual:066a83ee21427a909308de7ff8c562965c8d68ce86edf4855a5e2762709ce623"]]</translatorcomment>
-            <translation>Toque em um botão de volume ou brilho. Um pequeno indicador na tela mostrará o novo nível, depois desaparecerá para que você possa continuar assistindo ou lendo.</translation>
+TolkTolk records: [["9d49f7489e216d0d161dd685b545638608570342bec4d1895e6f107e685e1adc", "contextual:d054eaded7296244c33612b76b15a20bcf2cd7df791fed5c1ccca8f0b2d44f5b"]]</translatorcomment>
+            <translation>Toque em uma tecla de volume ou brilho. Um pequeno indicador na tela mostrará o novo nível, e depois desaparecerá para que você possa continuar assistindo ou lendo.</translation>
         </message>
         <message>
             <source>Step away and keep your place.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ca0728cfbebb2af18559bada71248cf83a32d70b1c52fffebfdbbf0d240c9e42", "contextual:d38a28b8a24968811f1fd2a2908ead5dae9e91943b3cf7034895e7f908af5859"]]</translatorcomment>
+TolkTolk records: [["ca0728cfbebb2af18559bada71248cf83a32d70b1c52fffebfdbbf0d240c9e42", "contextual:a565d549f7ae7c43393d527a60ac30cbf349eee20eb44526deca46791f40d865"]]</translatorcomment>
             <translation>Afaste-se e mantenha sua posição.</translation>
         </message>
         <message>
             <source>Press Super + L to lock your screens. You can pause a track from the lock screen, then unlock to return to the windows you left open.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["90bb7d949edfddbc5bc8704105959ac848d595c188c0535d4f6627cded5243be", "contextual:e6078983600f134e803a8920990d8d926c5d2274dc077534dc3f7f86d10cb9a8"]]</translatorcomment>
-            <translation>Pressione Super + L para bloquear suas telas. Você pode pausar uma música a partir da tela de bloqueio e, em seguida, desbloqueá-la para voltar às janelas que deixou abertas.</translation>
+TolkTolk records: [["0e6f6eae4d018832beef5a7b50cb605e92d62452f055df55b1e8f4cceb339d35", "contextual:09174a35f3a49102178688a69cb778f82004ed02c65217b799cb7915ca16bfd8"]]</translatorcomment>
+            <translation>Pressione Super + L para bloquear suas telas. Você pode pausar uma música na tela de bloqueio e, em seguida, desbloqueá-la para voltar às janelas que deixou abertas.</translation>
         </message>
         <message>
             <source>Choose how to leave your workspace.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["702c5b43ae73eb3e7a8654de999e8cb3a720b1d05eb104d97a72a81b0ea807b2", "contextual:0b02df5cf469d4f3734ae7b0f611eddb96cecce467ca2ad6c985c00bbc288d5c"]]</translatorcomment>
-            <translation>Escolha como deseja sair do seu espaço de trabalho.</translation>
+TolkTolk records: [["8d785ecf874712cab4dafdaacb7a703de789fd15994a93adcc5177549f0b2b21", "contextual:409da06c76da55658a043a88da6258abc5c020a49d249af1d2bf24de61514aca"]]</translatorcomment>
+            <translation>Escolha como sair do seu espaço de trabalho.</translation>
         </message>
         <message>
             <source>Press Super + Shift + P to open the session menu. Choose Suspend for a break, or log out, restart, or shut down when you’re finished.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["34bffaaded085a2b525144181c0735d04b82381033f983c2fe5d482c211a333d", "contextual:fb7655e152d22562605e34db55cf4ac57bba6cc9354477fa8713a84eac5d8118"]]</translatorcomment>
-            <translation>Pressione Super + Shift + P para abrir o menu de sessão. Escolha Suspender para uma pausa ou saia, reinicie ou desligue quando terminar.</translation>
+TolkTolk records: [["ce0d42e42f5643cd3930d6682237e50aae8f2ffc17605556aa1b62524a63bbd1", "contextual:166ea1375d55118da60a489cacf719689f88de2946ae8499e3746cde2ac35967"]]</translatorcomment>
+            <translation>Pressione Super + Shift + P para abrir o menu de sessão. Escolha “Suspender” para fazer uma pausa ou saia da sessão, reinicie ou desligue o sistema quando terminar.</translation>
         </message>
         <message>
             <source>Sign in to your workspace.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4fe093b8c4e09cf71dd72fed792d0e628f13abe8d04bfbb6f4fa673b41516749", "contextual:f214728b929283bb0b68d1c540be2565f17cb2337d61ad3db4b7ba6cd0654a06"]]</translatorcomment>
+TolkTolk records: [["4fe093b8c4e09cf71dd72fed792d0e628f13abe8d04bfbb6f4fa673b41516749", "contextual:e50e6d9f6805fc2fd93b942ba8aec45256fa2868952bac87bd6cc56530643896"]]</translatorcomment>
             <translation>Faça login no seu espaço de trabalho.</translation>
         </message>
         <message>
             <source>QMLGreet is the login screen you see when you start Nitrux. Enter your credentials there and greetd checks them, then starts your Hyprland session.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2f684890de176a9eb085ab2fdf90761aeb580707db87e50b5f72e84c5ccec190", "contextual:20eb876ff6a83edec0105f11ddb06a992d2baecd13958e4226b08cfb472400d6"]]</translatorcomment>
-            <translation>QMLGreet é a tela de login que você vê ao iniciar o Nitrux. Insira suas credenciais lá e o greetd as verificará antes de iniciar sua sessão Hyprland.</translation>
+TolkTolk records: [["07f32aa771604f26e8220322499402967947dd320fc67dab9861ab79d1da920f", "contextual:dc82c037df696c2d42eea85d1d8d51620d96a270253542151f13e3beff630a4f"]]</translatorcomment>
+            <translation>QMLGreet é a tela de login que você vê ao iniciar o Nitrux. Insira suas credenciais nela e o greetd as verificará antes de iniciar sua sessão no Hyprland.</translation>
         </message>
         <message>
             <source>Let your session start up in order.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ec12eb3d268ee55f205b64df2e61880f34ae18300fe39a5de6368793e4db2196", "contextual:1924568469a517c77cd74f74a665ad41ee10346822ef82ff2db2c664354f5f41"]]</translatorcomment>
-            <translation>Deixe sua sessão ser iniciada em ordem.</translation>
+TolkTolk records: [["5f3b4f916f5d718bbcbf28e54aea08435d02444682439abad64bd31bc2ee46a3", "contextual:d3b5965c5f8f4e79aa3469f40627eba70fc57039cea365ba8e706673497aae42"]]</translatorcomment>
+            <translation>Deixe sua sessão iniciar de forma ordenada.</translation>
         </message>
         <message>
             <source>After you sign in, nwsm waits until Hyprland is ready before starting your workspace services. When you log out, it stops those services for you.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["024323168d0d5b54f4a0bcffce18260a9a69b3231b4791bf2a30baeebf3b51fc", "contextual:00d1889f85c95950606302f7458f74f446dd6f558255928e8dbd4d48c59bbe02"]]</translatorcomment>
-            <translation>Após fazer login, o nwsm espera até que o Hyprland esteja pronto antes de iniciar seus serviços de espaço de trabalho. Quando você sair, ele parará esses serviços para você.</translation>
+TolkTolk records: [["935eb054a0c9f5f17bf9fea2f196f47246f620998724c920a9b5548f96db4a76", "contextual:cf2d544d5102045a123676b72b58700c31fa0ff24bcf3de26406bbf11baf2915"]]</translatorcomment>
+            <translation>Após fazer o login, o nwsm espera até que o Hyprland esteja pronto antes de iniciar os serviços do seu espaço de trabalho. Quando você sai da sessão, esses serviços são desativados automaticamente.</translation>
         </message>
     </context>
     <context>
@@ -2000,97 +2000,97 @@ TolkTolk records: [["024323168d0d5b54f4a0bcffce18260a9a69b3231b4791bf2a30baeebf3
         <message>
             <source>Onward</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["469191d5658e46b0905b042e3d47a02aefbdcbf56f19ea758bffc6c3ac42e897", "contextual:e36ac6db704746df7794aac9e573d414711685bdc05f636ffab2503896383eba"]]</translatorcomment>
+TolkTolk records: [["469191d5658e46b0905b042e3d47a02aefbdcbf56f19ea758bffc6c3ac42e897", "contextual:199eecd7e54a371b2e141dcdd7b7375ab607268e5d1237906cdc8d94685fa528"]]</translatorcomment>
             <translation>Onward</translation>
         </message>
         <message>
             <source>The Workspace Environment</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["28b6f8ff338a1b19611b5ac8eb58dd7361747d2348150e71aefbbe89cce0725d", "contextual:3fde23ddbab7076b24f3a00983b5bd3b3e88a53ce37e9a5851ce94443952bf9b"]]</translatorcomment>
+TolkTolk records: [["28b6f8ff338a1b19611b5ac8eb58dd7361747d2348150e71aefbbe89cce0725d", "contextual:f936d70431ab25bc63c5156512aca2d8fb2813c75108202188cbfb8f04e9f86d"]]</translatorcomment>
             <translation>O Ambiente de Trabalho</translation>
         </message>
         <message>
             <source>Workspace Keybinds</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1e19dc385077a80ab9f7b3324a3d2df285c8d4d158ca3259342ba07669ed3d0f", "contextual:c4a4f2616d69db13d9b8317247a2e5cfd827d72782b0c55fd22201d2eb263a6a"]]</translatorcomment>
+TolkTolk records: [["1e19dc385077a80ab9f7b3324a3d2df285c8d4d158ca3259342ba07669ed3d0f", "contextual:addeb202d75540539ea5426c33af3dcaece9837d7c1e5fc970f48804252b6d5a"]]</translatorcomment>
             <translation>Atalhos de Teclado do Ambiente de Trabalho</translation>
         </message>
         <message>
             <source>Nitrux Architecture</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fb80e4678de490dc5e78eac39ba86de5872916266402e6101a0e0fdfba811bac", "contextual:dd25c2bbda92759453bba0f5aea776e29c1010ceedb7d73cc9858568b7620dca"]]</translatorcomment>
-            <translation>Arquitetura do Nitrux</translation>
+TolkTolk records: [["aebd06142205fcb76c478255230a5fee04f367df7228be65b03a0df5148f737d", "contextual:5edeb73e2442ea1bb41f846d74257794a6d910432d99d1db1aa872f020472b69"]]</translatorcomment>
+            <translation>Arquitetura Nitrux</translation>
         </message>
         <message>
             <source>Apps and Software</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["73a58939bfc18756883845a5a2670f5c6a5f33c5742a39415f730559a6b0ee2a", "contextual:9a6bde22e5f1b164187a6309ce11c6b8d432821eff5386d2a5986ae7a23922a6"]]</translatorcomment>
+TolkTolk records: [["73a58939bfc18756883845a5a2670f5c6a5f33c5742a39415f730559a6b0ee2a", "contextual:f3c991688601d90df7c7258ee540f03059a5ae8e03f14231887617966479b6e7"]]</translatorcomment>
             <translation>Apps e Software</translation>
         </message>
         <message>
             <source>Security and Performance</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["20bd797db95c1bedcb944ec8630cb957838c3e30855d1056037a5e391f0eea82", "contextual:8e5325b87d3c8c73f9bb455eb140a94248ba0dd00630c3b9b0c3af5d4f07a74b"]]</translatorcomment>
+TolkTolk records: [["20bd797db95c1bedcb944ec8630cb957838c3e30855d1056037a5e391f0eea82", "contextual:d507fb30f951d57a695150f442c008652d434d9f1254ed300304ea122e46933f"]]</translatorcomment>
             <translation>Segurança e Desempenho</translation>
         </message>
         <message>
             <source>Get Involved</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["589115be5bd5be9afad28b96655ebfe78cec99c9fd5254b5d595af4d68a81348", "contextual:9958a930cc02a94f284ac40db2ac9315aba83d71c46c791fcbfbd14b6b61d642"]]</translatorcomment>
-            <translation>Participar</translation>
+TolkTolk records: [["8bc0412354a8765f5d77abf1b71005cd78cb2e318ce0078d5c5e9b84f7184b64", "contextual:50620233bbcc132c395e620c4b51bc7d0d02d828535e982d03fb334de4effdad"]]</translatorcomment>
+            <translation>Participe</translation>
         </message>
         <message>
             <source>A quick tour of the panel, launcher dock, and the places you’ll use most.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["00a833aa972f042de00639c5e52dc839cff3c3b5894d9b547761e4f895b0ef00", "contextual:7a6a59954b2dc877af6e4d1f832d02b81c7ceee314fe5b361d16c5388527a7e7"]]</translatorcomment>
-            <translation>Uma rápida visita ao painel, à barra de lançadores e aos locais que você usará com mais frequência.</translation>
+TolkTolk records: [["ef7a10307b39fc5b1c418c79139c9139b075acc5dc892fd5711431b73116bcb4", "contextual:24bb6d447c85300188f9e8028d71979e545f7bc3d9a2cb076e0bb2c8e51d3372"]]</translatorcomment>
+            <translation>Uma rápida visita ao painel, à Dock e aos locais que você usará com mais frequência.</translation>
         </message>
         <message>
             <source>Press Super—the Windows key—together with these keys to control your workspace.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0455a3805ff58c7ee4eb00d8208cc90b04e2f74ccef463a534e1df4b960a6f74", "contextual:4738503b63ecf1a39b784d3bd13d461e4d33799b5e00027ce685b2e3db0295de"]]</translatorcomment>
-            <translation>Pressione a tecla Super — a tecla Windows — juntamente com estas teclas para controlar seu ambiente de trabalho.</translation>
+TolkTolk records: [["2d7a1b44ca8805d3de43c21ff27c0fed952d24b75fee2cf667973b06d3a7c2ab", "contextual:64c2869f0b1a62c684ccf364fd0c94ccb6bd0aa581eaae2b2ef22717b81abbb6"]]</translatorcomment>
+            <translation>Pressione a tecla Super juntamente com estas outras teclas para controlar seu espaço de trabalho.</translation>
         </message>
         <message>
             <source>See where your files and apps live, how Nitrux starts, and how to recover a previous release.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bcefd2c505736cabb983a39efe1c419aaa3260f6669e17ea27b89e8c88378ab5", "contextual:532ba89af35a99b6e6aef63f6c8ecb8c41ddbec3d851c551d0ad447a4ac4ca09"]]</translatorcomment>
+TolkTolk records: [["bcefd2c505736cabb983a39efe1c419aaa3260f6669e17ea27b89e8c88378ab5", "contextual:edbe6df8a874e3d92e3c00624a600028e1c5c40362be09d60502c6f99f0c455f"]]</translatorcomment>
             <translation>Veja onde estão localizadas suas arquivos e aplicativos, como o Nitrux é iniciado e como recuperar uma versão anterior.</translation>
         </message>
         <message>
             <source>Nitrux keeps its base system read-only. Use AppFinder to add apps to your account or install development tools inside a container.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4f78b3ef2b92ec713b5a4c3c93e67dbff7d8fee3ecd9b4bf259a689d9b18a775", "contextual:8225dd7c437ea485057d94f6ae343fd97261c430c9fca187c6d062adc15044c3"]]</translatorcomment>
+TolkTolk records: [["4f78b3ef2b92ec713b5a4c3c93e67dbff7d8fee3ecd9b4bf259a689d9b18a775", "contextual:df06ae11bbb665d9f5a3cbb713fcfadfc3740d57e6e855090726dabafbd6dfd2"]]</translatorcomment>
             <translation>O Nitrux mantém seu sistema básico em modo somente leitura. Use o AppFinder para adicionar aplicativos à sua conta ou instalar ferramentas de desenvolvimento dentro de um contêiner.</translation>
         </message>
         <message>
             <source>Make the workspace your own and discover the protections and performance settings already at work.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c06271c3367ee0287e65c387ed0c051b9217d13e5790aea88ec66976bc4391c9", "contextual:f8dae5135f49c83214658e6732cbe98d58c55aa5a380717a2df9dbb75736d6b5"]]</translatorcomment>
-            <translation>Personalize seu espaço de trabalho e descubra as configurações de proteção e desempenho que já estão ativas.</translation>
+TolkTolk records: [["6ccb50666a28637194cb6514495ad25fe90a88ab86487854b45ac53d4ab56d2f", "contextual:0f813b73b101b749da69d36c9f09884a768cb88ff824a9d6686d8f9f8ec51d60"]]</translatorcomment>
+            <translation>personalize seu espaço de trabalho e descubra as configurações de proteção e desempenho que já estão ativas.</translation>
         </message>
         <message>
             <source>Meet the Nitrux community, share what you learn, and help shape the next release.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["00b7b37f3f527690e79d5b4790626ad985d52b76a19acf54f6c678950fd92f72", "contextual:96ea09cea954d48ff57b57d66c0497b005beb69e4d94d6282e45bc77ab9e8c9a"]]</translatorcomment>
-            <translation>Conheça a comunidade Nitrux, compartilhe o que aprendeu e ajude a moldar a próxima versão do software.</translation>
+TolkTolk records: [["603145068cead8e0839d860dbe198e902cb2e780aa404888013167d5e60480b0", "contextual:76a3250a8af6deae3088d6c199e50d80a7ab5e45e5392cb563355a6e250cf155"]]</translatorcomment>
+            <translation>Conheça a comunidade Nitrux, compartilhe o que aprendeu e ajude a moldar a próxima versão.</translation>
         </message>
         <message>
             <source>Previous</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e4ce7c09d51e3b8831d3386a7df68f29647d112969b9b31b67c2b56709ba7dc3", "contextual:6f2ea549253329ed6ee5cafcc0809260cd52bb0bc44b6160332440d5ff26434f"]]</translatorcomment>
+TolkTolk records: [["e4ce7c09d51e3b8831d3386a7df68f29647d112969b9b31b67c2b56709ba7dc3", "contextual:0ce69fe754fd661f0b8d47027feda3a2f5897d119e0c161f7c728d7ecb8af091"]]</translatorcomment>
             <translation>Anterior</translation>
         </message>
         <message>
             <source>Finish</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["80a5037a33b8020071d021d957ed053f25320fe4d3268ee5502f077d7b5975e0", "contextual:5bf2b734a7faabaa5d9b56222949271827b324baf01eeaaa77abd8a45508ff56"]]</translatorcomment>
-            <translation>Finalizar</translation>
+TolkTolk records: [["6e91752edf51a9a41217e1fb75c52415f8268d5a85e3bcfa0ad97de1bc8aa7a6", "contextual:f63f717d2061033b66e257ea6c8cfb9a8e3131cb1dd19cce9afe12b0dc2241a3"]]</translatorcomment>
+            <translation>Concluir</translation>
         </message>
         <message>
             <source>Continue</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["63e2bbaf1c924391bad24220f9b09f898e1dd6e96af1899449193886c642e496", "contextual:5bf2b734a7faabaa5d9b56222949271827b324baf01eeaaa77abd8a45508ff56"]]</translatorcomment>
+TolkTolk records: [["63e2bbaf1c924391bad24220f9b09f898e1dd6e96af1899449193886c642e496", "contextual:f63f717d2061033b66e257ea6c8cfb9a8e3131cb1dd19cce9afe12b0dc2241a3"]]</translatorcomment>
             <translation>Continuar</translation>
         </message>
     </context>

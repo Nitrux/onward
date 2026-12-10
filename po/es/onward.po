@@ -19,11 +19,17 @@ msgstr ""
 "X-Generator: TolkTolk\n"
 
 # Machine translated by TolkTolk.
+# TolkTolk records:
+# [["779e586ebf4755d9f8f3a30b1510aaaeac40e84359bbb90c7332d8ded9314ea2",
+# "contextual:9a2732485c6a59a416ec064acc7bf41c3a49eb478b7efbc3ed4ceae9f5be2ad3"]]
 #: src/main.cpp:124
 msgid "A guide to using Nitrux."
 msgstr "Una guía para usar Nitrux."
 
 # Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38ba62181ce544cd744c0dc11ac38140df75649f877cf1096fcc14991c7f9ed3",
+# "contextual:1127708cde861fd582cf5cc89b381130cded7e96d4a6f8e8276e930e48845166"]]
 #: src/main.cpp:127
 msgid "Developer"
 msgstr "Desarrollador"
@@ -31,7 +37,7 @@ msgstr "Desarrollador"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["469191d5658e46b0905b042e3d47a02aefbdcbf56f19ea758bffc6c3ac42e897",
-# "contextual:347e92cf4a566531caf225176cf8b0f29ea60ac1a57c082c1fe95737f168663a"]]
+# "contextual:1d30a9a2b9cd2cbec2bbf77365d612ba9214fad79df3041a9e97d461bdaf1bcc"]]
 #: src/main.cpp:122
 msgid "Onward"
 msgstr "Onward"
