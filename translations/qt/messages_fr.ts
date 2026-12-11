@@ -1571,8 +1571,8 @@ TolkTolk records: [["e3bd4fbd0aa8a185b15906fcffdfc61c011222e22ea7c5835da56c31863
         <message>
             <source>Connected via Wi-Fi.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["67819dab0cea7c50159f9c7882355bbed8c2cf8b4797fd1ee092191e95d44bd3", "contextual:1327ab58ed16daf6e8cc9afa64ab8a8f0063188e13ac94e5d3bdf81b0dd7755d"]]</translatorcomment>
-            <translation type="unfinished">Connected via Wi-Fi.</translation>
+TolkTolk records: [["d4d2a63404d6a922fdfb2d14b2c676dccb2028e9a76effe9ee4ec32b5bf95357", "contextual:1327ab58ed16daf6e8cc9afa64ab8a8f0063188e13ac94e5d3bdf81b0dd7755d"]]</translatorcomment>
+            <translation>Connu par Wi-Fi.</translation>
         </message>
         <message>
             <source>The wireless network is no longer available. Scan again.</source>
