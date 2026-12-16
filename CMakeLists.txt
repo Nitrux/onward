@@ -57,7 +57,7 @@ qt_policy(SET QTP0004 NEW)
 
 add_subdirectory(src)
 
-install(FILES org.nitrux.onward.desktop DESTINATION ${KDE_INSTALL_APPDIR})
+install(FILES data/org.nitrux.onward.desktop DESTINATION ${KDE_INSTALL_APPDIR})
 install(FILES README.md LICENSE
     DESTINATION ${KDE_INSTALL_DATAROOTDIR}/doc/${PROJECT_NAME})
 
