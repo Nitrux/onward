@@ -2094,4 +2094,43 @@ TolkTolk records: [["63e2bbaf1c924391bad24220f9b09f898e1dd6e96af1899449193886c64
             <translation>Continuar</translation>
         </message>
     </context>
+    <context>
+        <name>SecureBootPage</name>
+        <message>
+            <source>Configure Secure Boot</source>
+            <translation>Configurar Secure Boot</translation>
+        </message>
+        <message>
+            <source>Nitrux supports Secure Boot. Use Secure Boot Manager to enroll the Nitrux certificates, then reboot and approve the enrollment in MOK Manager using the password you chose.</source>
+            <translation>Nitrux admite Secure Boot. Usa el Gestor de Secure Boot para inscribir los certificados de Nitrux, luego reinicia y aprueba la inscripción en MOK Manager con la contraseña que elegiste.</translation>
+        </message>
+        <message>
+            <source>Secure Boot is enabled</source>
+            <translation>Secure Boot está activado</translation>
+        </message>
+        <message>
+            <source>Secure Boot is disabled</source>
+            <translation>Secure Boot está desactivado</translation>
+        </message>
+        <message>
+            <source>Secure Boot status is unavailable</source>
+            <translation>El estado de Secure Boot no está disponible</translation>
+        </message>
+        <message>
+            <source>Secure Boot helps block unauthorized software at startup.</source>
+            <translation>Secure Boot ayuda a bloquear software no autorizado al iniciar.</translation>
+        </message>
+        <message>
+            <source>Open Secure Boot Manager</source>
+            <translation>Abrir el Gestor de Secure Boot</translation>
+        </message>
+        <message>
+            <source>Secure Boot Manager</source>
+            <translation>Gestor de Secure Boot</translation>
+        </message>
+        <message>
+            <source>Could not open Secure Boot Manager. Make sure it is installed and try again.</source>
+            <translation>No se pudo abrir el Gestor de Secure Boot. Asegúrate de que esté instalado e inténtalo de nuevo.</translation>
+        </message>
+    </context>
 </TS>

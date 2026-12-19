@@ -2094,4 +2094,43 @@ TolkTolk records: [["7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178
             <translation>继续</translation>
         </message>
     </context>
+    <context>
+        <name>SecureBootPage</name>
+        <message>
+            <source>Configure Secure Boot</source>
+            <translation>配置 Secure Boot</translation>
+        </message>
+        <message>
+            <source>Nitrux supports Secure Boot. Use Secure Boot Manager to enroll the Nitrux certificates, then reboot and approve the enrollment in MOK Manager using the password you chose.</source>
+            <translation>Nitrux 支持 Secure Boot。使用 Secure Boot 管理器 注册 Nitrux 证书，然后重新启动，并在 MOK Manager 中使用你设置的密码批准注册。</translation>
+        </message>
+        <message>
+            <source>Secure Boot is enabled</source>
+            <translation>Secure Boot 已启用</translation>
+        </message>
+        <message>
+            <source>Secure Boot is disabled</source>
+            <translation>Secure Boot 已禁用</translation>
+        </message>
+        <message>
+            <source>Secure Boot status is unavailable</source>
+            <translation>无法获取 Secure Boot 状态</translation>
+        </message>
+        <message>
+            <source>Secure Boot helps block unauthorized software at startup.</source>
+            <translation>Secure Boot 有助于在启动时阻止未经授权的软件。</translation>
+        </message>
+        <message>
+            <source>Open Secure Boot Manager</source>
+            <translation>打开 Secure Boot 管理器</translation>
+        </message>
+        <message>
+            <source>Secure Boot Manager</source>
+            <translation>Secure Boot 管理器</translation>
+        </message>
+        <message>
+            <source>Could not open Secure Boot Manager. Make sure it is installed and try again.</source>
+            <translation>无法打开 Secure Boot 管理器。请确认已安装，然后重试。</translation>
+        </message>
+    </context>
 </TS>

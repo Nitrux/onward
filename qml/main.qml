@@ -45,7 +45,7 @@ Maui.ApplicationWindow {
     ]
     property int wirelessSteps: 0
     readonly property int securitySteps: liveSession ? 0 : 1
-    readonly property int totalSteps: stepTitles.length + wirelessSteps + securitySteps + 1
+    readonly property int totalSteps: stepTitles.length + wirelessSteps + securitySteps + 2
     function keycapSource(key, aspect, pressed, maxLegendSize) {
         const width = aspect > 0 ? 30 * aspect : Math.max(32, key.length * 9 + 16)
         const fontSize = aspect > 0 ? Math.min(10, maxLegendSize, (width - 8) / Math.max(1, key.length * 0.8)) : 15
@@ -190,8 +190,16 @@ Maui.ApplicationWindow {
                     Layout.topMargin: Math.max(0, (viewportHeight - implicitHeight) / 2)
                 }
 
-                AppearancePage {
+                SecureBootPage {
                     visible: root.currentSection === root.wirelessSteps + root.securitySteps
+                    Layout.fillWidth: true
+                    Layout.alignment: Qt.AlignHCenter
+                    viewportHeight: contentScrollView.height
+                    Layout.topMargin: Math.max(0, (viewportHeight - implicitHeight) / 2)
+                }
+
+                AppearancePage {
+                    visible: root.currentSection === root.wirelessSteps + root.securitySteps + 1
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -200,7 +208,7 @@ Maui.ApplicationWindow {
                 }
 
                 WorkspacePage {
-                    visible: root.currentSection === root.wirelessSteps + root.securitySteps + 1
+                    visible: root.currentSection === root.wirelessSteps + root.securitySteps + 2
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -210,7 +218,7 @@ Maui.ApplicationWindow {
                 }
 
                 KeybindsPage {
-                    visible: root.currentSection === 2 + root.wirelessSteps + root.securitySteps
+                    visible: root.currentSection === 3 + root.wirelessSteps + root.securitySteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -220,7 +228,7 @@ Maui.ApplicationWindow {
                 }
 
                 SystemPage {
-                    visible: root.currentSection === 3 + root.wirelessSteps + root.securitySteps
+                    visible: root.currentSection === 4 + root.wirelessSteps + root.securitySteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -231,7 +239,7 @@ Maui.ApplicationWindow {
                 }
 
                 AppsPage {
-                    visible: root.currentSection === 4 + root.wirelessSteps + root.securitySteps
+                    visible: root.currentSection === 5 + root.wirelessSteps + root.securitySteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -242,7 +250,7 @@ Maui.ApplicationWindow {
                 }
 
                 SettingsPage {
-                    visible: root.currentSection === 5 + root.wirelessSteps + root.securitySteps
+                    visible: root.currentSection === 6 + root.wirelessSteps + root.securitySteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height
@@ -253,7 +261,7 @@ Maui.ApplicationWindow {
                 }
 
                 CommunityPage {
-                    visible: root.currentSection === 6 + root.wirelessSteps + root.securitySteps
+                    visible: root.currentSection === 7 + root.wirelessSteps + root.securitySteps
                     Layout.fillWidth: true
                     Layout.alignment: Qt.AlignHCenter
                     viewportHeight: contentScrollView.height

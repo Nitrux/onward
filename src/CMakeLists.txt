@@ -15,6 +15,7 @@ set(onward_qml_names
     WelcomePage.qml
     WirelessPage.qml
     ScreenLockPage.qml
+    SecureBootPage.qml
     AppearancePage.qml
     AnnotatedSlideshow.qml
     WorkspacePage.qml

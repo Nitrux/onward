@@ -81,6 +81,35 @@ public:
     }
 };
 
+class SecureBootController : public QObject
+{
+    Q_OBJECT
+    Q_PROPERTY(QString status READ status CONSTANT)
+public:
+    QString status() const
+    {
+        if (!QFileInfo::exists(QStringLiteral("/sys/firmware/efi")))
+            return QStringLiteral("disabled");
+
+        // efivarfs stores four bytes of attributes before the variable value.
+        QFile variable(QStringLiteral("/sys/firmware/efi/efivars/SecureBoot-8be4df61-93ca-11d2-aa0d-00e098032b8c"));
+        if (!variable.open(QIODevice::ReadOnly))
+            return QStringLiteral("unknown");
+
+        const QByteArray data = variable.read(5);
+        if (data.size() != 5 || (data.at(4) != 0 && data.at(4) != 1))
+            return QStringLiteral("unknown");
+
+        return data.at(4) == 1 ? QStringLiteral("enabled") : QStringLiteral("disabled");
+    }
+
+    Q_INVOKABLE bool launch() const
+    {
+        const QString executable = QStandardPaths::findExecutable(QStringLiteral("sbman"));
+        return !executable.isEmpty() && QProcess::startDetached(executable, QStringList{});
+    }
+};
+
 static QString distributionRelease()
 {
     QFile file(QStringLiteral("/etc/lsb-release"));
@@ -137,6 +166,7 @@ int main(int argc, char *argv[])
 
     LoginService loginService;
     InstallerLauncher installerLauncher;
+    SecureBootController secureBootController;
     WirelessController wirelessController;
     ScreenLockController screenLockController;
     AppearanceController appearanceController;
@@ -145,6 +175,7 @@ int main(int argc, char *argv[])
     engine.rootContext()->setContextProperty(QStringLiteral("distributionRelease"), distributionRelease());
     engine.rootContext()->setContextProperty(QStringLiteral("loginService"), &loginService);
     engine.rootContext()->setContextProperty(QStringLiteral("installerLauncher"), &installerLauncher);
+    engine.rootContext()->setContextProperty(QStringLiteral("secureBootController"), &secureBootController);
     engine.rootContext()->setContextProperty(QStringLiteral("wirelessController"), &wirelessController);
     engine.rootContext()->setContextProperty(QStringLiteral("screenLockController"), &screenLockController);
     engine.rootContext()->setContextProperty(QStringLiteral("appearanceController"), &appearanceController);

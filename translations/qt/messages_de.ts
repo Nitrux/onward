@@ -2094,4 +2094,43 @@ TolkTolk records: [["1e14bdf34c3bdead780c582d28dc480c41fd5ccff905feece9f57b962f7
             <translation>Weiter</translation>
         </message>
     </context>
+    <context>
+        <name>SecureBootPage</name>
+        <message>
+            <source>Configure Secure Boot</source>
+            <translation>Secure Boot konfigurieren</translation>
+        </message>
+        <message>
+            <source>Nitrux supports Secure Boot. Use Secure Boot Manager to enroll the Nitrux certificates, then reboot and approve the enrollment in MOK Manager using the password you chose.</source>
+            <translation>Nitrux unterstützt Secure Boot. Registrieren Sie die Nitrux-Zertifikate mit der Secure Boot-Verwaltung. Starten Sie anschließend neu und bestätigen Sie die Registrierung im MOK Manager mit Ihrem gewählten Passwort.</translation>
+        </message>
+        <message>
+            <source>Secure Boot is enabled</source>
+            <translation>Secure Boot ist aktiviert</translation>
+        </message>
+        <message>
+            <source>Secure Boot is disabled</source>
+            <translation>Secure Boot ist deaktiviert</translation>
+        </message>
+        <message>
+            <source>Secure Boot status is unavailable</source>
+            <translation>Der Secure Boot-Status ist nicht verfügbar</translation>
+        </message>
+        <message>
+            <source>Secure Boot helps block unauthorized software at startup.</source>
+            <translation>Secure Boot hilft, nicht autorisierte Software beim Start zu blockieren.</translation>
+        </message>
+        <message>
+            <source>Open Secure Boot Manager</source>
+            <translation>Secure Boot-Verwaltung öffnen</translation>
+        </message>
+        <message>
+            <source>Secure Boot Manager</source>
+            <translation>Secure Boot-Verwaltung</translation>
+        </message>
+        <message>
+            <source>Could not open Secure Boot Manager. Make sure it is installed and try again.</source>
+            <translation>Die Secure Boot-Verwaltung konnte nicht geöffnet werden. Stellen Sie sicher, dass sie installiert ist, und versuchen Sie es erneut.</translation>
+        </message>
+    </context>
 </TS>
